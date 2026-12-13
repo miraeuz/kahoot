@@ -1,0 +1,54 @@
+name: Mirae Arena CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Locate application source
+        id: source
+        shell: bash
+        run: |
+          if [ -f server.mjs ] && [ -f package.json ]; then
+            echo "dir=." >> "$GITHUB_OUTPUT"
+          elif [ -f mirae-arena/server.mjs ] && [ -f mirae-arena/package.json ]; then
+            echo "dir=mirae-arena" >> "$GITHUB_OUTPUT"
+          elif [ -f Mirae_Arena_V1.zip ]; then
+            unzip -q Mirae_Arena_V1.zip -d "$RUNNER_TEMP/arena"
+            test -f "$RUNNER_TEMP/arena/mirae-arena/server.mjs"
+            echo "dir=$RUNNER_TEMP/arena/mirae-arena" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::Application source missing. Upload Mirae_Arena_V1.zip or its extracted project files."
+            exit 1
+          fi
+      - name: JavaScript build check
+        working-directory: ${{ steps.source.outputs.dir }}
+        run: npm run build
+      - name: Multiplayer integration tests
+        working-directory: ${{ steps.source.outputs.dir }}
+        run: npm test
+      - name: Python judge tests
+        working-directory: ${{ steps.source.outputs.dir }}
+        run: python tests/test_judge.py
+      - name: Package server
+        working-directory: ${{ steps.source.outputs.dir }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/arena-release"
+          cp -r public server.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mirae-arena-server
+          path: ${{ runner.temp }}/arena-release
+          if-no-files-found: error
