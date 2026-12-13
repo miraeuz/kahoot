@@ -1,0 +1,11 @@
+FROM node:22-bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY --chown=node:node public ./public
+COPY --chown=node:node server.mjs judge.py bank.json package.json ./
+RUN mkdir /data && chown node:node /data
+USER node
+ENV NODE_ENV=production PORT=5173 STATE_FILE=/data/state.json
+VOLUME /data
+EXPOSE 5173
+CMD ["node","server.mjs"]

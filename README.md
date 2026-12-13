@@ -1,7 +1,58 @@
-# Mirae Arena
+# Mirae Arena — Python asoslari
 
-Live multiplayer Python classroom competition: Kahoot 2, bonus wheel and Code Contest.
+A standalone classroom multiplayer game inspired by live quiz games and competitive programming platforms. Uzbek student and host UI. No external SaaS, npm installation or cloud account required to run locally.
 
-This repository is being initialized for the Mirae Arena V1 source. The application requires Node.js 22 and Python 3.10+. GitHub Pages cannot run the stateful Node/Python server. Use a long-running server or the teacher's LAN computer for the actual competition.
+## Start on Windows or Linux
 
-For an internet deployment, use a strong `HOST_PASSWORD`. Keep student session data and `.env` out of Git. This repository is public; use a private repository if quiz answers must remain confidential.
+Requirements: Node.js 22 and Python 3.10+ (`python3` on Linux/macOS, `python` on Windows). The bundled MIT-licensed React 16.0.0 / ReactDOM 16.0.1 browser distributions let the project run without downloading npm dependencies. The UI uses class components. See `public/vendor/LICENSE.txt`.
+
+- Windows: double-click `START-WINDOWS.bat`, or open PowerShell in this folder, run `$env:PYTHON='python'; npm start`.
+- Linux/macOS: `npm start`.
+- Host: `http://localhost:5173/#host`, login **admin**, password **12345678** (local classroom default).
+- On the host computer use `ipconfig` (Windows) or `hostname -I` (Linux) to find its LAN address. Students visit `http://HOST-LAN-IP:5173` on the same network. Allow TCP port 5173 through the host firewall for the private classroom network only. Enter their names and the PIN shown by the host. Do not run separate servers on each student's computer.
+
+## Game flow
+
+1. Host creates one live room with a six-digit PIN. Up to 100 registered participants (load capacity not verified). Duplicate names are blocked; host can remove a participant before starting.
+2. Host chooses Kahoot 2 (32 randomized questions, exactly 2 per topic and 8 of each format; optional full 64) or starts the coding contest directly. The four formats are multi-select, true/false, typed console output, missing code. The host controls progression; answers lock after submission or time expiry. When everyone answers or time expires, scores and correct answers are revealed. Leaderboard updates on the shared server. Host can close a question early.
+3. Correct answers get up to 1000 points (multi-select: 500 per correct choice, both must be selected, no wrong choices). Standard score uses `round(max * (1 - elapsed / duration / 2))`, with full points under 0.5 seconds. The optional Mirae accuracy setting gives full points for correct answers regardless of speed. No score bonus for streaks. These are inspired by documented classic Kahoot mechanics: https://support.kahoot.com/hc/en-us/articles/115002303908-How-points-work . This is not an official Kahoot product or a complete reproduction of every game mode.
+4. After the quiz, each participant may spin exactly once for a server-randomized 0%, 10%, 20% or 30% bonus on earned quiz points, each equally probable. No paid rewards. Host can proceed to the contest or finish the quiz-only game. Wait until everyone has spun before proceeding if fairness is important.
+5. Contest: 20 tasks, configurable 10–120 minutes (default 60). Select any task, write code, run the visible example, then submit against all server-held cases. Each accepted task earns its points once. Later attempts cannot remove or duplicate points. Combined ranking = quiz + bonus + contest points. Host can finish early; time expiry also finalizes the contest.
+6. Final podium and downloadable JSON teacher report, containing answers, per-player points and submitted code. During the contest the host sees recent submissions and can export a report. Use projector fullscreen in the host header. No Telegram integration in this release; host downloads reports locally.
+
+## Curriculum
+
+The uploaded `Mirae-Python-Academy-Liquid-source (4)(1).zip`, `academy/src/data/course.json`, first available section is numbered **2**, titled **Python asoslari**, and contains exactly 16 topics (`2.1`–`2.16`). This is used as the requested first taught unit. The quiz covers every lesson; the coding exercises use beginner straight-line constructs from those lessons. Global/local scope is assessed in the quiz, not in the restricted coding interpreter. The bank contains 64 quiz questions and 20 problems with 58 test cases. Topic names and IDs are embedded in `bank.json`. `generate.py` rebuilds the question bank from the original source ZIP if desired: `python generate.py path/to/academy-source.zip`.
+
+## Technical architecture and security
+
+- React frontend, Node HTTP API, server authoritative PIN/phase/timers/answers/scores, 700 ms polling (not WebSockets), server JSON persistence via atomic replacement; a single server instance and a single active room. LocalStorage stores session token, answer drafts, code drafts and theme. Reconnecting with the same browser restores the same player. A student who clears storage midgame needs host assistance; late join is deliberately disabled.
+- `judge.py` evaluates only explicitly permitted AST constructs, not arbitrary submitted Python with `exec` or `eval`. Supports basic assignments, print/input, arithmetic, conversion, selected math functions, string indexing/slicing/methods and f-strings. No loops, custom functions, arbitrary imports, files, networks or attributes. It is a deliberately limited beginner interpreter, not a full CPython sandbox. It checks output, not every suggested technique (the comment exercise explicitly checks for a comment). Child process wall timeout, concurrency cap, size limits, and Unix resource limits are included. Public deployment of arbitrary code evaluators requires independent security review.
+- Bank answers and hidden cases stay outside `public/`. Host password is server-only. `12345678` is intentionally weak per classroom request; do NOT expose that default on the public internet. Set `HOST_PASSWORD` to a strong secret before internet deployment; `NODE_ENV=production` refuses to start with the default. Run behind HTTPS with private networking or authentication and rate limiting. `state.json` contains learner data and session tokens; keep it private and back up or delete as appropriate. A new room replaces the previous state, so export before starting another room.
+- No guarantee against collusion, shared devices or cheating outside the application. Host and students must use distinct browsers/profiles if testing on one machine. One active room, no multi-server database, no public hosting verified.
+
+## GitHub Actions / deployment
+
+`.github/workflows/ci.yml` runs JS syntax/build checks, the multiplayer integration test, and the Python reference/security checks on push and pull requests. It uploads a runnable server artifact. It does **not** deploy a stateful server to GitHub Pages. GitHub Pages cannot run Node/Python or persist live game state.
+
+To create the repository yourself with the GitHub CLI (if authenticated and authorized):
+
+```sh
+git init -b main
+git add .
+git commit -m "Mirae Arena initial release"
+gh repo create mirae-arena --private --source=. --remote=origin --push
+```
+
+Or create an empty private repository on GitHub, then add its remote and push. Do not commit `state.json` or `.env`.
+
+A Dockerfile is supplied for a long-running host (not a serverless static site). Set a strong `HOST_PASSWORD`, mount a persistent state volume, and use HTTPS at the reverse proxy:
+
+```sh
+docker build -t mirae-arena .
+docker run --rm -p 5173:5173 -v mirae-state:/data -e HOST_PASSWORD='CHANGE_TO_A_STRONG_SECRET' mirae-arena
+```
+
+## Verification
+
+`npm run build`, `npm test`, `python tests/test_judge.py`. Integration checks use two simulated clients through the real HTTP API, with a complete 32-question game, bonus spin, contest submit, idempotent scoring, and report access. Python checks all 20 reference solutions (58 cases), rejection of unsupported/dangerous expressions and output matching. Isolated Chromium test used the actual React/JS/CSS with an API bridge to a live local server and in-memory browser storage due to normal navigation being blocked; checked UI flow, remount recovery, code submission and podium. Normal browser navigation, physical LAN devices, load testing, Windows execution, public deployment and remote CI have not been verified. The CI workflow is included but not remotely run.

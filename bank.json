@@ -1,0 +1,1420 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Sintaksis va chekinish",
+      "source": "2.1"
+    },
+    {
+      "id": 2,
+      "title": "print() — matn va sonlarni chiqarish",
+      "source": "2.2"
+    },
+    {
+      "id": 3,
+      "title": "Izohlar",
+      "source": "2.3"
+    },
+    {
+      "id": 4,
+      "title": "Oʻzgaruvchilar va nomlash",
+      "source": "2.4"
+    },
+    {
+      "id": 5,
+      "title": "Bir nechta qiymat berish",
+      "source": "2.5"
+    },
+    {
+      "id": 6,
+      "title": "Global oʻzgaruvchilar",
+      "source": "2.6"
+    },
+    {
+      "id": 7,
+      "title": "Maʼlumot turlari",
+      "source": "2.7"
+    },
+    {
+      "id": 8,
+      "title": "Turlarni oʻzgartirish",
+      "source": "2.8"
+    },
+    {
+      "id": 9,
+      "title": "Sonlar: int, float, complex",
+      "source": "2.9"
+    },
+    {
+      "id": 10,
+      "title": "Mantiqiy qiymatlar va None",
+      "source": "2.10"
+    },
+    {
+      "id": 11,
+      "title": "Satrlar asoslari",
+      "source": "2.11"
+    },
+    {
+      "id": 12,
+      "title": "Kesish (slicing)",
+      "source": "2.12"
+    },
+    {
+      "id": 13,
+      "title": "Satr metodlari",
+      "source": "2.13"
+    },
+    {
+      "id": 14,
+      "title": "Satrlarni birlashtirish",
+      "source": "2.14"
+    },
+    {
+      "id": 15,
+      "title": "f-satrlar (formatlangan satrlar)",
+      "source": "2.15"
+    },
+    {
+      "id": 16,
+      "title": "Maxsus belgilar (escape)",
+      "source": "2.16"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "topic": 1,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(2 + 3)\nprint(\"Python\")",
+      "options": [],
+      "answer": "5\nPython",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q02",
+      "topic": 1,
+      "kind": "tf",
+      "prompt": "Python katta va kichik harflarni farqlaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "print va Print turli nomlar.",
+      "seconds": 25
+    },
+    {
+      "id": "Q03",
+      "topic": 1,
+      "kind": "multi",
+      "prompt": "To‘g‘ri fikrlarni belgilang.",
+      "code": "",
+      "options": [
+        "Blok chekinish bilan ajratiladi",
+        "Odatda 4 bo‘sh joy ishlatiladi",
+        "Har qator oxirida ; majburiy",
+        "Python katta-kichik harfni farqlamaydi"
+      ],
+      "answer": [
+        "Blok chekinish bilan ajratiladi",
+        "Odatda 4 bo‘sh joy ishlatiladi"
+      ],
+      "why": "Chekinish blokni belgilaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q04",
+      "topic": 1,
+      "kind": "missing",
+      "prompt": "Ekranga 7 chiqishi uchun nomni yozing.",
+      "code": "___(3 + 4)",
+      "options": [],
+      "answer": "print",
+      "why": "print natijani chiqaradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q05",
+      "topic": 2,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(1, 2, 3, sep=\"-\")\nprint(\"A\", end=\"!\")\nprint(\"B\")",
+      "options": [],
+      "answer": "1-2-3\nA!B",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q06",
+      "topic": 2,
+      "kind": "tf",
+      "prompt": "sep argumenti qiymatlar orasidagi ajratgichni belgilaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "end esa qator oxirini belgilaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q07",
+      "topic": 2,
+      "kind": "multi",
+      "prompt": "Qaysi buyruqlar A-B chiqaradi?",
+      "code": "",
+      "options": [
+        "print(\"A\", \"B\", sep=\"-\")",
+        "print(\"A-B\")",
+        "print(\"A\", \"B\")",
+        "print(\"A\", \"B\", sep=\"\")"
+      ],
+      "answer": [
+        "print(\"A\", \"B\", sep=\"-\")",
+        "print(\"A-B\")"
+      ],
+      "why": "Ajratgich yoki tayyor satr.",
+      "seconds": 35
+    },
+    {
+      "id": "Q08",
+      "topic": 2,
+      "kind": "missing",
+      "prompt": "AB bir qatorda chiqsin.",
+      "code": "print(\"A\", ___=\"\")\nprint(\"B\")",
+      "options": [],
+      "answer": "end",
+      "why": "end yangi qatorni almashtiradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q09",
+      "topic": 3,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(\"A\")\n# print(\"B\")\nprint(\"C\")",
+      "options": [],
+      "answer": "A\nC",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q10",
+      "topic": 3,
+      "kind": "tf",
+      "prompt": "# bilan boshlangan izoh bajarilmaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Izoh interpretator tomonidan bajarilmaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q11",
+      "topic": 3,
+      "kind": "multi",
+      "prompt": "Izoh haqida to‘g‘ri fikrlar.",
+      "code": "",
+      "options": [
+        "Kod maqsadini tushuntiradi",
+        "# bir qatorli izoh",
+        "Har izoh ekranga chiqadi",
+        "Izoh o‘zgaruvchi yaratadi"
+      ],
+      "answer": [
+        "Kod maqsadini tushuntiradi",
+        "# bir qatorli izoh"
+      ],
+      "why": "Izoh kodni tushuntiradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q12",
+      "topic": 3,
+      "kind": "missing",
+      "prompt": "Ikkinchi qatorni izohga aylantiring (belgini yozing).",
+      "code": "print(\"A\")\n___ print(\"B\")",
+      "options": [],
+      "answer": "#",
+      "why": "# izohni boshlaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q13",
+      "topic": 4,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "ball = 20\nball = ball + 5\nprint(ball)",
+      "options": [],
+      "answer": "25",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q14",
+      "topic": 4,
+      "kind": "tf",
+      "prompt": "O‘zgaruvchi nomi raqam bilan boshlanishi mumkin.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Nom raqam bilan boshlanmaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q15",
+      "topic": 4,
+      "kind": "multi",
+      "prompt": "Yaroqli o‘zgaruvchi nomlarini belgilang.",
+      "code": "",
+      "options": [
+        "talaba_ismi",
+        "ball2",
+        "2ball",
+        "talaba ismi"
+      ],
+      "answer": [
+        "talaba_ismi",
+        "ball2"
+      ],
+      "why": "Nomda bo‘sh joy bo‘lmaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q16",
+      "topic": 4,
+      "kind": "missing",
+      "prompt": "Klaviaturadan satr olish funksiyasi.",
+      "code": "ism = ___()",
+      "options": [],
+      "answer": "input",
+      "why": "input satr qaytaradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q17",
+      "topic": 5,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "a, b = 4, 9\na, b = b, a\nprint(a, b)",
+      "options": [],
+      "answer": "9 4",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q18",
+      "topic": 5,
+      "kind": "tf",
+      "prompt": "a = b = c = 0 uchala nomga 0 qiymatini beradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Zanjirli qiymat berish.",
+      "seconds": 25
+    },
+    {
+      "id": "Q19",
+      "topic": 5,
+      "kind": "multi",
+      "prompt": "a va b ga 3 va 5 beruvchi yozuvlar.",
+      "code": "",
+      "options": [
+        "a, b = 3, 5",
+        "a = 3; b = 5",
+        "a = b = 3",
+        "a, b = 5, 3"
+      ],
+      "answer": [
+        "a, b = 3, 5",
+        "a = 3; b = 5"
+      ],
+      "why": "Qiymatlar tartibi muhim.",
+      "seconds": 35
+    },
+    {
+      "id": "Q20",
+      "topic": 5,
+      "kind": "missing",
+      "prompt": "Qiymatlarni almashtiring.",
+      "code": "a, b = 3, 7\na, b = ___\nprint(a, b)",
+      "options": [],
+      "answer": "b, a",
+      "why": "Bir vaqtda almashtirish.",
+      "seconds": 35
+    },
+    {
+      "id": "Q21",
+      "topic": 6,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "x = 5\ndef f():\n    x = 8\n    print(x)\nf()\nprint(x)",
+      "options": [],
+      "answer": "8\n5",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q22",
+      "topic": 6,
+      "kind": "tf",
+      "prompt": "Funksiya ichidagi lokal nom tashqaridagi bir xil nomni avtomatik o‘zgartiradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Lokal va global nomlar farqlanadi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q23",
+      "topic": 6,
+      "kind": "multi",
+      "prompt": "Global o‘zgaruvchi haqida to‘g‘ri fikrlar.",
+      "code": "",
+      "options": [
+        "Funksiya tashqarisida yaratilishi mumkin",
+        "global orqali funksiya ichida qayta qiymat beriladi",
+        "Har lokal nom global bo‘ladi",
+        "global satr metodi"
+      ],
+      "answer": [
+        "Funksiya tashqarisida yaratilishi mumkin",
+        "global orqali funksiya ichida qayta qiymat beriladi"
+      ],
+      "why": "global tashqi nomga murojaat qiladi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q24",
+      "topic": 6,
+      "kind": "missing",
+      "prompt": "Tashqi x ni o‘zgartirish kalit so‘zi.",
+      "code": "x = 0\ndef f():\n    ___ x\n    x = 1",
+      "options": [],
+      "answer": "global",
+      "why": "global deklaratsiyasi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q25",
+      "topic": 7,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(5 + 5)\nprint(\"5\" + \"5\")",
+      "options": [],
+      "answer": "10\n55",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q26",
+      "topic": 7,
+      "kind": "tf",
+      "prompt": "\"42\" qiymatining turi int.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qo‘shtirnoq ichidagi qiymat str.",
+      "seconds": 25
+    },
+    {
+      "id": "Q27",
+      "topic": 7,
+      "kind": "multi",
+      "prompt": "int turidagi qiymatlar.",
+      "code": "",
+      "options": [
+        "42",
+        "-7",
+        "3.5",
+        "\"42\""
+      ],
+      "answer": [
+        "42",
+        "-7"
+      ],
+      "why": "Butun qiymatlar int.",
+      "seconds": 35
+    },
+    {
+      "id": "Q28",
+      "topic": 7,
+      "kind": "missing",
+      "prompt": "Qiymat turini aniqlovchi funksiya.",
+      "code": "print(___(42))",
+      "options": [],
+      "answer": "type",
+      "why": "type qiymat turini beradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q29",
+      "topic": 8,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(int(-3.8))\nprint(float(7))",
+      "options": [],
+      "answer": "-3\n7.0",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q30",
+      "topic": 8,
+      "kind": "tf",
+      "prompt": "int(\"3.5\") xatosiz 3 qaytaradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Kasr ko‘rinishidagi satr bevosita int ga aylanmaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q31",
+      "topic": 8,
+      "kind": "multi",
+      "prompt": "Natijasi 5 bo‘lgan ifodalar.",
+      "code": "",
+      "options": [
+        "int(\"5\")",
+        "int(5.9)",
+        "float(\"5.5\")",
+        "int(4.9)"
+      ],
+      "answer": [
+        "int(\"5\")",
+        "int(5.9)"
+      ],
+      "why": "int kasr qismini tashlaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q32",
+      "topic": 8,
+      "kind": "missing",
+      "prompt": "Sonni satrga aylantiring.",
+      "code": "print(\"Yosh: \" + ___(17))",
+      "options": [],
+      "answer": "str",
+      "why": "str satr hosil qiladi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q33",
+      "topic": 9,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(17 // 5, 17 % 5)\nprint(abs(-7))",
+      "options": [],
+      "answer": "3 2\n7",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q34",
+      "topic": 9,
+      "kind": "tf",
+      "prompt": "7 / 2 natijasi 3.5.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "/ oddiy bo‘lish.",
+      "seconds": 25
+    },
+    {
+      "id": "Q35",
+      "topic": 9,
+      "kind": "multi",
+      "prompt": "Natijasi 9 bo‘lgan ifodalar.",
+      "code": "",
+      "options": [
+        "3 ** 2",
+        "abs(-9)",
+        "10 // 2",
+        "10 % 3"
+      ],
+      "answer": [
+        "3 ** 2",
+        "abs(-9)"
+      ],
+      "why": "Daraja va modul.",
+      "seconds": 35
+    },
+    {
+      "id": "Q36",
+      "topic": 9,
+      "kind": "missing",
+      "prompt": "Ildizni hisoblash metodini yozing.",
+      "code": "import math\nprint(math.___(81))",
+      "options": [],
+      "answer": "sqrt",
+      "why": "sqrt kvadrat ildiz.",
+      "seconds": 35
+    },
+    {
+      "id": "Q37",
+      "topic": 10,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(bool(0), bool(\"0\"))\nprint(None is None)",
+      "options": [],
+      "answer": "False True\nTrue",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q38",
+      "topic": 10,
+      "kind": "tf",
+      "prompt": "Bo‘sh satr bool orqali False bo‘ladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Bo‘sh satr falsy qiymat.",
+      "seconds": 25
+    },
+    {
+      "id": "Q39",
+      "topic": 10,
+      "kind": "multi",
+      "prompt": "False qaytaruvchi ifodalar.",
+      "code": "",
+      "options": [
+        "bool(0)",
+        "bool(\"\")",
+        "bool(\"False\")",
+        "bool(1)"
+      ],
+      "answer": [
+        "bool(0)",
+        "bool(\"\")"
+      ],
+      "why": "Bo‘sh va nol qiymatlar False.",
+      "seconds": 35
+    },
+    {
+      "id": "Q40",
+      "topic": 10,
+      "kind": "missing",
+      "prompt": "Hech qanday qiymatni ifodalovchi maxsus qiymat.",
+      "code": "natija = ___",
+      "options": [],
+      "answer": "None",
+      "why": "None qiymat yo‘qligini bildiradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q41",
+      "topic": 11,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "p = \"Python\"\nprint(p[1], p[-1])",
+      "options": [],
+      "answer": "y n",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q42",
+      "topic": 11,
+      "kind": "tf",
+      "prompt": "Satrning birinchi belgisi 1-indeksda.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Indeks 0 dan boshlanadi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q43",
+      "topic": 11,
+      "kind": "multi",
+      "prompt": "p = \"MIRAE\" bo‘lsa A ni beradigan ifodalar.",
+      "code": "",
+      "options": [
+        "p[3]",
+        "p[-2]",
+        "p[2]",
+        "p[-1]"
+      ],
+      "answer": [
+        "p[3]",
+        "p[-2]"
+      ],
+      "why": "A indekslari 3 va -2.",
+      "seconds": 35
+    },
+    {
+      "id": "Q44",
+      "topic": 11,
+      "kind": "missing",
+      "prompt": "Satr uzunligini toping.",
+      "code": "print( ___(\"MIRAE\"))",
+      "options": [],
+      "answer": "len",
+      "why": "len belgilar soni.",
+      "seconds": 35
+    },
+    {
+      "id": "Q45",
+      "topic": 12,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "s = \"0123456789\"\nprint(s[3:8])\nprint(s[::2])",
+      "options": [],
+      "answer": "34567\n02468",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q46",
+      "topic": 12,
+      "kind": "tf",
+      "prompt": "s[1:4] kesimiga 4-indeks kirmaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Stop chegarasi kirmaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q47",
+      "topic": 12,
+      "kind": "multi",
+      "prompt": "s = \"PYTHON\" bo‘lsa PY natijasini beradigan kesimlar.",
+      "code": "",
+      "options": [
+        "s[:2]",
+        "s[0:2]",
+        "s[1:3]",
+        "s[-2:]"
+      ],
+      "answer": [
+        "s[:2]",
+        "s[0:2]"
+      ],
+      "why": "0 va 1 indekslar.",
+      "seconds": 35
+    },
+    {
+      "id": "Q48",
+      "topic": 12,
+      "kind": "missing",
+      "prompt": "Satrni teskari aylantirish uchun qadam.",
+      "code": "print(\"salom\"[::___])",
+      "options": [],
+      "answer": "-1",
+      "why": "Manfiy qadam teskari yuradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q49",
+      "topic": 13,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "s = \"  mirae academy  \"\nprint(s.strip().title())",
+      "options": [],
+      "answer": "Mirae Academy",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q50",
+      "topic": 13,
+      "kind": "tf",
+      "prompt": "find topilmagan qism uchun -1 qaytaradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "-1 topilmaganini bildiradi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q51",
+      "topic": 13,
+      "kind": "multi",
+      "prompt": "\"SALOM\" natijasini beruvchi ifodalar.",
+      "code": "",
+      "options": [
+        "\"salom\".upper()",
+        "\"SALOM\".strip()",
+        "\"salom\".title()",
+        "\"SALOM\".lower()"
+      ],
+      "answer": [
+        "\"salom\".upper()",
+        "\"SALOM\".strip()"
+      ],
+      "why": "upper katta harfga o‘tkazadi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q52",
+      "topic": 13,
+      "kind": "missing",
+      "prompt": "Barcha harflarni kichraytiring.",
+      "code": "print(\"PYTHON\".___())",
+      "options": [],
+      "answer": "lower",
+      "why": "lower kichik harflar.",
+      "seconds": 35
+    },
+    {
+      "id": "Q53",
+      "topic": 14,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "s = \"Py\"\ns += \"thon\"\nprint(s)\nprint(\"*\" * 4)",
+      "options": [],
+      "answer": "Python\n****",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q54",
+      "topic": 14,
+      "kind": "tf",
+      "prompt": "\"5\" + \"3\" natijasi 8.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Satrlar birlashib 53 bo‘ladi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q55",
+      "topic": 14,
+      "kind": "multi",
+      "prompt": "\"abab\" hosil qiladigan ifodalar.",
+      "code": "",
+      "options": [
+        "\"ab\" * 2",
+        "\"ab\" + \"ab\"",
+        "\"a\" * 4",
+        "\"ab\" + \"ba\""
+      ],
+      "answer": [
+        "\"ab\" * 2",
+        "\"ab\" + \"ab\""
+      ],
+      "why": "Ulash va takrorlash.",
+      "seconds": 35
+    },
+    {
+      "id": "Q56",
+      "topic": 14,
+      "kind": "missing",
+      "prompt": "5 ta yulduz hosil qiluvchi operator.",
+      "code": "print(\"*\" ___ 5)",
+      "options": [],
+      "answer": "*",
+      "why": "* satrni takrorlaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q57",
+      "topic": 15,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "x = 3.14159\nprint(f\"{x:.2f}\")\nprint(f\"{7:03d}\")",
+      "options": [],
+      "answer": "3.14\n007",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q58",
+      "topic": 15,
+      "kind": "tf",
+      "prompt": "f-satr ichidagi jingalak qavsda ifoda yozish mumkin.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ifoda hisoblanadi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q59",
+      "topic": 15,
+      "kind": "multi",
+      "prompt": "3.14 matnini chiqaradigan ifodalar.",
+      "code": "",
+      "options": [
+        "f\"{3.14159:.2f}\"",
+        "str(3.14)",
+        "f\"{3.14159:.1f}\"",
+        "f\"{3.14159:.3f}\""
+      ],
+      "answer": [
+        "f\"{3.14159:.2f}\"",
+        "str(3.14)"
+      ],
+      "why": "Ikki kasr xonasi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q60",
+      "topic": 15,
+      "kind": "missing",
+      "prompt": "Formatlangan satr prefiksi.",
+      "code": "x = 5\nprint(___\"Ball: {x}\")",
+      "options": [],
+      "answer": "f",
+      "why": "f prefiksi ifodalarni hisoblaydi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q61",
+      "topic": 16,
+      "kind": "output",
+      "prompt": "Konsol natijasini aynan yozing.",
+      "code": "print(\"A\\nB\")\nprint(len(r\"\\n\"))",
+      "options": [],
+      "answer": "A\nB\n2",
+      "why": "Kod qatorlari ketma-ket bajariladi; natijani Python bilan tekshiring.",
+      "seconds": 35
+    },
+    {
+      "id": "Q62",
+      "topic": 16,
+      "kind": "tf",
+      "prompt": "\\n odatiy satrda yangi qator belgisini bildiradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Escape belgi.",
+      "seconds": 25
+    },
+    {
+      "id": "Q63",
+      "topic": 16,
+      "kind": "multi",
+      "prompt": "Escape belgilari haqida to‘g‘ri fikrlar.",
+      "code": "",
+      "options": [
+        "\\n yangi qator",
+        "\\t tabulyatsiya",
+        "\\n oddiy ikki belgi (raw bo‘lmagan satrda)",
+        "r prefiksi satrni songa aylantiradi"
+      ],
+      "answer": [
+        "\\n yangi qator",
+        "\\t tabulyatsiya"
+      ],
+      "why": "Escape maxsus belgilarni beradi.",
+      "seconds": 35
+    },
+    {
+      "id": "Q64",
+      "topic": 16,
+      "kind": "missing",
+      "prompt": "Yangi qator escape ketma-ketligini yozing.",
+      "code": "print(\"A___B\")",
+      "options": [],
+      "answer": "\\n",
+      "why": "\\n yangi qator.",
+      "seconds": 35
+    }
+  ],
+  "problems": [
+    {
+      "id": "P01",
+      "topic": 1,
+      "title": "Birinchi dastur",
+      "description": "Ikki qatorda aynan Salom va Python matnlarini chiqaring. Kirish yo‘q.",
+      "tests": [
+        {
+          "input": "",
+          "output": "Salom\nPython"
+        }
+      ],
+      "solution": "print(\"Salom\")\nprint(\"Python\")",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P02",
+      "topic": 2,
+      "title": "Ajratgich",
+      "description": "Uchta satr alohida qatorda beriladi. Ularni bitta qatorda / bilan ajratib chiqaring.",
+      "tests": [
+        {
+          "input": "A\nB\nC",
+          "output": "A/B/C"
+        },
+        {
+          "input": "12\n05\n2026",
+          "output": "12/05/2026"
+        },
+        {
+          "input": "olma\nnok\nuzum",
+          "output": "olma/nok/uzum"
+        }
+      ],
+      "solution": "a=input()\nb=input()\nc=input()\nprint(a,b,c,sep=\"/\")",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P03",
+      "topic": 2,
+      "title": "Yulduzli chiziq",
+      "description": "n butun soni (1–40) beriladi. n ta yulduzni bitta qatorda chiqaring.",
+      "tests": [
+        {
+          "input": "4",
+          "output": "****"
+        },
+        {
+          "input": "1",
+          "output": "*"
+        },
+        {
+          "input": "20",
+          "output": "********************"
+        }
+      ],
+      "solution": "n=int(input())\nprint(\"*\"*n)",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P04",
+      "topic": 3,
+      "title": "Izohli dastur",
+      "description": "Kirishda bitta ism bor. Kodda kamida bitta # izoh yozing va Salom, ism shaklida chiqaring.",
+      "tests": [
+        {
+          "input": "Ali",
+          "output": "Salom, Ali"
+        },
+        {
+          "input": "Madina",
+          "output": "Salom, Madina"
+        },
+        {
+          "input": "Aziz",
+          "output": "Salom, Aziz"
+        }
+      ],
+      "solution": "# Salomlashish\nism=input()\nprint(\"Salom,\",ism)",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P05",
+      "topic": 4,
+      "title": "Taksi",
+      "description": "Masofa km da butun son. Boshlang‘ich to‘lov 6000, har km 2500. Jami to‘lovni son ko‘rinishida chiqaring.",
+      "tests": [
+        {
+          "input": "3",
+          "output": "13500"
+        },
+        {
+          "input": "0",
+          "output": "6000"
+        },
+        {
+          "input": "12",
+          "output": "36000"
+        }
+      ],
+      "solution": "n=int(input())\nprint(6000+n*2500)",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P06",
+      "topic": 5,
+      "title": "Almashtirish",
+      "description": "Ikki butun son alohida qatorda beriladi. Ularni almashtirilgan tartibda bitta bo‘sh joy bilan chiqaring.",
+      "tests": [
+        {
+          "input": "3\n8",
+          "output": "8 3"
+        },
+        {
+          "input": "-5\n0",
+          "output": "0 -5"
+        },
+        {
+          "input": "17\n17",
+          "output": "17 17"
+        }
+      ],
+      "solution": "a=int(input())\nb=int(input())\na,b=b,a\nprint(a,b)",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P07",
+      "topic": 7,
+      "title": "Tur nomi",
+      "description": "Kiritilgan satrni float turiga aylantiring va type() natijasini chiqaring.",
+      "tests": [
+        {
+          "input": "3.5",
+          "output": "<class 'float'>"
+        },
+        {
+          "input": "7",
+          "output": "<class 'float'>"
+        },
+        {
+          "input": "-2.1",
+          "output": "<class 'float'>"
+        }
+      ],
+      "solution": "x=float(input())\nprint(type(x))",
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P08",
+      "topic": 8,
+      "title": "Butun qism",
+      "description": "Kasr son beriladi. int orqali butun qismni chiqaring.",
+      "tests": [
+        {
+          "input": "3.99",
+          "output": "3"
+        },
+        {
+          "input": "-2.7",
+          "output": "-2"
+        },
+        {
+          "input": "0.25",
+          "output": "0"
+        }
+      ],
+      "solution": "print(int(float(input())))",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P09",
+      "topic": 8,
+      "title": "O‘rtacha",
+      "description": "Uchta butun son alohida qatorda. O‘rtachasini round yordamida 2 kasr xonasigacha yaxlitlab chiqaring.",
+      "tests": [
+        {
+          "input": "1\n2\n4",
+          "output": "2.33"
+        },
+        {
+          "input": "10\n20\n30",
+          "output": "20.0"
+        },
+        {
+          "input": "-3\n0\n2",
+          "output": "-0.33"
+        }
+      ],
+      "solution": "a=int(input())\nb=int(input())\nc=int(input())\nprint(round((a+b+c)/3,2))",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10",
+      "topic": 9,
+      "title": "Bo‘linma va qoldiq",
+      "description": "Ikki butun son a va b alohida qatorda, b nol emas. Butun bo‘linma va qoldiqni bitta qatorda chiqaring.",
+      "tests": [
+        {
+          "input": "17\n5",
+          "output": "3 2"
+        },
+        {
+          "input": "-7\n2",
+          "output": "-4 1"
+        },
+        {
+          "input": "100\n9",
+          "output": "11 1"
+        }
+      ],
+      "solution": "a=int(input())\nb=int(input())\nprint(a//b,a%b)",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P11",
+      "topic": 9,
+      "title": "Ildiz",
+      "description": "Manfiy bo‘lmagan butun son beriladi. math.sqrt yordamida ildizni chiqaring.",
+      "tests": [
+        {
+          "input": "144",
+          "output": "12.0"
+        },
+        {
+          "input": "81",
+          "output": "9.0"
+        },
+        {
+          "input": "0",
+          "output": "0.0"
+        }
+      ],
+      "solution": "import math\nprint(math.sqrt(int(input())))",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P12",
+      "topic": 10,
+      "title": "Juftlik",
+      "description": "Butun son beriladi. Juft bo‘lsa True, aks holda False chiqaring.",
+      "tests": [
+        {
+          "input": "12",
+          "output": "True"
+        },
+        {
+          "input": "7",
+          "output": "False"
+        },
+        {
+          "input": "-4",
+          "output": "True"
+        }
+      ],
+      "solution": "n=int(input())\nprint(n%2==0)",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13",
+      "topic": 11,
+      "title": "Ikkinchi belgi",
+      "description": "Kamida ikki belgili p satri beriladi. 1-indeksdagi belgini chiqaring.",
+      "tests": [
+        {
+          "input": "Python",
+          "output": "y"
+        },
+        {
+          "input": "MIRAE",
+          "output": "I"
+        },
+        {
+          "input": "01234",
+          "output": "1"
+        }
+      ],
+      "solution": "p=input()\nprint(p[1])",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P14",
+      "topic": 11,
+      "title": "Chegaralar",
+      "description": "Bo‘sh bo‘lmagan satrning birinchi va oxirgi belgilarini bir bo‘sh joy bilan chiqaring.",
+      "tests": [
+        {
+          "input": "Salom",
+          "output": "S m"
+        },
+        {
+          "input": "A",
+          "output": "A A"
+        },
+        {
+          "input": "0123",
+          "output": "0 3"
+        }
+      ],
+      "solution": "p=input()\nprint(p[0],p[-1])",
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P15",
+      "topic": 12,
+      "title": "3:8 kesim",
+      "description": "Kamida 8 belgili satr beriladi. 3-indeksdan 8-indeksgacha (8 kirmaydi) kesimni chiqaring.",
+      "tests": [
+        {
+          "input": "ABCDEFGHIJ",
+          "output": "DEFGH"
+        },
+        {
+          "input": "0123456789",
+          "output": "34567"
+        },
+        {
+          "input": "MiraeAcademy",
+          "output": "aeAca"
+        }
+      ],
+      "solution": "p=input()\nprint(p[3:8])",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    },
+    {
+      "id": "P16",
+      "topic": 12,
+      "title": "Teskari satr",
+      "description": "Satrni teskari tartibda chiqaring.",
+      "tests": [
+        {
+          "input": "salom",
+          "output": "molas"
+        },
+        {
+          "input": "12345",
+          "output": "54321"
+        },
+        {
+          "input": "kiyik",
+          "output": "kiyik"
+        }
+      ],
+      "solution": "print(input()[::-1])",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    },
+    {
+      "id": "P17",
+      "topic": 13,
+      "title": "Ismni tozalash",
+      "description": "Kirishda boshida yoki oxirida bo‘sh joy bo‘lishi mumkin bo‘lgan ism. strip va title yordamida tozalab chiqaring.",
+      "tests": [
+        {
+          "input": "  aLI valiYEV  ",
+          "output": "Ali Valiyev"
+        },
+        {
+          "input": "madina",
+          "output": "Madina"
+        },
+        {
+          "input": "  mirae academy",
+          "output": "Mirae Academy"
+        }
+      ],
+      "solution": "print(input().strip().title())",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    },
+    {
+      "id": "P18",
+      "topic": 14,
+      "title": "To‘liq ism",
+      "description": "Ism va familiya alohida qatorda. Ularni bitta bo‘sh joy bilan birlashtiring.",
+      "tests": [
+        {
+          "input": "Ali\nValiyev",
+          "output": "Ali Valiyev"
+        },
+        {
+          "input": "Madina\nKarimova",
+          "output": "Madina Karimova"
+        },
+        {
+          "input": "Aziz\nAliyev",
+          "output": "Aziz Aliyev"
+        }
+      ],
+      "solution": "a=input()\nb=input()\nprint(a+\" \"+b)",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    },
+    {
+      "id": "P19",
+      "topic": 15,
+      "title": "Narx formati",
+      "description": "Kasr son beriladi. Uni f-satr bilan aynan ikki kasr xonasida chiqaring.",
+      "tests": [
+        {
+          "input": "3.14159",
+          "output": "3.14"
+        },
+        {
+          "input": "7",
+          "output": "7.00"
+        },
+        {
+          "input": "-2.567",
+          "output": "-2.57"
+        }
+      ],
+      "solution": "x=float(input())\nprint(f\"{x:.2f}\")",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    },
+    {
+      "id": "P20",
+      "topic": 16,
+      "title": "Ikki qator",
+      "description": "Ism kiritiladi. Birinchi qatorga Salom, ikkinchisiga ismni chiqaring. Escape belgisi va bitta print ishlatish tavsiya qilinadi.",
+      "tests": [
+        {
+          "input": "Ali",
+          "output": "Salom\nAli"
+        },
+        {
+          "input": "Madina",
+          "output": "Salom\nMadina"
+        },
+        {
+          "input": "Mirae",
+          "output": "Salom\nMirae"
+        }
+      ],
+      "solution": "a=input()\nprint(\"Salom\\n\"+a)",
+      "points": 2000,
+      "difficulty": "Murakkab"
+    }
+  ]
+}
