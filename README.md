@@ -56,3 +56,9 @@ docker run --rm -p 5173:5173 -v mirae-state:/data -e HOST_PASSWORD='CHANGE_TO_A_
 ## Verification
 
 `npm run build`, `npm test`, `python tests/test_judge.py`. Integration checks use two simulated clients through the real HTTP API, with a complete 32-question game, bonus spin, contest submit, idempotent scoring, and report access. Python checks all 20 reference solutions (58 cases), rejection of unsupported/dangerous expressions and output matching. Isolated Chromium test used the actual React/JS/CSS with an API bridge to a live local server and in-memory browser storage due to normal navigation being blocked; checked UI flow, remount recovery, code submission and podium. Normal browser navigation, physical LAN devices, load testing, Windows execution, public deployment and remote CI have not been verified. The CI workflow is included but not remotely run.
+
+## V2 — compact and responsive UI
+
+The React screens keep the original quiz, wheel, contest, storage and API flows. V2 adjusts rem-based sizes, responsive layouts, light/dark colors, and adds a decorative CSS perspective word field flowing left to right. The header animation toggle is remembered locally; reduced-motion preferences disable it. No additional runtime packages are required.
+
+The host has a unified room toolbar with PIN copying, report export and **Musobaqani yakunlash**. Ending from a live question scores the submitted answers exactly once before finalizing. Ending from the lobby, reveal, wheel or contest preserves earned points and opens the final podium. Only a host may end a competition; confirmation is required in the UI. Export the report before opening a new room or redeploying on a free ephemeral filesystem.
