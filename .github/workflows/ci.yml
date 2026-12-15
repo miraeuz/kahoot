@@ -41,12 +41,14 @@ jobs:
         run: npm test
       - name: Python judge tests
         working-directory: ${{ steps.source.outputs.dir }}
-        run: python tests/test_judge.py
+        run: |
+          python tests/test_judge.py
+          python tests/test_question_bank.py
       - name: Package server
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
           mkdir -p "$RUNNER_TEMP/arena-release"
-          cp -r public server.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
+          cp -r public server.mjs question-selection.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
       - uses: actions/upload-artifact@v4
         with:
           name: mirae-arena-server
