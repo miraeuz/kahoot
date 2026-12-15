@@ -8,7 +8,8 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -47,7 +48,7 @@ jobs:
       - name: Install browser audit tools
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
-          npm install --no-save --package-lock=false playwright@1.51.1 axe-core@4.10.3
+          npm install --no-save --package-lock=false playwright@1.58.0 axe-core@4.10.3
           npx playwright install --with-deps chromium
       - name: Chromium UI audit
         working-directory: ${{ steps.source.outputs.dir }}

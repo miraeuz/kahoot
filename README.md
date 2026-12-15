@@ -88,3 +88,7 @@ Saved sessions now display a restoration screen rather than a transient join for
 ## Phase 6 — interaction audit
 
 Corrects cleared draft persistence, submitted answer display, stale network responses, offline mutation guards, input limits, scoped numeric shortcuts and keyboard exit from the code editor. Esc then Tab leaves the editor; normal Tab inserts four spaces. Scoring and judge rules are unchanged.
+
+## V3 release candidate
+
+Consolidates phases 1–6. The first browser CI attempt could not install Chromium because the floating ubuntu-latest image changed to Ubuntu 26.04. The release workflow now pins Ubuntu 24.04 and Playwright 1.58.0 (after the browser download certificate-verification fix). The browser fixture uses a 90-second question duration so layout screenshots and simulated reconnects do not consume an ordinary student timer. This does not change production defaults. Deployment requires passing CI; the Render free filesystem remains ephemeral. Export reports before changing deployments. The repository currently contains the source answer bank; do not rely on source secrecy for high-stakes exams.
