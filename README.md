@@ -84,3 +84,7 @@ The visual layer is refined without changing server.mjs, question selection, the
 ## Phase 5 — interaction and recovery
 
 Saved sessions now display a restoration screen rather than a transient join form. Requests have a 15-second timeout; connection failures retain drafts, show reconnect controls, and warn that a timed-out mutation may already have succeeded. No automatic mutation retries are performed. Destructive actions use an in-app accessible confirmation with initial cancel focus, Tab containment, Escape dismissal and focus restoration; native inert disables the background on modern browsers. Host password visibility can be toggled. Student quiz keyboard shortcuts are 1–4 for options and Ctrl/Cmd+Enter to submit; typing fields do not intercept digits. Shift+Tab leaves the code editor. Reveal progress uses the configured reveal interval. The server, scoring, questions and judge are unchanged. Full browser and mobile verification remains Phase 6.
+
+## Phase 6 — interaction audit
+
+Corrects cleared draft persistence, submitted answer display, stale network responses, offline mutation guards, input limits, scoped numeric shortcuts and keyboard exit from the code editor. Esc then Tab leaves the editor; normal Tab inserts four spaces. Scoring and judge rules are unchanged.
