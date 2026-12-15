@@ -92,3 +92,5 @@ Corrects cleared draft persistence, submitted answer display, stale network resp
 ## V3 release candidate
 
 Consolidates phases 1–6. The first browser CI attempt could not install Chromium because the floating ubuntu-latest image changed to Ubuntu 26.04. The release workflow now pins Ubuntu 24.04 and Playwright 1.58.0 (after the browser download certificate-verification fix). The browser fixture uses a 90-second question duration so layout screenshots and simulated reconnects do not consume an ordinary student timer. This does not change production defaults. Deployment requires passing CI; the Render free filesystem remains ephemeral. Export reports before changing deployments. The repository currently contains the source answer bank; do not rely on source secrecy for high-stakes exams.
+
+Release audit run 12 successfully installed Chromium and passed welcome, dashboard and library checks at 360, 390, 768 and 1440 px. It stopped on an exact accessible-name lookup in game settings. Explicit accessible names were added to the settings select controls; the full browser lifecycle remains a required release check.
