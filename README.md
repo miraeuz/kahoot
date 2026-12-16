@@ -14,7 +14,7 @@ Requirements: Node.js 22 and Python 3.10+ (`python3` on Linux/macOS, `python` on
 ## Game flow
 
 1. Host creates one live room with a six-digit PIN. Up to 100 registered participants (load capacity not verified). Duplicate names are blocked; host can remove a participant before starting.
-2. Host chooses Kahoot 2 (32 randomized questions, exactly 2 per topic and 8 of each format; optional full 64) or starts the coding contest directly. The four formats are multi-select, true/false, typed console output, missing code. The host controls progression; answers lock after submission or time expiry. When everyone answers or time expires, scores and correct answers are revealed. Leaderboard updates on the shared server. Host can close a question early.
+2. Host chooses Kahoot 2 (32 randomized questions, exactly 2 per topic and 8 of each format; optional 64 randomized questions) or starts the coding contest directly. The four formats are multi-select, true/false, typed console output, missing code. The host controls progression; answers lock after submission or time expiry. When everyone answers or time expires, scores and correct answers are revealed. Leaderboard updates on the shared server. Host can close a question early.
 3. Correct answers get up to 1000 points (multi-select: 500 per correct choice, both must be selected, no wrong choices). Standard score uses `round(max * (1 - elapsed / duration / 2))`, with full points under 0.5 seconds. The optional Mirae accuracy setting gives full points for correct answers regardless of speed. No score bonus for streaks. These are inspired by documented classic Kahoot mechanics: https://support.kahoot.com/hc/en-us/articles/115002303908-How-points-work . This is not an official Kahoot product or a complete reproduction of every game mode.
 4. After the quiz, each participant may spin exactly once for a server-randomized 0%, 10%, 20% or 30% bonus on earned quiz points, each equally probable. No paid rewards. Host can proceed to the contest or finish the quiz-only game. Wait until everyone has spun before proceeding if fairness is important.
 5. Contest: 20 tasks, configurable 10–120 minutes (default 60). Select any task, write code, run the visible example, then submit against all server-held cases. Each accepted task earns its points once. Later attempts cannot remove or duplicate points. Combined ranking = quiz + bonus + contest points. Host can finish early; time expiry also finalizes the contest.
@@ -22,7 +22,7 @@ Requirements: Node.js 22 and Python 3.10+ (`python3` on Linux/macOS, `python` on
 
 ## Curriculum
 
-The uploaded `Mirae-Python-Academy-Liquid-source (4)(1).zip`, `academy/src/data/course.json`, first available section is numbered **2**, titled **Python asoslari**, and contains exactly 16 topics (`2.1`–`2.16`). This is used as the requested first taught unit. The quiz covers every lesson; the coding exercises use beginner straight-line constructs from those lessons. Global/local scope is assessed in the quiz, not in the restricted coding interpreter. The bank contains 64 quiz questions and 20 problems with 58 test cases. Topic names and IDs are embedded in `bank.json`. `generate.py` rebuilds the question bank from the original source ZIP if desired: `python generate.py path/to/academy-source.zip`.
+The uploaded `Mirae-Python-Academy-Liquid-source (4)(1).zip`, `academy/src/data/course.json`, first available section is numbered **2**, titled **Python asoslari**, and contains exactly 16 topics (`2.1`–`2.16`). This is used as the requested first taught unit. The quiz covers every lesson; the coding exercises use beginner straight-line constructs from those lessons. Global/local scope is assessed in the quiz, not in the restricted coding interpreter. The bank contains 576 quiz questions and 20 problems with 58 test cases. Topic names and IDs are embedded in `bank.json`. `generate.py` rebuilds the question bank from the original source ZIP if desired: `python generate.py path/to/academy-source.zip`.
 
 ## Technical architecture and security
 
@@ -62,3 +62,39 @@ docker run --rm -p 5173:5173 -v mirae-state:/data -e HOST_PASSWORD='CHANGE_TO_A_
 The React screens keep the original quiz, wheel, contest, storage and API flows. V2 adjusts rem-based sizes, responsive layouts, light/dark colors, and adds a decorative CSS perspective word field flowing left to right. The header animation toggle is remembered locally; reduced-motion preferences disable it. No additional runtime packages are required.
 
 The host has a unified room toolbar with PIN copying, report export and **Musobaqani yakunlash**. Ending from a live question scores the submitted answers exactly once before finalizing. Ending from the lobby, reveal, wheel or contest preserves earned points and opens the final podium. Only a host may end a competition; confirmation is required in the UI. Export the report before opening a new room or redeploying on a free ephemeral filesystem.
+
+
+## Phase 1 — expanded curriculum catalog
+
+The first taught unit remains source section 2 (Python asoslari, topics 2.1–2.16). All 64 original question IDs and 20 original contest problems are preserved. Each topic has 36 quiz items (9 of each format), total 576 items, 512 new. New content is authored from the lesson examples and terminology. Related variants share family IDs so a session cannot repeat the same scenario. Questions carry difficulty and source metadata. Optional sectionId and topicIds are accepted by the server for future host settings. Existing UI still offers 32 or 64 questions across the full section, randomly sampling the expanded bank. Subsets use 2 or 4 per topic. Future units may be appended with globally stable numeric topic IDs and source section IDs. Dashboard, settings UI and automatic progression are later phases.
+
+
+## Phase 2 — Host Studio
+
+Host login opens a dashboard with overview, question library, game creation, and history. Select a section or individual topics, search and save up to 20 named question sets in the current browser. New games use 2 or 4 random questions per selected topic and retain the existing accuracy/speed scoring toggle and independent 20-problem coding contest. An active room cannot be replaced, even by a host request with confirm=true. Hosts can return to an active room without stopping the game. Completed rooms retain up to 30 summary records in server state; full detailed reports are available for the current room only and should be downloaded before creating another game. Free Render storage is ephemeral. The catalog/history endpoint is host-only and contains no answer bank or judge tests. Automatic next, advanced settings, and additional curriculum units are later phases.
+
+## Phase 3 — game rules
+
+Host Studio has four presets, 2/4/8/12/16 questions per topic, question format and difficulty filters, question duration override, optional synchronized countdown, manual/automatic progression and reveal delay. The server rejects insufficient distinct question families instead of silently repeating questions. Legacy clients retain the original selection algorithm. Rules are fixed at room creation. Classic and accuracy modes retain the original points; double mode doubles speed-based points, practice has zero quiz points while retaining correctness. Optional streak bonus: +100 for third, +200 fourth, +300 thereafter. The wheel supports classic, gentle, boost and disabled presets; if disabled, the host can choose a manual transition, direct contest or final. Practice mode does not disable independent contest points. Auto-next guards stale question IDs and stores deadlines in room state. Countdowns hide question contents until the server opens them. Saved sets include new rules. The original quiz bank and contest judge are unchanged.
+
+## Phase 4 — Arena visual system
+
+The visual layer is refined without changing server.mjs, question selection, the question bank, or the judge. New original inline SVG icons, mode illustrations, favicon, safe React text-based Python syntax highlighting, score meters, compact dashboard metrics, answer feedback, timer, podium and decorative celebration are included. No external image or animation dependencies are required. Existing motion preferences and OS reduced-motion settings disable decorative animations. All original navigation and actions are retained. Browser visual/accessibility verification is the Phase 6 gate; the new render smoke tests exercise React element structure, not a browser layout.
+
+## Phase 5 — interaction and recovery
+
+Saved sessions now display a restoration screen rather than a transient join form. Requests have a 15-second timeout; connection failures retain drafts, show reconnect controls, and warn that a timed-out mutation may already have succeeded. No automatic mutation retries are performed. Destructive actions use an in-app accessible confirmation with initial cancel focus, Tab containment, Escape dismissal and focus restoration; native inert disables the background on modern browsers. Host password visibility can be toggled. Student quiz keyboard shortcuts are 1–4 for options and Ctrl/Cmd+Enter to submit; typing fields do not intercept digits. Shift+Tab leaves the code editor. Reveal progress uses the configured reveal interval. The server, scoring, questions and judge are unchanged. Full browser and mobile verification remains Phase 6.
+
+## Phase 6 — interaction audit
+
+Corrects cleared draft persistence, submitted answer display, stale network responses, offline mutation guards, input limits, scoped numeric shortcuts and keyboard exit from the code editor. Esc then Tab leaves the editor; normal Tab inserts four spaces. Scoring and judge rules are unchanged.
+
+## V3 release candidate
+
+Consolidates phases 1–6. The first browser CI attempt could not install Chromium because the floating ubuntu-latest image changed to Ubuntu 26.04. The release workflow now pins Ubuntu 24.04 and Playwright 1.58.0 (after the browser download certificate-verification fix). The browser fixture uses a 90-second question duration so layout screenshots and simulated reconnects do not consume an ordinary student timer. This does not change production defaults. Deployment requires passing CI; the Render free filesystem remains ephemeral. Export reports before changing deployments. The repository currently contains the source answer bank; do not rely on source secrecy for high-stakes exams.
+
+Release audit run 12 successfully installed Chromium and passed welcome, dashboard and library checks at 360, 390, 768 and 1440 px. It stopped on an exact accessible-name lookup in game settings. Explicit accessible names were added to the settings select controls; the full browser lifecycle remains a required release check.
+
+### V3 browser follow-up
+
+The compatible runner completed Chromium installation and passed welcome, dashboard, library, and settings overflow checks at 360/390/768/1440px, plus essential accessible-name/ARIA checks on those screens. The first lifecycle audit stopped at an exact-text participant selector because avatar initials and the name shared one element. Names are now separate, initials are decorative, and the audit checks server membership as well as the displayed name. Failure screenshots/text are retained for subsequent debugging. The release gate remains mandatory.

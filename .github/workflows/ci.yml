@@ -8,7 +8,8 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,12 +42,31 @@ jobs:
         run: npm test
       - name: Python judge tests
         working-directory: ${{ steps.source.outputs.dir }}
-        run: python tests/test_judge.py
+        run: |
+          python tests/test_judge.py
+          python tests/test_question_bank.py
+      - name: Install browser audit tools
+        working-directory: ${{ steps.source.outputs.dir }}
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.0 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Chromium UI audit
+        working-directory: ${{ steps.source.outputs.dir }}
+        env:
+          ARENA_AUDIT_DIR: ${{ runner.temp }}/arena-ui-audit
+        run: node tests/browser-audit.mjs
+      - name: Upload UI audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mirae-arena-ui-audit
+          path: ${{ runner.temp }}/arena-ui-audit
+          if-no-files-found: warn
       - name: Package server
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
           mkdir -p "$RUNNER_TEMP/arena-release"
-          cp -r public server.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
+          cp -r public server.mjs question-selection.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
       - uses: actions/upload-artifact@v4
         with:
           name: mirae-arena-server
