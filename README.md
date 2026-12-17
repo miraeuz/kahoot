@@ -148,3 +148,7 @@ All ten Academy lessons (12.1–12.10): 320 quiz variants, 30 coding tasks, 90 t
 ## V4 RC11 — Django bilan veb-ilovalar
 
 All nine Academy lessons (13.1–13.9): 288 quiz variants, 27 coding tasks, 81 test cases. Total: 130 topics, 4,224 questions, 343 coding problems, 12 sections. MVT, views, migrations, admin, ORM, templates, routing, REST API and deployment are assessed using controlled data and Python models, not live Django applications. No actual database, framework imports, environment access, shell commands, filesystem or network access are enabled. Previous curriculum preserved. Release requires successful CI.
+
+## V4.1 — Universe Edition
+
+Curriculum release scope is now complete at sections 2–13: 12 sections, 130 topics, 4,224 quiz variants and 343 coding problems. Section 14 is intentionally excluded. Universe adds optional server-validated character avatars from the two supplied chibi sheets (35 superhero and 16 anime tiles, two local WebP atlases), a modal join flow, distinct host login, refreshed light/dark UI, dashboard quick actions and expanded CSS 3D word lanes. Avatar IDs travel with room state and reports; old clients and persisted players retain initials fallback. No external image URLs or student photo uploads. The word field uses CSS perspective rather than a new Three.js dependency. Artwork supplied by project owner; public use remains subject to underlying rights. Existing judge, quiz bank, room rules and authentication preserved. Release requires CI.
