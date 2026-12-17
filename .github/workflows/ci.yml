@@ -60,6 +60,8 @@ jobs:
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
           npm install --no-save --package-lock=false playwright@1.58.0 axe-core@4.10.3
+          node scripts/vendor-three.mjs
+          test -s public/vendor/three/three.module.js
           npx playwright install --with-deps chromium
       - name: Chromium UI audit
         working-directory: ${{ steps.source.outputs.dir }}
