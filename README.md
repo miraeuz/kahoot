@@ -172,3 +172,6 @@ Large right-side desktop registration overlay with the original landing visible 
 ## Reference design phase 3 — Admin login and original artwork
 
 Adds locally served, optimized WebP galaxy art (1439×810, 109,554 bytes) to the landing, registration header and Host Studio entry. The new admin dialog uses an illustrated control-center panel, existing server authentication, password visibility, accessible focus management, invalid-login feedback, responsive layouts and the existing light/dark setting. No third-party image CDN or external authentication is required. Existing character avatars and all game modes are preserved. The visual reference remains the target; this phase does not yet redesign the full dashboard.
+
+## Phase 04 — Reference Host Studio dashboard
+Real metrics, saved history activity graph (30 stored rooms maximum), curriculum availability, live room controls, search and avatar gallery. No synthetic analytics. Avatar upload and collection editing remain future work.
