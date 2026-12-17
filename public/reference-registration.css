@@ -1,0 +1,53 @@
+/* Phase 02 — reference-led student entry. Desktop split, mobile accessible dialog. */
+.registration-overlay{align-items:center;justify-content:center;background:#070b1bc9;padding:1rem;backdrop-filter:blur(5px)}
+.universe-dialog.reference-registration{width:min(100%,55rem);max-width:55rem;max-height:calc(100dvh - 2rem);padding:0;display:flex;flex-direction:column;overflow:auto;isolation:isolate;background:radial-gradient(ellipse at 92% 0%,color-mix(in srgb,var(--accent2) 24%,transparent),transparent 35%),var(--panel);border:1px solid color-mix(in srgb,var(--accent) 65%,var(--line));border-radius:1.25rem;box-shadow:0 0 1.3rem #9270ee5c,0 0 2.6rem #5f9ee326,0 1.5rem 5rem #0007}
+.registration-header{position:relative;display:flex;align-items:center;gap:.85rem;padding:1.15rem 1.25rem;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 92% 80%,color-mix(in srgb,var(--universe-cyan) 14%,transparent),transparent 47%),radial-gradient(ellipse at 65% 0%,color-mix(in srgb,var(--accent) 13%,transparent),transparent 55%)}
+.registration-brand{display:grid;place-items:center;flex:none;width:3rem;height:3rem;border-radius:50%;border:1px solid var(--accent);font-size:2.1rem;font-style:italic;font-weight:900;line-height:1;color:var(--accent);box-shadow:0 0 1.3rem #8f73f077,inset 0 0 .9rem #8f73f033;transform:rotate(-10deg)}
+.registration-heading{min-width:0;flex:1}.registration-heading h2{font-size:clamp(1.35rem,2vw,2rem);margin:0 0 .2rem;letter-spacing:-.035em}.registration-heading p{font-size:.86rem;color:var(--muted);line-height:1.35}.registration-header .entry-close{align-self:flex-start}
+.registration-steps{display:flex;align-items:center;justify-content:space-between;gap:.5rem;list-style:none;margin:0;padding:.85rem 1.25rem;border-bottom:1px solid var(--line);min-width:0}
+.registration-steps li{display:flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.75rem;line-height:1.2;flex:1;min-width:0;font-weight:600}
+.registration-steps li:not(:last-child):after{content:'';height:1px;background:var(--line);flex:1;min-width:.25rem;margin-left:.15rem}
+.registration-step-number{width:1.75rem;height:1.75rem;display:grid;place-items:center;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:.8rem}.registration-step-number svg{width:.9rem;height:.9rem}
+.registration-steps li.current{color:var(--text)}.registration-steps li.current .registration-step-number{background:linear-gradient(145deg,#a247c5,#6650df);color:white;border-color:#dbb4ff;box-shadow:0 0 .8rem #a36cf27a}.registration-steps li.complete .registration-step-number{color:var(--green);border-color:var(--green)}
+.registration-form{display:flex;flex-direction:column;gap:.7rem;padding:1rem 1.25rem .8rem;min-width:0}
+.registration-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.registration-fields .field{margin:0;min-width:0}.registration-fields input{width:100%;min-width:0;min-height:2.75rem;font-size:1rem}.registration-fields .pininput{letter-spacing:.16em;font-variant-numeric:tabular-nums}
+.registration-note{font-size:.75rem;color:var(--muted);display:flex;gap:.35rem;align-items:center}.registration-note svg{height:.9rem;width:.9rem;color:var(--accent)}
+.reference-registration .avatar-picker{padding:0;border:0;background:none;gap:.55rem}.reference-registration .avatar-picker-heading{padding:.4rem 0 0;border-top:1px solid var(--line)}.reference-registration .avatar-picker-heading .eyebrow{display:none}.reference-registration .avatar-picker-heading h3{margin:.15rem 0;font-size:1.05rem}.reference-registration .avatar-preview{width:2.9rem;height:2.9rem}
+.reference-registration .avatar-picked{gap:.35rem}.reference-registration .avatar-picker input[type=search]{min-height:2.35rem;font-size:.85rem}
+.reference-registration .avatar-tabs{display:flex;flex-wrap:wrap;gap:.35rem}.reference-registration .avatar-tabs button{min-height:2rem;font-size:.7rem;line-height:1.1;padding:.4rem .5rem;border-radius:.55rem}
+.reference-registration .avatar-tab-active{background:linear-gradient(145deg,#8f46ba,#6753db);color:white;border-color:#cba9ff;box-shadow:0 0 .55rem #ad73f355}
+.reference-registration .avatar-grid{grid-template-columns:repeat(8,minmax(0,1fr));max-height:clamp(9rem,30vh,20rem);padding:.4rem;gap:.35rem;border:1px solid var(--line);border-radius:.75rem;background:color-mix(in srgb,var(--surface) 70%,var(--panel));scrollbar-color:var(--accent) var(--surface)}
+.reference-registration .avatar-choice{background:color-mix(in srgb,var(--panel) 85%,var(--accent2));border:1px solid color-mix(in srgb,var(--line) 80%,var(--accent));border-radius:.65rem}
+.reference-registration .avatar-choice.selected-avatar{border:2px solid var(--accent);box-shadow:0 0 .6rem color-mix(in srgb,var(--accent) 45%,transparent)}
+.reference-registration .avatar-choice:hover{border-color:var(--accent)}
+.registration-footer{display:grid;grid-template-columns:minmax(5.8rem,.3fr) minmax(0,.7fr);gap:.7rem;border-top:1px solid var(--line);padding:.7rem 0 0;align-items:stretch}
+.registration-back,.registration-submit{display:flex;justify-content:center;align-items:center;gap:.5rem;min-height:2.9rem;margin:0}
+.registration-submit{background:linear-gradient(125deg,#a13fc2,#7450df 65%,#526be0);color:#fff;border:1px solid #dba7ff;box-shadow:0 0 1rem #a961ee52,inset 0 0 .6rem #f1b0ff20;font-weight:750}.registration-submit svg{width:1.05rem;height:1.05rem}.registration-switch{text-align:center}.registration-switch button{min-height:1.8rem;font-size:.76rem}
+html[data-theme=light] .reference-registration{box-shadow:0 0 1.2rem #7150ca33,0 1.25rem 4rem #18235044}
+@media(min-width:75rem) and (min-height:42rem){
+.registration-open .registration-overlay{padding:clamp(.8rem,1.5vw,1.5rem);justify-content:flex-end;align-items:center;background:linear-gradient(90deg,transparent 0 45%,#080c1d66 55%,#080c1db3 100%);backdrop-filter:none}
+.registration-open .reference-registration{width:calc(50% - .65rem);max-width:55rem;max-height:calc(100dvh - 3rem)}
+.registration-open .reference-landing{position:fixed;left:0;top:4.25rem;bottom:0;width:50%;max-width:50%;padding:.8rem 1rem;gap:.7rem;display:flex;flex-direction:column;overflow:hidden}
+.registration-open .reference-hero{flex:1;min-height:0;display:block}
+.registration-open .reference-copy{width:57%;padding:clamp(.8rem,1.8vw,1.8rem);justify-content:flex-start;gap:0}
+.registration-open .reference-hero .reference-copy h1{font-size:clamp(2.5rem,3.7vw,4.6rem);margin-bottom:.75rem}
+.registration-open .reference-copy h2{font-size:clamp(1.2rem,1.65vw,2rem);margin-bottom:.65rem}
+.registration-open .reference-copy>p:not(.reference-kicker){font-size:.84rem;margin-bottom:.7rem}
+.registration-open .reference-kicker{font-size:.62rem!important;margin-bottom:.7rem}
+.registration-open .reference-actions.entry{gap:.4rem}
+.registration-open .reference-actions .portal-join,.registration-open .reference-actions .portal-host{min-width:0;font-size:.78rem;min-height:2.35rem;padding:.4rem .6rem}
+.registration-open .reference-join-note{display:none}
+.registration-open .reference-scene{position:absolute;inset:0;z-index:1}
+.registration-open .reference-orbit-wrap{left:50%;right:1%;top:8%;bottom:30%}
+.registration-open .reference-orbit-wrap .mirae-word-fallback{font-size:clamp(3.4rem,5.4vw,6rem)}
+.registration-open .reference-orbit-trail{font-size:.58rem;letter-spacing:.14em}
+.registration-open .reference-character.universe-avatar{width:clamp(3.2rem,6.1vw,6.5rem)}
+.registration-open .reference-characters{bottom:8%;left:2%;right:2%}
+.registration-open .reference-feature-bar{flex:none;gap:.15rem;padding:.65rem .25rem}
+.registration-open .reference-feature{padding:.15rem .35rem}
+.registration-open .reference-feature h3{font-size:.72rem}.registration-open .reference-feature p{font-size:.64rem}.registration-open .reference-feature svg{width:1.3rem;height:1.3rem}
+.registration-open .reference-modes,.registration-open .reference-avatar-gallery,.registration-open .reference-bottom,.registration-open .reference-support,.registration-open footer{display:none}
+}
+@media(max-width:74.99rem){.reference-registration .avatar-grid{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:42rem){.registration-overlay{padding:.5rem}.universe-dialog.reference-registration{max-height:calc(100dvh - 1rem);border-radius:.85rem}.registration-header{padding:.75rem .85rem;gap:.55rem}.registration-brand{width:2.25rem;height:2.25rem;font-size:1.65rem}.registration-heading h2{font-size:1.25rem}.registration-heading p{font-size:.73rem}.registration-steps{padding:.65rem .8rem;gap:.3rem}.registration-steps li{font-size:.65rem;gap:.25rem}.registration-step-number{width:1.4rem;height:1.4rem;font-size:.67rem}.registration-form{padding:.7rem .8rem;gap:.55rem}.registration-fields{gap:.5rem}.registration-fields input{font-size:16px;padding:.55rem .5rem}.registration-fields .field>span{font-size:.75rem}.reference-registration .avatar-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-height:13rem}.reference-registration .avatar-tabs button{font-size:.68rem;padding:.35rem .4rem;min-height:2.1rem}.registration-footer{gap:.5rem}.registration-submit{font-size:.9rem}}
+@media(max-width:23rem){.registration-fields{grid-template-columns:minmax(0,1fr)}.registration-steps li{font-size:.61rem}.registration-form{padding:.6rem}.registration-header{padding:.65rem}}
