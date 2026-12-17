@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {selectQuestions} from '../question-selection.mjs';
+const bank=JSON.parse(fs.readFileSync(new URL('../bank.json',import.meta.url)));
+test('section 13 selection and problem coverage',()=>{for(let i=0;i<20;i++){const q=selectQuestions(bank,{sectionId:13,perTopic:16});assert.equal(q.length,144);assert.equal(new Set(q.map(x=>x.family)).size,144);assert.ok(q.every(x=>x.sectionId===13));assert.equal(selectQuestions(bank,{sectionId:13,count:64}).length,36)}assert.equal(bank.problems.filter(p=>p.sectionId===13).length,27)});

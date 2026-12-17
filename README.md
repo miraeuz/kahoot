@@ -144,3 +144,7 @@ Six Academy lessons (11.1–11.6), 192 quiz variants, 18 coding tasks and 54 tes
 ## V4 RC10 — Mashhur paketlar (amaliy)
 
 All ten Academy lessons (12.1–12.10): 320 quiz variants, 30 coding tasks, 90 test cases. Total: 121 topics, 3,936 questions and 316 problems across 11 sections. HTTP, business search, secrets, SMS, scraping, browser automation, PDF, Excel, CQS and NumPy tasks use supplied data or pure Python models. No real external API calls, environment access, file manipulation, browser automation or third-party imports are enabled in the student judge. Existing curriculum preserved; CI verification required.
+
+## V4 RC11 — Django bilan veb-ilovalar
+
+All nine Academy lessons (13.1–13.9): 288 quiz variants, 27 coding tasks, 81 test cases. Total: 130 topics, 4,224 questions, 343 coding problems, 12 sections. MVT, views, migrations, admin, ORM, templates, routing, REST API and deployment are assessed using controlled data and Python models, not live Django applications. No actual database, framework imports, environment access, shell commands, filesystem or network access are enabled. Previous curriculum preserved. Release requires successful CI.
