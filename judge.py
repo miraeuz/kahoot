@@ -46,6 +46,8 @@ class ParentRef:
  def __init__(self,obj,owner):self.obj=obj;self.owner=owner
 ABC_MARKER=object()
 ABC_METHOD=object()
+class SafeMath:
+ pass
 class Runner:
  def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.error_types=set(ERROR_TYPES);self.class_count=0;self.method_stack=[];self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
  def guard(self,v):
@@ -96,6 +98,7 @@ class Runner:
    if name in f.values:return f.values[name]
    if name in f.local:raise Invalid('Mahalliy nomga qiymat berilmagan: '+name)
    f=f.parent
+  if name=='__name__':return '__main__'
   if name in ('int','float','str','bool','complex','abs'):return BUILT[name]
   for typ in ERROR_TYPES:
    if name==typ.__name__:return typ
@@ -346,7 +349,9 @@ class Runner:
    elif n.conversion==115:v=str(v)
    elif n.conversion==97:v=ascii(v)
    return self.guard(format(v,spec))
-  if isinstance(n,ast.Attribute) and isinstance(n.value,ast.Name) and n.value.id=='math' and n.attr=='pi' and self.defined('math')=='math':return math.pi
+  if isinstance(n,ast.Attribute) and isinstance(n.value,ast.Name) and type(self.defined(n.value.id)) is SafeMath:
+   if n.attr in MATH:return MATH[n.attr]
+   raise Invalid('math atributi ruxsat etilmagan')
   if isinstance(n,ast.Attribute) and n.attr in ('args','__name__','closed'):
    v=e(n.value)
    if n.attr=='args' and type(v) in self.error_types:return self.guard(v.args)
@@ -374,6 +379,26 @@ class Runner:
    if isinstance(n.func,ast.Name):
     name=n.func.id
     fn=self.defined(name)
+    if any(fn is x for x in MATH.values() if callable(x)):return self.guard(fn(*args,**kw))
+    if name in ('getattr','hasattr'):
+     if kw or len(args) not in ((2,3) if name=='getattr' else (2,)) or type(args[0]) not in (UserObject,UserClass) or type(args[1]) is not str:raise Invalid('Ochiq obyekt atributi kerak')
+     obj,key=args[:2]
+     if key.startswith('_'):raise Invalid('Ichki atribut ruxsat etilmagan')
+     try:value=self.attr(obj,key)
+     except AttributeError:
+      if name=='hasattr':return False
+      if len(args)==3:return args[2]
+      raise
+     return True if name=='hasattr' else value
+    if name=='dir':
+     if kw or len(args)!=1 or type(args[0]) not in (UserObject,UserClass,SafeMath):raise Invalid('dir faqat ruxsat etilgan obyektlar')
+     obj=args[0]
+     if type(obj) is SafeMath:return sorted(MATH)
+     cls=obj.cls if type(obj) is UserObject else obj
+     names={k for c in cls.order for k in c.fields if not k.startswith('_')}
+     if type(obj) is UserObject:names.update(k for k in obj.fields if not k.startswith('_'))
+     return self.guard(sorted(names))
+    if name=='callable' and len(args)==1 and not kw:return type(args[0]) in (UserFunction,UserClass,Bound) or any(args[0] is x for x in MATH.values() if callable(x)) or (type(args[0]) is UserObject and self.class_lookup(args[0].cls,'__call__')[0] is not None)
     if type(fn) in (UserFunction,UserClass,UserObject,Bound):return self.call_user(fn,args,kw)
     if name=='super':
      if args or kw or not self.method_stack:raise Invalid('super argumentlari')
@@ -456,7 +481,9 @@ class Runner:
     if name in BUILT:return self.guard(BUILT[name](*args,**kw))
    if isinstance(n.func,ast.Attribute):
     attr=n.func.attr
-    if isinstance(n.func.value,ast.Name) and n.func.value.id=='math' and self.defined('math')=='math' and attr in MATH and callable(MATH[attr]):return self.guard(MATH[attr](*args,**kw))
+    if isinstance(n.func.value,ast.Name) and type(self.defined(n.func.value.id)) is SafeMath:
+     if attr not in MATH or not callable(MATH[attr]):raise Invalid('math funksiyasi ruxsat etilmagan')
+     return self.guard(MATH[attr](*args,**kw))
     v=e(n.func.value)
     if type(v) in (UserObject,UserClass,ParentRef):return self.call_user(self.attr(v,attr),args,kw)
     if type(v) is io.StringIO and attr in ('read','readline','tell','seek','close'):
@@ -545,7 +572,14 @@ class Runner:
     if self.frame is self.root:raise Invalid('return funksiya ichida ishlatiladi')
     raise Returned(self.expr(n.value) if n.value else None)
    elif isinstance(n,(ast.Global,ast.Nonlocal)):pass
-   elif isinstance(n,ast.Import) and len(n.names)==1 and n.names[0].name=='math' and n.names[0].asname is None:self.target_frame('math').values['math']='math'
+   elif isinstance(n,ast.Import):
+    for x in n.names:
+     if x.name!='math':raise Invalid('Import ruxsat etilmagan')
+     self.assign(ast.Name(id=x.asname or x.name),SafeMath())
+   elif isinstance(n,ast.ImportFrom) and n.level==0 and n.module=='math':
+    for x in n.names:
+     if x.name not in MATH:raise Invalid('math importi ruxsat etilmagan')
+     self.assign(ast.Name(id=x.asname or x.name),MATH[x.name])
    elif isinstance(n,ast.ImportFrom) and n.level==0 and n.module=='abc':
     for x in n.names:
      if x.name not in ('ABC','abstractmethod'):raise Invalid('ABC importi')
