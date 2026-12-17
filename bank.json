@@ -51731,7 +51731,7 @@
     {
       "topic": 86,
       "sectionId": 10,
-      "family": "S10-T1-F1-concept",
+      "family": "S10-T1-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.1",
       "difficulty": "easy",
@@ -51755,13 +51755,13 @@
       "code": "",
       "id": "S10-T1-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? mkdir katalog yaratadi.",
+      "prompt": "Path.name butun mutlaq yoʻlni qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Kataloglar (papkalar) bilan ishlash."
+      "why": "Bu fikr notoʻgʻri. name faylning oxirgi nomini beradi."
     },
     {
       "topic": 86,
@@ -51841,7 +51841,7 @@
       "code": "",
       "id": "S10-T1-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -51927,7 +51927,7 @@
       "code": "",
       "id": "S10-T1-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? exist_ok=True mavjud katalog uchun FileExistsError ni oldini oladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? exist_ok=True mavjud katalog uchun FileExistsError ni oldini oladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52013,7 +52013,7 @@
       "code": "",
       "id": "S10-T1-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? rmdir faqat boʻsh katalogni oʻchiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? rmdir faqat boʻsh katalogni oʻchiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52099,7 +52099,7 @@
       "code": "",
       "id": "S10-T1-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? iterdir katalogning bevosita elementlarini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? iterdir katalogning bevosita elementlarini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52185,7 +52185,7 @@
       "code": "",
       "id": "S10-T1-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? is_dir katalog ekanini tekshiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? is_dir katalog ekanini tekshiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52271,7 +52271,7 @@
       "code": "",
       "id": "S10-T1-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? glob andozaga mos yoʻllarni topadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? glob andozaga mos yoʻllarni topadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52357,7 +52357,7 @@
       "code": "",
       "id": "S10-T1-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? rglob quyi kataloglarda ham qidiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? rglob quyi kataloglarda ham qidiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52408,7 +52408,7 @@
     {
       "topic": 87,
       "sectionId": 10,
-      "family": "S10-T2-F1-concept",
+      "family": "S10-T2-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.2",
       "difficulty": "easy",
@@ -52432,13 +52432,13 @@
       "code": "",
       "id": "S10-T2-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? r rejimi oʻqish uchun.",
+      "prompt": "mkdir faqat katalogni oʻqiydi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Fayllar: oʻqish va yozish."
+      "why": "Bu fikr notoʻgʻri. parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi."
     },
     {
       "topic": 87,
@@ -52518,7 +52518,7 @@
       "code": "",
       "id": "S10-T2-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? w rejimi mavjud faylni qisqartiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? w rejimi mavjud faylni qisqartiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52604,7 +52604,7 @@
       "code": "",
       "id": "S10-T2-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? a rejimi oxiriga yozadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? a rejimi oxiriga yozadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52690,7 +52690,7 @@
       "code": "",
       "id": "S10-T2-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? with blokidan chiqilganda fayl yopiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? with blokidan chiqilganda fayl yopiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52776,7 +52776,7 @@
       "code": "",
       "id": "S10-T2-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? read matn rejimida satr qaytaradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? read matn rejimida satr qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52862,7 +52862,7 @@
       "code": "",
       "id": "S10-T2-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? readline bitta qatorni oʻqiydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? readline bitta qatorni oʻqiydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -52948,7 +52948,7 @@
       "code": "",
       "id": "S10-T2-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? encoding matn kodlanishini belgilaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? encoding matn kodlanishini belgilaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53034,7 +53034,7 @@
       "code": "",
       "id": "S10-T2-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? seek fayldagi pozitsiyani oʻzgartiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? seek fayldagi pozitsiyani oʻzgartiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53085,7 +53085,7 @@
     {
       "topic": 88,
       "sectionId": 10,
-      "family": "S10-T3-F1-concept",
+      "family": "S10-T3-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.3",
       "difficulty": "easy",
@@ -53109,13 +53109,13 @@
       "code": "",
       "id": "S10-T3-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ZipFile ZIP arxiv bilan ishlaydi.",
+      "prompt": "r rejimi faylni har doim qisqartiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: ZIP arxivlar."
+      "why": "Bu fikr notoʻgʻri. w rejimi mavjud faylni qisqartiradi."
     },
     {
       "topic": 88,
@@ -53195,7 +53195,7 @@
       "code": "",
       "id": "S10-T3-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? namelist arxiv aʼzolari nomlarini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? namelist arxiv aʼzolari nomlarini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53281,7 +53281,7 @@
       "code": "",
       "id": "S10-T3-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? writestr berilgan matn yoki baytni arxivga yozadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? writestr berilgan matn yoki baytni arxivga yozadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53367,7 +53367,7 @@
       "code": "",
       "id": "S10-T3-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? read arxiv aʼzosining baytlarini qaytaradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? read arxiv aʼzosining baytlarini qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53453,7 +53453,7 @@
       "code": "",
       "id": "S10-T3-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? a rejimi arxivga qoʻshish imkonini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? a rejimi arxivga qoʻshish imkonini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53539,7 +53539,7 @@
       "code": "",
       "id": "S10-T3-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ZIP_DEFLATED siqish usuli.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? ZIP_DEFLATED siqish usuli.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53625,7 +53625,7 @@
       "code": "",
       "id": "S10-T3-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? infolist aʼzolar haqida ZipInfo obyektlarini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? infolist aʼzolar haqida ZipInfo obyektlarini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53711,7 +53711,7 @@
       "code": "",
       "id": "S10-T3-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Arxivdan chiqarishda yoʻllarni tekshirish kerak.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Arxivdan chiqarishda yoʻllarni tekshirish kerak.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53762,7 +53762,7 @@
     {
       "topic": 89,
       "sectionId": 10,
-      "family": "S10-T4-F1-concept",
+      "family": "S10-T4-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.4",
       "difficulty": "easy",
@@ -53786,13 +53786,13 @@
       "code": "",
       "id": "S10-T4-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? csv.reader qatorlarni roʻyxat sifatida beradi.",
+      "prompt": "namelist arxivdagi barcha aʼzolarni oʻchiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: CSV fayllar."
+      "why": "Bu fikr notoʻgʻri. namelist arxiv aʼzolari nomlarini beradi."
     },
     {
       "topic": 89,
@@ -53872,7 +53872,7 @@
       "code": "",
       "id": "S10-T4-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? CSV oʻqishda qiymatlar odatda satr boʻladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? CSV oʻqishda qiymatlar odatda satr boʻladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -53958,7 +53958,7 @@
       "code": "",
       "id": "S10-T4-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? DictReader ustun nomlari asosida lugʻat beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? DictReader ustun nomlari asosida lugʻat beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54044,7 +54044,7 @@
       "code": "",
       "id": "S10-T4-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? writerow bitta qator yozadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? writerow bitta qator yozadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54130,7 +54130,7 @@
       "code": "",
       "id": "S10-T4-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? delimiter ajratgichni belgilaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? delimiter ajratgichni belgilaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54216,7 +54216,7 @@
       "code": "",
       "id": "S10-T4-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Qoʻshtirnoq ichidagi vergul maydonning qismi boʻlishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Qoʻshtirnoq ichidagi vergul maydonning qismi boʻlishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54302,7 +54302,7 @@
       "code": "",
       "id": "S10-T4-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? DictWriter lugʻatlardan qator yozishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? DictWriter lugʻatlardan qator yozishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54388,7 +54388,7 @@
       "code": "",
       "id": "S10-T4-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? newline='' CSV fayllari uchun tavsiya etiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? newline='' CSV fayllari uchun tavsiya etiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54439,7 +54439,7 @@
     {
       "topic": 90,
       "sectionId": 10,
-      "family": "S10-T5-F1-concept",
+      "family": "S10-T5-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.5",
       "difficulty": "easy",
@@ -54463,13 +54463,13 @@
       "code": "",
       "id": "S10-T5-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? json.dumps obyektni JSON satriga aylantiradi.",
+      "prompt": "csv.reader barcha maydonlarni avtomatik butun songa aylantiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: JSON fayllar."
+      "why": "Bu fikr notoʻgʻri. CSV oʻqishda qiymatlar odatda satr boʻladi."
     },
     {
       "topic": 90,
@@ -54549,7 +54549,7 @@
       "code": "",
       "id": "S10-T5-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? json.loads JSON satrini tahlil qiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? json.loads JSON satrini tahlil qiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54635,7 +54635,7 @@
       "code": "",
       "id": "S10-T5-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? json.dump faylga yozadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? json.dump faylga yozadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54721,7 +54721,7 @@
       "code": "",
       "id": "S10-T5-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? json.load fayldan oʻqiydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? json.load fayldan oʻqiydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54807,7 +54807,7 @@
       "code": "",
       "id": "S10-T5-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Python True JSON true ga mos keladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Python True JSON true ga mos keladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54893,7 +54893,7 @@
       "code": "",
       "id": "S10-T5-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Python None JSON null ga mos keladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Python None JSON null ga mos keladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -54979,7 +54979,7 @@
       "code": "",
       "id": "S10-T5-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? JSON obyektining kalitlari satr boʻladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? JSON obyektining kalitlari satr boʻladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55065,7 +55065,7 @@
       "code": "",
       "id": "S10-T5-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ensure_ascii=False Unicode belgilarini saqlab koʻrsatishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? ensure_ascii=False Unicode belgilarini saqlab koʻrsatishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55116,7 +55116,7 @@
     {
       "topic": 91,
       "sectionId": 10,
-      "family": "S10-T6-F1-concept",
+      "family": "S10-T6-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.6",
       "difficulty": "easy",
@@ -55140,13 +55140,13 @@
       "code": "",
       "id": "S10-T6-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? sqlite3.connect(':memory:') xotiradagi bazani ochadi.",
+      "prompt": "json.loads Python obyektini faylga yozadi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: SQLite maʼlumotlar bazasi."
+      "why": "Bu fikr notoʻgʻri. json.loads JSON satrini tahlil qiladi."
     },
     {
       "topic": 91,
@@ -55226,7 +55226,7 @@
       "code": "",
       "id": "S10-T6-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? CREATE TABLE jadval yaratadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? CREATE TABLE jadval yaratadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55312,7 +55312,7 @@
       "code": "",
       "id": "S10-T6-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? SELECT maʼlumotni oʻqiydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? SELECT maʼlumotni oʻqiydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55398,7 +55398,7 @@
       "code": "",
       "id": "S10-T6-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? INSERT yangi qator qoʻshadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? INSERT yangi qator qoʻshadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55484,7 +55484,7 @@
       "code": "",
       "id": "S10-T6-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? WHERE qatorlarni filtrlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? WHERE qatorlarni filtrlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55570,7 +55570,7 @@
       "code": "",
       "id": "S10-T6-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Parametrli SQL soʻrovlari qiymatlarni xavfsiz bogʻlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Parametrli SQL soʻrovlari qiymatlarni xavfsiz bogʻlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55656,7 +55656,7 @@
       "code": "",
       "id": "S10-T6-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? commit tranzaksiyani tasdiqlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? commit tranzaksiyani tasdiqlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55742,7 +55742,7 @@
       "code": "",
       "id": "S10-T6-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? fetchone natijaning keyingi qatorini oladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? fetchone natijaning keyingi qatorini oladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55793,7 +55793,7 @@
     {
       "topic": 92,
       "sectionId": 10,
-      "family": "S10-T7-F1-concept",
+      "family": "S10-T7-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.7",
       "difficulty": "easy",
@@ -55817,13 +55817,13 @@
       "code": "",
       "id": "S10-T7-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? date yil oy kunni ifodalaydi.",
+      "prompt": "SELECT mos qatorlarni har doim oʻchiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Sana va vaqt (datetime)."
+      "why": "Bu fikr notoʻgʻri. CREATE TABLE jadval yaratadi."
     },
     {
       "topic": 92,
@@ -55903,7 +55903,7 @@
       "code": "",
       "id": "S10-T7-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? timedelta vaqt farqini ifodalaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? timedelta vaqt farqini ifodalaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -55989,7 +55989,7 @@
       "code": "",
       "id": "S10-T7-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? weekday dushanba uchun 0 qaytaradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? weekday dushanba uchun 0 qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56075,7 +56075,7 @@
       "code": "",
       "id": "S10-T7-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? strftime sanani andoza boʻyicha formatlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? strftime sanani andoza boʻyicha formatlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56161,7 +56161,7 @@
       "code": "",
       "id": "S10-T7-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? strptime satrni andoza boʻyicha tahlil qiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? strptime satrni andoza boʻyicha tahlil qiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56247,7 +56247,7 @@
       "code": "",
       "id": "S10-T7-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? date obyektlarini ayirish timedelta beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? date obyektlarini ayirish timedelta beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56333,7 +56333,7 @@
       "code": "",
       "id": "S10-T7-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? isoformat ISO koʻrinishini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? isoformat ISO koʻrinishini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56419,7 +56419,7 @@
       "code": "",
       "id": "S10-T7-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? datetime sana va vaqtni birga ifodalaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? datetime sana va vaqtni birga ifodalaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56470,7 +56470,7 @@
     {
       "topic": 93,
       "sectionId": 10,
-      "family": "S10-T8-F1-concept",
+      "family": "S10-T8-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.8",
       "difficulty": "easy",
@@ -56494,13 +56494,13 @@
       "code": "",
       "id": "S10-T8-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.randint ikkala chegarani ham qamrab oladi.",
+      "prompt": "weekday dushanba uchun 7 qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Tasodifiy qiymatlar (random, secrets)."
+      "why": "Bu fikr notoʻgʻri. timedelta vaqt farqini ifodalaydi."
     },
     {
       "topic": 93,
@@ -56580,7 +56580,7 @@
       "code": "",
       "id": "S10-T8-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.choice ketma-ketlikdan bitta element tanlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random.choice ketma-ketlikdan bitta element tanlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56666,7 +56666,7 @@
       "code": "",
       "id": "S10-T8-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.shuffle roʻyxatni joyida aralashtiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random.shuffle roʻyxatni joyida aralashtiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56752,7 +56752,7 @@
       "code": "",
       "id": "S10-T8-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.seed takrorlanadigan tajriba uchun foydali.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random.seed takrorlanadigan tajriba uchun foydali.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56838,7 +56838,7 @@
       "code": "",
       "id": "S10-T8-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.random 0 dan 1 gacha, 1 kirmaydigan qiymat beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random.random 0 dan 1 gacha, 1 kirmaydigan qiymat beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -56924,7 +56924,7 @@
       "code": "",
       "id": "S10-T8-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random.sample takrorsiz tanlov qiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random.sample takrorsiz tanlov qiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57010,7 +57010,7 @@
       "code": "",
       "id": "S10-T8-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? secrets xavfsizlikka oid tasodifiy qiymatlar uchun moʻljallangan.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? secrets xavfsizlikka oid tasodifiy qiymatlar uchun moʻljallangan.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57096,7 +57096,7 @@
       "code": "",
       "id": "S10-T8-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? random kriptografik tokenlar uchun tavsiya etilmaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? random kriptografik tokenlar uchun tavsiya etilmaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57147,7 +57147,7 @@
     {
       "topic": 94,
       "sectionId": 10,
-      "family": "S10-T9-F1-concept",
+      "family": "S10-T9-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.9",
       "difficulty": "easy",
@@ -57171,13 +57171,13 @@
       "code": "",
       "id": "S10-T9-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? urlencode soʻrov parametrlarini kodlaydi.",
+      "prompt": "randint ikkala chegarani ham chiqarib tashlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Brauzerni ochish va email yuborish."
+      "why": "Bu fikr notoʻgʻri. random.choice ketma-ketlikdan bitta element tanlaydi."
     },
     {
       "topic": 94,
@@ -57257,7 +57257,7 @@
       "code": "",
       "id": "S10-T9-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? quote URL uchun belgilarni kodlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? quote URL uchun belgilarni kodlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57343,7 +57343,7 @@
       "code": "",
       "id": "S10-T9-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? EmailMessage xat obyektini ifodalaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? EmailMessage xat obyektini ifodalaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57429,7 +57429,7 @@
       "code": "",
       "id": "S10-T9-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Subject xat mavzusini bildiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Subject xat mavzusini bildiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57515,7 +57515,7 @@
       "code": "",
       "id": "S10-T9-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? set_content xat matnini belgilaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? set_content xat matnini belgilaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57601,7 +57601,7 @@
       "code": "",
       "id": "S10-T9-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? webbrowser.open brauzer ochishni soʻraydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? webbrowser.open brauzer ochishni soʻraydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57687,7 +57687,7 @@
       "code": "",
       "id": "S10-T9-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? SMTP xat yuborish protokoli.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? SMTP xat yuborish protokoli.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57773,7 +57773,7 @@
       "code": "",
       "id": "S10-T9-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Xat yuborish uchun tarmoq va mos ruxsat talab qilinishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Xat yuborish uchun tarmoq va mos ruxsat talab qilinishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -57824,7 +57824,7 @@
     {
       "topic": 95,
       "sectionId": 10,
-      "family": "S10-T10-F1-concept",
+      "family": "S10-T10-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.10",
       "difficulty": "easy",
@@ -57848,13 +57848,13 @@
       "code": "",
       "id": "S10-T10-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Template $nom oʻrinbosarini qoʻllaydi.",
+      "prompt": "set_content xatni darhol yuboradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Shablonlar (Template)."
+      "why": "Bu fikr notoʻgʻri. quote URL uchun belgilarni kodlaydi."
     },
     {
       "topic": 95,
@@ -57934,7 +57934,7 @@
       "code": "",
       "id": "S10-T10-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? substitute qiymatlarni joylashtiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? substitute qiymatlarni joylashtiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58020,7 +58020,7 @@
       "code": "",
       "id": "S10-T10-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? safe_substitute yetishmayotgan oʻrinbosarni saqlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? safe_substitute yetishmayotgan oʻrinbosarni saqlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58106,7 +58106,7 @@
       "code": "",
       "id": "S10-T10-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? $$ dollar belgisi uchun ishlatiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? $$ dollar belgisi uchun ishlatiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58192,7 +58192,7 @@
       "code": "",
       "id": "S10-T10-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ${nom} oʻrinbosar chegarasini belgilaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? ${nom} oʻrinbosar chegarasini belgilaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58278,7 +58278,7 @@
       "code": "",
       "id": "S10-T10-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Template string modulida joylashgan.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Template string modulida joylashgan.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58364,7 +58364,7 @@
       "code": "",
       "id": "S10-T10-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? substitute yetishmayotgan kalit uchun KeyError chiqarishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? substitute yetishmayotgan kalit uchun KeyError chiqarishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58450,7 +58450,7 @@
       "code": "",
       "id": "S10-T10-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Template oʻrinbosarlari f-satrdagi ixtiyoriy ifodalar emas.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Template oʻrinbosarlari f-satrdagi ixtiyoriy ifodalar emas.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58501,7 +58501,7 @@
     {
       "topic": 96,
       "sectionId": 10,
-      "family": "S10-T11-F1-concept",
+      "family": "S10-T11-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.11",
       "difficulty": "easy",
@@ -58525,13 +58525,13 @@
       "code": "",
       "id": "S10-T11-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? sys.argv argumentlar roʻyxatini beradi.",
+      "prompt": "Template faqat raqamli pozitsion oʻrinbosarlardan foydalanadi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Buyruq satri argumentlari."
+      "why": "Bu fikr notoʻgʻri. substitute qiymatlarni joylashtiradi."
     },
     {
       "topic": 96,
@@ -58611,7 +58611,7 @@
       "code": "",
       "id": "S10-T11-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? sys.argv[0] odatda skript nomi yoki yoʻlini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? sys.argv[0] odatda skript nomi yoki yoʻlini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58697,7 +58697,7 @@
       "code": "",
       "id": "S10-T11-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Buyruq satri argumentlari satr sifatida keladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Buyruq satri argumentlari satr sifatida keladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58783,7 +58783,7 @@
       "code": "",
       "id": "S10-T11-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? argparse argumentlarni tahlil qiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? argparse argumentlarni tahlil qiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58869,7 +58869,7 @@
       "code": "",
       "id": "S10-T11-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? type=int argumentni butun songa aylantirishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? type=int argumentni butun songa aylantirishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -58955,7 +58955,7 @@
       "code": "",
       "id": "S10-T11-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? --help yordam matnini koʻrsatishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? --help yordam matnini koʻrsatishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59041,7 +59041,7 @@
       "code": "",
       "id": "S10-T11-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Pozitsion argumentlar tartibga bogʻliq.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Pozitsion argumentlar tartibga bogʻliq.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59127,7 +59127,7 @@
       "code": "",
       "id": "S10-T11-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? default berilmagan argument uchun standart qiymat belgilashi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? default berilmagan argument uchun standart qiymat belgilashi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59178,7 +59178,7 @@
     {
       "topic": 97,
       "sectionId": 10,
-      "family": "S10-T12-F1-concept",
+      "family": "S10-T12-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.12",
       "difficulty": "easy",
@@ -59202,13 +59202,13 @@
       "code": "",
       "id": "S10-T12-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? shlex.split qobiq uslubidagi satrni qismlarga ajratadi.",
+      "prompt": "sys.argv faqat butun sonlardan iborat.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Tashqi dasturlarni ishga tushirish."
+      "why": "Bu fikr notoʻgʻri. sys.argv[0] odatda skript nomi yoki yoʻlini beradi."
     },
     {
       "topic": 97,
@@ -59288,7 +59288,7 @@
       "code": "",
       "id": "S10-T12-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? shlex.join argumentlarni qobiq uslubida birlashtiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? shlex.join argumentlarni qobiq uslubida birlashtiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59374,7 +59374,7 @@
       "code": "",
       "id": "S10-T12-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? subprocess.run tashqi jarayonni kutishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? subprocess.run tashqi jarayonni kutishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59460,7 +59460,7 @@
       "code": "",
       "id": "S10-T12-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? returncode jarayonning yakunlanish kodini bildiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? returncode jarayonning yakunlanish kodini bildiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59546,7 +59546,7 @@
       "code": "",
       "id": "S10-T12-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? capture_output chiqish oqimlarini ushlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? capture_output chiqish oqimlarini ushlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59632,7 +59632,7 @@
       "code": "",
       "id": "S10-T12-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? timeout kutish vaqtini cheklaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? timeout kutish vaqtini cheklaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59718,7 +59718,7 @@
       "code": "",
       "id": "S10-T12-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? check=True muvaffaqiyatsiz yakunlanishda istisno chiqarishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? check=True muvaffaqiyatsiz yakunlanishda istisno chiqarishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59804,7 +59804,7 @@
       "code": "",
       "id": "S10-T12-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Ishonchsiz matnni shell=True bilan ishlatish xavfli.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Ishonchsiz matnni shell=True bilan ishlatish xavfli.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -59855,7 +59855,7 @@
     {
       "topic": 98,
       "sectionId": 10,
-      "family": "S10-T13-F1-concept",
+      "family": "S10-T13-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.13",
       "difficulty": "easy",
@@ -59879,13 +59879,13 @@
       "code": "",
       "id": "S10-T13-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? math.sqrt kvadrat ildizni hisoblaydi.",
+      "prompt": "returncode har doim nol boʻladi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Math moduli."
+      "why": "Bu fikr notoʻgʻri. shlex.join argumentlarni qobiq uslubida birlashtiradi."
     },
     {
       "topic": 98,
@@ -59965,7 +59965,7 @@
       "code": "",
       "id": "S10-T13-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? floor pastdagi butun songa yaxlitlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? floor pastdagi butun songa yaxlitlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60051,7 +60051,7 @@
       "code": "",
       "id": "S10-T13-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ceil yuqoridagi butun songa yaxlitlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? ceil yuqoridagi butun songa yaxlitlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60137,7 +60137,7 @@
       "code": "",
       "id": "S10-T13-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? gcd eng katta umumiy boʻluvchini hisoblaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? gcd eng katta umumiy boʻluvchini hisoblaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60223,7 +60223,7 @@
       "code": "",
       "id": "S10-T13-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? isqrt butun kvadrat ildizni hisoblaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? isqrt butun kvadrat ildizni hisoblaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60309,7 +60309,7 @@
       "code": "",
       "id": "S10-T13-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? factorial manfiy boʻlmagan butun son faktorialini hisoblaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? factorial manfiy boʻlmagan butun son faktorialini hisoblaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60395,7 +60395,7 @@
       "code": "",
       "id": "S10-T13-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? math.pi pi sonining yaqin qiymati.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? math.pi pi sonining yaqin qiymati.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60481,7 +60481,7 @@
       "code": "",
       "id": "S10-T13-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? math.fabs mutlaq qiymatni float sifatida beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? math.fabs mutlaq qiymatni float sifatida beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60532,7 +60532,7 @@
     {
       "topic": 99,
       "sectionId": 10,
-      "family": "S10-T14-F1-concept",
+      "family": "S10-T14-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.14",
       "difficulty": "easy",
@@ -60556,13 +60556,13 @@
       "code": "",
       "id": "S10-T14-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? re.findall barcha mos kelishlarni topadi.",
+      "prompt": "math.floor yuqoriga yaxlitlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Muntazam ifodalar (RegEx)."
+      "why": "Bu fikr notoʻgʻri. floor pastdagi butun songa yaxlitlaydi."
     },
     {
       "topic": 99,
@@ -60642,7 +60642,7 @@
       "code": "",
       "id": "S10-T14-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? re.search satr ichidan moslik qidiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? re.search satr ichidan moslik qidiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60728,7 +60728,7 @@
       "code": "",
       "id": "S10-T14-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? re.fullmatch butun satr mosligini tekshiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? re.fullmatch butun satr mosligini tekshiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60814,7 +60814,7 @@
       "code": "",
       "id": "S10-T14-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? re.sub mos qismlarni almashtiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? re.sub mos qismlarni almashtiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60900,7 +60900,7 @@
       "code": "",
       "id": "S10-T14-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? \\d raqam belgilariga mos keladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? \\d raqam belgilariga mos keladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -60986,7 +60986,7 @@
       "code": "",
       "id": "S10-T14-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? + oldingi elementning bir yoki koʻp takrorini bildiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? + oldingi elementning bir yoki koʻp takrorini bildiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61072,7 +61072,7 @@
       "code": "",
       "id": "S10-T14-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? ^ satr boshiga mos kelishi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? ^ satr boshiga mos kelishi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61158,7 +61158,7 @@
       "code": "",
       "id": "S10-T14-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? re.split andoza boʻyicha boʻladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? re.split andoza boʻyicha boʻladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61209,7 +61209,7 @@
     {
       "topic": 100,
       "sectionId": 10,
-      "family": "S10-T15-F1-concept",
+      "family": "S10-T15-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.15",
       "difficulty": "easy",
@@ -61233,13 +61233,13 @@
       "code": "",
       "id": "S10-T15-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? itertools.count cheksiz iterator yaratishi mumkin.",
+      "prompt": "re.fullmatch faqat prefiksga mos keladi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: itertools: kombinatorika va iteratorlar."
+      "why": "Bu fikr notoʻgʻri. re.search satr ichidan moslik qidiradi."
     },
     {
       "topic": 100,
@@ -61319,7 +61319,7 @@
       "code": "",
       "id": "S10-T15-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? islice iteratorning cheklangan qismini oladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? islice iteratorning cheklangan qismini oladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61405,7 +61405,7 @@
       "code": "",
       "id": "S10-T15-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? permutations tartibli joylashtirishlarni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? permutations tartibli joylashtirishlarni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61491,7 +61491,7 @@
       "code": "",
       "id": "S10-T15-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? combinations tartibni hisobga olmagan tanlovlarni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? combinations tartibni hisobga olmagan tanlovlarni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61577,7 +61577,7 @@
       "code": "",
       "id": "S10-T15-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? product Dekart koʻpaytmasini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? product Dekart koʻpaytmasini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61663,7 +61663,7 @@
       "code": "",
       "id": "S10-T15-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? chain iteratorlarni ketma-ket birlashtiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? chain iteratorlarni ketma-ket birlashtiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61749,7 +61749,7 @@
       "code": "",
       "id": "S10-T15-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? repeat qiymatni takrorlaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? repeat qiymatni takrorlaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61835,7 +61835,7 @@
       "code": "",
       "id": "S10-T15-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? cycle elementlarni takroriy aylantiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? cycle elementlarni takroriy aylantiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -61886,7 +61886,7 @@
     {
       "topic": 101,
       "sectionId": 10,
-      "family": "S10-T16-F1-concept",
+      "family": "S10-T16-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.16",
       "difficulty": "easy",
@@ -61910,13 +61910,13 @@
       "code": "",
       "id": "S10-T16-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Decimal oʻnlik hisoblash uchun ishlatiladi.",
+      "prompt": "combinations barcha permutatsiyalarni qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Aniq hisob: decimal va fractions."
+      "why": "Bu fikr notoʻgʻri. islice iteratorning cheklangan qismini oladi."
     },
     {
       "topic": 101,
@@ -61996,7 +61996,7 @@
       "code": "",
       "id": "S10-T16-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62082,7 +62082,7 @@
       "code": "",
       "id": "S10-T16-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Fraction ratsional sonni ifodalaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Fraction ratsional sonni ifodalaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62168,7 +62168,7 @@
       "code": "",
       "id": "S10-T16-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Fraction kasrni qisqartiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Fraction kasrni qisqartiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62254,7 +62254,7 @@
       "code": "",
       "id": "S10-T16-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? numerator suratni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? numerator suratni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62340,7 +62340,7 @@
       "code": "",
       "id": "S10-T16-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? denominator maxrajni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? denominator maxrajni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62426,7 +62426,7 @@
       "code": "",
       "id": "S10-T16-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? float barcha oʻnlik kasrlarni aniq ifodalay olmaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? float barcha oʻnlik kasrlarni aniq ifodalay olmaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62512,7 +62512,7 @@
       "code": "",
       "id": "S10-T16-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? quantize Decimal qiymatining aniqligini belgilashi mumkin.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? quantize Decimal qiymatining aniqligini belgilashi mumkin.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62563,7 +62563,7 @@
     {
       "topic": 102,
       "sectionId": 10,
-      "family": "S10-T17-F1-concept",
+      "family": "S10-T17-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.17",
       "difficulty": "easy",
@@ -62587,13 +62587,13 @@
       "code": "",
       "id": "S10-T17-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? calendar.isleap kabisa yilini tekshiradi.",
+      "prompt": "Fraction kasrlarni hech qachon qisqartirmaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Taqvim, vaqt va kod tezligi."
+      "why": "Bu fikr notoʻgʻri. Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin."
     },
     {
       "topic": 102,
@@ -62673,7 +62673,7 @@
       "code": "",
       "id": "S10-T17-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62759,7 +62759,7 @@
       "code": "",
       "id": "S10-T17-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? calendar.weekday dushanba uchun 0 qaytaradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? calendar.weekday dushanba uchun 0 qaytaradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62845,7 +62845,7 @@
       "code": "",
       "id": "S10-T17-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? time.perf_counter davomiylikni oʻlchash uchun mos.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? time.perf_counter davomiylikni oʻlchash uchun mos.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -62931,7 +62931,7 @@
       "code": "",
       "id": "S10-T17-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? time.sleep bajarilishni vaqtincha toʻxtatadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? time.sleep bajarilishni vaqtincha toʻxtatadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63017,7 +63017,7 @@
       "code": "",
       "id": "S10-T17-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? timeit kichik kodlarni vaqt boʻyicha solishtirishga yordam beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? timeit kichik kodlarni vaqt boʻyicha solishtirishga yordam beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63103,7 +63103,7 @@
       "code": "",
       "id": "S10-T17-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? 2000 kabisa yili.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? 2000 kabisa yili.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63189,7 +63189,7 @@
       "code": "",
       "id": "S10-T17-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? 1900 kabisa yili emas.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? 1900 kabisa yili emas.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63240,7 +63240,7 @@
     {
       "topic": 103,
       "sectionId": 10,
-      "family": "S10-T18-F1-concept",
+      "family": "S10-T18-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.18",
       "difficulty": "easy",
@@ -63264,13 +63264,13 @@
       "code": "",
       "id": "S10-T18-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? hashlib.sha256 xesh obyektini yaratadi.",
+      "prompt": "1900 kabisa yili.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Xesh va dayjestlar (hashlib)."
+      "why": "Bu fikr notoʻgʻri. calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi."
     },
     {
       "topic": 103,
@@ -63350,7 +63350,7 @@
       "code": "",
       "id": "S10-T18-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? hexdigest xeshni oʻn oltilik satr sifatida beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? hexdigest xeshni oʻn oltilik satr sifatida beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63436,7 +63436,7 @@
       "code": "",
       "id": "S10-T18-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? digest xesh baytlarini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? digest xesh baytlarini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63522,7 +63522,7 @@
       "code": "",
       "id": "S10-T18-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? SHA-256 dayjesti 32 bayt.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? SHA-256 dayjesti 32 bayt.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63608,7 +63608,7 @@
       "code": "",
       "id": "S10-T18-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? SHA-256 hexdigest uzunligi 64 belgi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? SHA-256 hexdigest uzunligi 64 belgi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63694,7 +63694,7 @@
       "code": "",
       "id": "S10-T18-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Bir xil maʼlumot bir xil algoritmda bir xil xesh beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Bir xil maʼlumot bir xil algoritmda bir xil xesh beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63780,7 +63780,7 @@
       "code": "",
       "id": "S10-T18-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Xesh shifrlash bilan bir xil emas.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Xesh shifrlash bilan bir xil emas.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63866,7 +63866,7 @@
       "code": "",
       "id": "S10-T18-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? update xeshga qoʻshimcha baytlarni uzatadi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? update xeshga qoʻshimcha baytlarni uzatadi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -63917,7 +63917,7 @@
     {
       "topic": 104,
       "sectionId": 10,
-      "family": "S10-T19-F1-concept",
+      "family": "S10-T19-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.19",
       "difficulty": "easy",
@@ -63941,13 +63941,13 @@
       "code": "",
       "id": "S10-T19-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? pickle.dumps obyektni baytlarga aylantiradi.",
+      "prompt": "SHA-256 hexdigest 32 belgidan iborat.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Obyektlarni saqlash: pickle va shelve."
+      "why": "Bu fikr notoʻgʻri. hexdigest xeshni oʻn oltilik satr sifatida beradi."
     },
     {
       "topic": 104,
@@ -64027,7 +64027,7 @@
       "code": "",
       "id": "S10-T19-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? pickle.loads baytlardan obyektni tiklaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? pickle.loads baytlardan obyektni tiklaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64113,7 +64113,7 @@
       "code": "",
       "id": "S10-T19-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Ishonchsiz pickle maʼlumotini yuklash xavfli.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? Ishonchsiz pickle maʼlumotini yuklash xavfli.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64199,7 +64199,7 @@
       "code": "",
       "id": "S10-T19-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? shelve lugʻatga oʻxshash doimiy saqlashni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? shelve lugʻatga oʻxshash doimiy saqlashni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64285,7 +64285,7 @@
       "code": "",
       "id": "S10-T19-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? pickle.dump faylga serializatsiya qiladi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? pickle.dump faylga serializatsiya qiladi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64371,7 +64371,7 @@
       "code": "",
       "id": "S10-T19-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? pickle.load fayldan obyektni tiklaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? pickle.load fayldan obyektni tiklaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64457,7 +64457,7 @@
       "code": "",
       "id": "S10-T19-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? JSON va pickle formatlari bir xil emas.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? JSON va pickle formatlari bir xil emas.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64543,7 +64543,7 @@
       "code": "",
       "id": "S10-T19-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? shelve kalitlari satr boʻlishi kerak.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? shelve kalitlari satr boʻlishi kerak.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64594,7 +64594,7 @@
     {
       "topic": 105,
       "sectionId": 10,
-      "family": "S10-T20-F1-concept",
+      "family": "S10-T20-F1-concept-missing",
       "origin": "academy-stdlib-adapted",
       "sourceLesson": "10.20",
       "difficulty": "easy",
@@ -64618,13 +64618,13 @@
       "code": "",
       "id": "S10-T20-F1-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? Path obyektlarini / operatori bilan birlashtirish mumkin.",
+      "prompt": "Ishonchsiz pickle maʼlumotini yuklash har doim xavfsiz.",
       "options": [
         "Rost",
         "Yolg‘on"
       ],
       "answer": "Yolg‘on",
-      "why": "Bu fikr boshqa mavzuga tegishli: Yoʻllar bilan ishlash (pathlib)."
+      "why": "Bu fikr notoʻgʻri. pickle.loads baytlardan obyektni tiklaydi."
     },
     {
       "topic": 105,
@@ -64704,7 +64704,7 @@
       "code": "",
       "id": "S10-T20-F2-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? name faylning oxirgi nomini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? name faylning oxirgi nomini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64790,7 +64790,7 @@
       "code": "",
       "id": "S10-T20-F3-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? stem oxirgi kengaytmasiz nomni beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? stem oxirgi kengaytmasiz nomni beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64876,7 +64876,7 @@
       "code": "",
       "id": "S10-T20-F4-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? suffix oxirgi kengaytmani beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? suffix oxirgi kengaytmani beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -64962,7 +64962,7 @@
       "code": "",
       "id": "S10-T20-F5-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? parent ota katalog yoʻlini beradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? parent ota katalog yoʻlini beradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -65048,7 +65048,7 @@
       "code": "",
       "id": "S10-T20-F6-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? as_posix yoʻlni / bilan ifodalaydi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? as_posix yoʻlni / bilan ifodalaydi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -65134,7 +65134,7 @@
       "code": "",
       "id": "S10-T20-F7-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? exists yoʻl mavjudligini tekshiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? exists yoʻl mavjudligini tekshiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
@@ -65220,7 +65220,7 @@
       "code": "",
       "id": "S10-T20-F8-contrast-tf",
       "kind": "tf",
-      "prompt": "Quyidagi fikr aynan ushbu mavzuga tegishli asosiy tushunchami? is_file oddiy fayl mavjudligini tekshiradi.",
+      "prompt": "Quyidagi fikr aynan tanlangan mavzuning asosiy tushunchasini ifodalaydimi? is_file oddiy fayl mavjudligini tekshiradi.",
       "options": [
         "Rost",
         "Yolg‘on"
