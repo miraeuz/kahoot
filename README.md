@@ -156,3 +156,7 @@ Curriculum release scope is now complete at sections 2–13: 12 sections, 130 to
 ## V4.1 RC2 — Expanded Universe
 
 202 selectable avatars across ten collections. Existing IDs preserved; server validates every group and index. All new artwork was supplied by the project owner. Confirm rights before public/commercial distribution. Host Studio shows real current-room and curriculum counts, searchable read-only avatar library, and current-room avatar usage; no invented analytics or new multi-room architecture. The landing wordmark is lowercase mirae, rendered using locally served Three.js 0.170.0, with a static fallback, motion preference and visibility-aware cleanup. Run npm install once to provision the Three.js assets; the server continues to work with the static fallback if the optional assets have not been provisioned. Docker provisions them during build. No changes to scoring, quiz or judge.
+
+## V4.2 RC1 — Team Arena
+
+Host-led classroom game inspired by Baamboozle: 2–8 teams, 8/16/24/32 numbered tiles, selected curriculum sections, answer reveal, manual correct/incorrect adjudication, optional power tiles, revision-checked server state, resume and tied winners. Team play is projected from the host computer, not a second student PIN room. Existing multiplayer rooms and judge remain separate. The same existing state file stores the team game; persistence across infrastructure resets depends on the hosting volume. No answer-bank access for guest or student tokens.

@@ -1,13 +1,13 @@
 {
   "name": "mirae-arena",
-  "version": "4.1.0-rc.2",
+  "version": "4.2.0-rc.1",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
     "dev": "node server.mjs",
     "test": "node --test tests/*.test.mjs",
-    "build": "node --check server.mjs && node --check public/app.js && node --check question-selection.mjs && node --check public/mirae-orbit.js && node --check scripts/vendor-three.mjs",
+    "build": "node --check team-arena.mjs && node --check public/team-arena.js && node --check server.mjs && node --check public/app.js && node --check question-selection.mjs && node --check public/mirae-orbit.js && node --check scripts/vendor-three.mjs",
     "postinstall": "node scripts/vendor-three.mjs"
   },
   "engines": {
