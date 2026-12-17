@@ -130,3 +130,8 @@ Academy course and object_workbooks, advanced_objects, model_modules at ae73a9b2
 ## V4 RC7 — Modullar va paketlar
 
 Source: Academy course.json, model_modules/9.1–9.2 and package_labs/9.3–9.6 at ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1. Adds 192 quiz variants and 18 coding tasks (54 cases). Package and relative-import quiz snippets use a documented synthetic package in trusted CI fixtures only. Coding tasks for package layout, relative imports and module search are data-model exercises, not multi-file projects. Judge supports math aliases, named allowlisted math imports, public interpreted-object getattr/hasattr/callable/dir, and a fixed script __name__. No real sys.path, arbitrary module loading, private introspection or filesystem access. Existing releases retained. Full verification required.
+
+
+## V4 RC8 — Standart kutubxona
+
+Section 10 adds 20 lessons, 640 quiz variants and 60 coding problems with 180 cases. Coding tasks model library operations with bounded existing interpreter primitives; they do not enable filesystem, subprocess, networking or unsafe deserialization. Only the existing restricted math imports are available. Total: 105 topics, 3,424 questions, 268 problems. Release requires CI verification.
