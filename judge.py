@@ -1,4 +1,4 @@
-"""Bounded interpreter for the straight-line Python subset taught in the unit.
+"""Bounded AST interpreter for Python fundamentals, operators and control flow.
 Never compiles or executes submitted Python; evaluates explicitly allowed AST nodes.
 """
 import ast,json,sys,operator as op,math,io,tokenize
@@ -8,8 +8,10 @@ BUILT={f.__name__:f for f in (int,float,str,bool,abs,len,min,max,round,pow,divmo
 METHODS=set('upper lower title capitalize swapcase strip lstrip rstrip find count startswith endswith replace split join isdigit isalpha isupper islower'.split())
 MATH={k:getattr(math,k) for k in ('sqrt','ceil','floor','gcd','fabs','pi')}
 class Invalid(Exception): pass
+class LoopBreak(Exception): pass
+class LoopContinue(Exception): pass
 class Runner:
- def __init__(self,inp): self.vars={};self.lines=iter(inp.splitlines());self.out='';self.steps=0
+ def __init__(self,inp): self.vars={};self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
  def guard(self,v):
   if type(v) is int and v.bit_length()>4096:raise Invalid('Son juda katta')
   if isinstance(v,(str,list,tuple)) and len(v)>8192:raise Invalid('Qiymat juda katta')
@@ -21,9 +23,15 @@ class Runner:
   if isinstance(o,ast.Mod) and isinstance(a,str):raise Invalid('Eski formatlash qo‘llanmaydi')
   if type(o) not in B:raise Invalid('Amal qo‘llanmaydi')
   return self.guard(B[type(o)](a,b))
- def expr(self,n):
+ def tick(self):
   self.steps+=1
-  if self.steps>3000:raise Invalid('Amallar chegarasi')
+  if self.steps>12000:raise Invalid('Amallar chegarasi')
+ def sequence(self,v):
+  if type(v) not in (str,list,tuple,range):raise Invalid('Iterable qo‘llanmaydi')
+  if len(v)>1000:raise Invalid('Iterable chegarasi')
+  return v
+ def expr(self,n):
+  self.tick()
   e=self.expr
   if isinstance(n,ast.Constant):return self.guard(n.value)
   if isinstance(n,ast.Name):
@@ -80,6 +88,21 @@ class Runner:
      if len(args)!=2 or kw:raise Invalid('pow(a,b) ishlating')
      return self.calc(ast.Pow(),*args)
     if name=='isinstance' and len(args)==2 and args[1] in (int,float,str,bool,complex):return isinstance(*args)
+    if name=='range':
+     if kw or not 1<=len(args)<=3 or any(type(a) is not int for a in args):raise Invalid('range argumentlari')
+     return self.sequence(range(*args))
+    if name=='enumerate':
+     if kw or not 1<=len(args)<=2 or (len(args)==2 and type(args[1]) is not int):raise Invalid('enumerate argumentlari')
+     return self.guard(list(enumerate(self.sequence(args[0]),*args[1:])))
+    if name=='zip':
+     if kw or len(args)>4:raise Invalid('zip argumentlari')
+     return self.guard(list(zip(*(self.sequence(a) for a in args))))
+    if name=='sorted':
+     if len(args)!=1 or set(kw)-{'reverse'} or ('reverse' in kw and type(kw['reverse']) is not bool):raise Invalid('sorted argumentlari')
+     return self.guard(sorted(self.sequence(args[0]),**kw))
+    if name in ('list','tuple'):
+     if kw or len(args)>1:raise Invalid('Iterable argumentlari')
+     return self.guard((list if name=='list' else tuple)(self.sequence(args[0]) if args else ()))
     if name in BUILT:return self.guard(BUILT[name](*args,**kw))
    if isinstance(n.func,ast.Attribute):
     attr=n.func.attr
@@ -95,18 +118,56 @@ class Runner:
   elif isinstance(t,(ast.Tuple,ast.List)) and len(t.elts)==len(v):
    for a,b in zip(t.elts,v):self.assign(a,b)
   else:raise Invalid('Qiymat berish shakli qo‘llanmaydi')
- def run(self,code):
-  tree=ast.parse(code)
-  if len(list(ast.walk(tree)))>1000:raise Invalid('Kod juda uzun')
-  for n in tree.body:
+ def match(self,p,v):
+  self.tick()
+  if isinstance(p,ast.MatchValue) and isinstance(p.value,(ast.Constant,ast.UnaryOp)):return v==self.expr(p.value)
+  if isinstance(p,ast.MatchSingleton):return v is p.value
+  if isinstance(p,ast.MatchAs) and p.pattern is None and p.name is None:return True
+  if isinstance(p,ast.MatchOr):return any(self.match(x,v) for x in p.patterns)
+  raise Invalid('Faqat literal, | va _ match naqshlari')
+ def block(self,nodes):
+  for n in nodes:
+   self.tick()
    if isinstance(n,ast.Assign):
     v=self.expr(n.value)
     for t in n.targets:self.assign(t,v)
    elif isinstance(n,ast.AugAssign) and isinstance(n.target,ast.Name):self.assign(n.target,self.calc(n.op,self.expr(n.target),self.expr(n.value)))
    elif isinstance(n,ast.Expr):self.expr(n.value)
    elif isinstance(n,ast.Import) and len(n.names)==1 and n.names[0].name=='math' and n.names[0].asname is None:self.vars['math']='math'
-   else:raise Invalid('Faqat chiziqli kod; qo‘llanmaydigan buyruq: '+type(n).__name__)
+   elif isinstance(n,ast.Pass):pass
+   elif isinstance(n,ast.If):self.block(n.body if self.expr(n.test) else n.orelse)
+   elif isinstance(n,ast.Match):
+    v=self.expr(n.subject)
+    for c in n.cases:
+     if self.match(c.pattern,v) and (c.guard is None or self.expr(c.guard)):
+      self.block(c.body);break
+   elif isinstance(n,(ast.For,ast.While)):
+    self.loop_depth+=1
+    stopped=False
+    try:
+     if isinstance(n,ast.For):
+      for v in self.sequence(self.expr(n.iter)):
+       self.tick();self.assign(n.target,v)
+       try:self.block(n.body)
+       except LoopContinue:continue
+       except LoopBreak:stopped=True;break
+     else:
+      while self.expr(n.test):
+       self.tick()
+       try:self.block(n.body)
+       except LoopContinue:continue
+       except LoopBreak:stopped=True;break
+    finally:self.loop_depth-=1
+    if not stopped:self.block(n.orelse)
+   elif isinstance(n,ast.Break) and self.loop_depth:raise LoopBreak()
+   elif isinstance(n,ast.Continue) and self.loop_depth:raise LoopContinue()
+   else:raise Invalid('Qo‘llanmaydigan buyruq: '+type(n).__name__)
+ def run(self,code):
+  tree=ast.parse(code)
+  if len(list(ast.walk(tree)))>1000:raise Invalid('Kod juda uzun')
+  self.block(tree.body)
   return self.out.removesuffix('\n')
+
 def check(code,problem,visible=False):
  results=[]
  if problem['id']=='P04' and not any(t.type==tokenize.COMMENT for t in tokenize.generate_tokens(io.StringIO(code).readline)):return {'passed':False,'error':'Kamida bitta izoh yozing.','cases':[]}

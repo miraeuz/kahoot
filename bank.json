@@ -155,6 +155,54 @@
       "source": "3.10",
       "title": "Qisqa tutashuv (short-circuit)",
       "sectionId": 3
+    },
+    {
+      "id": 27,
+      "source": "4.1",
+      "title": "if / elif / else",
+      "sectionId": 4
+    },
+    {
+      "id": 28,
+      "source": "4.2",
+      "title": "Ichma-ich if va pass",
+      "sectionId": 4
+    },
+    {
+      "id": 29,
+      "source": "4.3",
+      "title": "match-case",
+      "sectionId": 4
+    },
+    {
+      "id": 30,
+      "source": "4.4",
+      "title": "for sikli va for…else",
+      "sectionId": 4
+    },
+    {
+      "id": 31,
+      "source": "4.5",
+      "title": "Ichma-ich sikllar",
+      "sectionId": 4
+    },
+    {
+      "id": 32,
+      "source": "4.6",
+      "title": "while sikli va cheksiz sikllar",
+      "sectionId": 4
+    },
+    {
+      "id": 33,
+      "source": "4.7",
+      "title": "Iterable obyektlar",
+      "sectionId": 4
+    },
+    {
+      "id": 34,
+      "source": "4.8",
+      "title": "range()",
+      "sectionId": 4
     }
   ],
   "questions": [
@@ -16061,6 +16109,4550 @@
       "answer": "Yolg‘on",
       "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"55\\n3\"",
       "seconds": 25
+    },
+    {
+      "id": "S4-T1-F1-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=2\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "musbat\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F1-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=2\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F1-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=2\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F1-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "if sharti yolg‘on bo‘lsa, uning bloki bajarilmaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F2-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=-3\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "manfiy\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F2-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=-3\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F2-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=-3\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"musbat\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F2-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nBoshlanish\". Rostmi?",
+      "code": "x=-11\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F3-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=4\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "musbat\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F3-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=4\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F3-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=4\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F3-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nTugadi\". Rostmi?",
+      "code": "x=12\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"musbat\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F4-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=-5\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "manfiy\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F4-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=-5\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F4-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=-5\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"musbat\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F4-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nBoshlanish\". Rostmi?",
+      "code": "x=-13\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F5-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=6\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "musbat\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F5-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=6\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F5-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=6\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F5-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nTugadi\". Rostmi?",
+      "code": "x=14\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"musbat\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F6-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=-7\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "manfiy\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F6-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=-7\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F6-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=-7\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"musbat\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F6-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nBoshlanish\". Rostmi?",
+      "code": "x=-15\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F7-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=8\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "musbat\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F7-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=8\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F7-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=8\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"musbat\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F7-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nTugadi\". Rostmi?",
+      "code": "x=16\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"musbat\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T1-F8-output",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=-9\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "manfiy\nTugadi",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F8-missing",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkinchi shartning kalit so‘zini yozing.",
+      "code": "x=-9\nif x>0:\n    print(\"musbat\")\n___ x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [],
+      "answer": "elif",
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F8-multi",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=-9\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\"",
+        "1-qator: \"musbat\"",
+        "2-qator: \"Boshlanish\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"Tugadi\""
+      ],
+      "why": "if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T1-F8-concept-tf",
+      "topic": 27,
+      "sectionId": 4,
+      "family": "S4-T1-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"musbat\\nBoshlanish\". Rostmi?",
+      "code": "x=-17\nif x>0:\n    print(\"musbat\")\nelif x<0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")\nprint(\"Tugadi\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nTugadi\". if va elif shartlari ketma-ket tekshiriladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F1-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=2\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [],
+      "answer": "juft\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F1-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=2\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F1-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=2\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"toq\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F1-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "pass butun dasturni to‘xtatadi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F2-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=3\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "3\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F2-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=3\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F2-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=3\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"0\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F2-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"0\\nNO\". Rostmi?",
+      "code": "x=11\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"11\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F3-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=4\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [],
+      "answer": "juft\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F3-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=4\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F3-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=4\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"toq\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F3-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"juft\\nOK\". Rostmi?",
+      "code": "x=12\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"juft\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F4-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=5\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "5\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F4-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=5\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F4-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=5\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"0\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F4-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"0\\nNO\". Rostmi?",
+      "code": "x=13\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F5-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=6\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [],
+      "answer": "juft\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F5-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=6\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F5-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=6\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"toq\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F5-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"juft\\nOK\". Rostmi?",
+      "code": "x=14\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"juft\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F6-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=7\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "7\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F6-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=7\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F6-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=7\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"0\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F6-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"0\\nNO\". Rostmi?",
+      "code": "x=15\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"15\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F7-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=8\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [],
+      "answer": "juft\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F7-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=8\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F7-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=8\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"toq\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"juft\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F7-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"juft\\nOK\". Rostmi?",
+      "code": "x=16\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"juft\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T2-F8-output",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=9\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "9\nOK",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F8-missing",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bo‘sh blok uchun Python kalit so‘zini yozing.",
+      "code": "x=9\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        ___\nprint(x)\nprint(\"OK\")",
+      "options": [],
+      "answer": "pass",
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F8-multi",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=9\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"0\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "pass hech qanday amal bajarmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T2-F8-concept-tf",
+      "topic": 28,
+      "sectionId": 4,
+      "family": "S4-T2-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"0\\nNO\". Rostmi?",
+      "code": "x=17\nif x>0:\n    if x%2==0:\n        print(\"juft\")\n    else:\n        pass\nprint(x)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"17\\nOK\". pass hech qanday amal bajarmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F1-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "A\n1",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F1-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F1-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\"",
+        "1-qator: \"C\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F1-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "match-case Python 3.10 dan boshlab mavjud.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F2-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "C\n3",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F2-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F2-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\"",
+        "1-qator: \"A\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F2-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n2\". Rostmi?",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"C\\n3\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F3-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "A\n1",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F3-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F3-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\"",
+        "1-qator: \"C\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F3-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n1\". Rostmi?",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"A\\n1\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F4-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "C\n3",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F4-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F4-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\"",
+        "1-qator: \"A\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F4-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n2\". Rostmi?",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"C\\n3\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F5-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "A\n1",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F5-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F5-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\"",
+        "1-qator: \"C\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F5-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n1\". Rostmi?",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"A\\n1\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F6-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "C\n3",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F6-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F6-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\"",
+        "1-qator: \"A\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F6-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n2\". Rostmi?",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"C\\n3\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F7-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "A\n1",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F7-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F7-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\"",
+        "1-qator: \"C\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"A\"",
+        "2-qator: \"1\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F7-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n1\". Rostmi?",
+      "code": "n=1\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"A\\n1\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T3-F8-output",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "C\n3",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F8-missing",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Qolgan barcha qiymatlarga mos keladigan naqshni yozing.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case ___:\n        print(\"C\")\nprint(n)",
+      "options": [],
+      "answer": "_",
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F8-multi",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\"",
+        "1-qator: \"A\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"C\"",
+        "2-qator: \"3\""
+      ],
+      "why": "case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T3-F8-concept-tf",
+      "topic": 29,
+      "sectionId": 4,
+      "family": "S4-T3-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"A\\n2\". Rostmi?",
+      "code": "n=3\nmatch n:\n    case 1:\n        print(\"A\")\n    case 2:\n        print(\"B\")\n    case _:\n        print(\"C\")\nprint(n)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"C\\n3\". case _ boshqa moslik bo‘lmaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F1-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "6\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F1-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F1-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"3\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F1-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "for siklida break bajarilsa, for…else bloki bajariladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F2-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "10\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F2-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F2-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"4\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F2-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"7\\nNO\". Rostmi?",
+      "code": "s=0\nfor k in range(1,8):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"28\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F3-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "15\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F3-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F3-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"15\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"5\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"15\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F3-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"6\\nOK\". Rostmi?",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"6\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F4-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,7):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "21\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F4-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,7):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F4-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,7):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"21\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"6\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"21\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F4-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"4\\nNO\". Rostmi?",
+      "code": "s=0\nfor k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"10\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F5-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,8):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "28\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F5-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,8):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F5-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,8):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"7\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F5-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"15\\nOK\". Rostmi?",
+      "code": "s=0\nfor k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"15\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F6-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "6\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F6-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F6-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"3\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F6-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"6\\nNO\". Rostmi?",
+      "code": "s=0\nfor k in range(1,7):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"21\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F7-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "10\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F7-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F7-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,5):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"4\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F7-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"28\\nOK\". Rostmi?",
+      "code": "s=0\nfor k in range(1,8):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"28\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T4-F8-output",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "15\nOK",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F8-missing",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ketma-ketlik bo‘ylab yuruvchi sikl kalit so‘zi.",
+      "code": "s=0\n___ k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [],
+      "answer": "for",
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F8-multi",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor k in range(1,6):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"15\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"5\"",
+        "2-qator: \"NO\""
+      ],
+      "answer": [
+        "1-qator: \"15\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "for else sikl break siz tugaganda bajariladi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T4-F8-concept-tf",
+      "topic": 30,
+      "sectionId": 4,
+      "family": "S4-T4-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"3\\nNO\". Rostmi?",
+      "code": "s=0\nfor k in range(1,4):\n    s+=k\nelse:\n    print(s)\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"6\\nOK\". for else sikl break siz tugaganda bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F1-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(2):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(2+2)",
+      "options": [],
+      "answer": "4\n4",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F1-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(2):\n    for k in ___(2):\n        s+=1\nprint(s)\nprint(2+2)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F1-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(2):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(2+2)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\"",
+        "1-qator: \"4!\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F1-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "3 ta tashqi va 4 ta ichki qadam jami 12 ta ichki amal beradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F2-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(3):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(3+3)",
+      "options": [],
+      "answer": "9\n6",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F2-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(3):\n    for k in ___(3):\n        s+=1\nprint(s)\nprint(3+3)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F2-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(3):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(3+3)",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"6\"",
+        "1-qator: \"6\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"6\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F2-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"13\\n23\". Rostmi?",
+      "code": "s=0\nfor i in range(11):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(11+2)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"22\\n13\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F3-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(4):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(4+4)",
+      "options": [],
+      "answer": "16\n8",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F3-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(4):\n    for k in ___(4):\n        s+=1\nprint(s)\nprint(4+4)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F3-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(4):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(4+4)",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"8\"",
+        "1-qator: \"8\"",
+        "2-qator: \"17\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"8\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F3-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"36\\n15\". Rostmi?",
+      "code": "s=0\nfor i in range(12):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(12+3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"36\\n15\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F4-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(5):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(5+2)",
+      "options": [],
+      "answer": "10\n7",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F4-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(5):\n    for k in ___(2):\n        s+=1\nprint(s)\nprint(5+2)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F4-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(5):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(5+2)",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"7\"",
+        "1-qator: \"7\"",
+        "2-qator: \"11\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"7\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F4-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"17\\n53\". Rostmi?",
+      "code": "s=0\nfor i in range(13):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(13+4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"52\\n17\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F5-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(6):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(6+3)",
+      "options": [],
+      "answer": "18\n9",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F5-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(6):\n    for k in ___(3):\n        s+=1\nprint(s)\nprint(6+3)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F5-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(6):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(6+3)",
+      "options": [
+        "1-qator: \"18\"",
+        "2-qator: \"9\"",
+        "1-qator: \"9\"",
+        "2-qator: \"19\""
+      ],
+      "answer": [
+        "1-qator: \"18\"",
+        "2-qator: \"9\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F5-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"28\\n16\". Rostmi?",
+      "code": "s=0\nfor i in range(14):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(14+2)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"28\\n16\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F6-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(7):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(7+4)",
+      "options": [],
+      "answer": "28\n11",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F6-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(7):\n    for k in ___(4):\n        s+=1\nprint(s)\nprint(7+4)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F6-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(7):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(7+4)",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"11\"",
+        "1-qator: \"11\"",
+        "2-qator: \"29\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"11\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F6-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"18\\n46\". Rostmi?",
+      "code": "s=0\nfor i in range(15):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(15+3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"45\\n18\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F7-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(8):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(8+2)",
+      "options": [],
+      "answer": "16\n10",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F7-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(8):\n    for k in ___(2):\n        s+=1\nprint(s)\nprint(8+2)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F7-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(8):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(8+2)",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"10\"",
+        "1-qator: \"10\"",
+        "2-qator: \"17\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"10\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F7-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"64\\n20\". Rostmi?",
+      "code": "s=0\nfor i in range(16):\n    for k in range(4):\n        s+=1\nprint(s)\nprint(16+4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"64\\n20\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T5-F8-output",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=0\nfor i in range(9):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(9+3)",
+      "options": [],
+      "answer": "27\n12",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F8-missing",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun sonlar ketma-ketligini hosil qiluvchi funksiya.",
+      "code": "s=0\nfor i in range(9):\n    for k in ___(3):\n        s+=1\nprint(s)\nprint(9+3)",
+      "options": [],
+      "answer": "range",
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F8-multi",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=0\nfor i in range(9):\n    for k in range(3):\n        s+=1\nprint(s)\nprint(9+3)",
+      "options": [
+        "1-qator: \"27\"",
+        "2-qator: \"12\"",
+        "1-qator: \"12\"",
+        "2-qator: \"28\""
+      ],
+      "answer": [
+        "1-qator: \"27\"",
+        "2-qator: \"12\""
+      ],
+      "why": "Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T5-F8-concept-tf",
+      "topic": 31,
+      "sectionId": 4,
+      "family": "S4-T5-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"19\\n35\". Rostmi?",
+      "code": "s=0\nfor i in range(17):\n    for k in range(2):\n        s+=1\nprint(s)\nprint(17+2)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"34\\n19\". Ichki sikl tashqi siklning har bir qadamida ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F1-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=2\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "3\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F1-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=2\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F1-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=2\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"0\"",
+        "1-qator: \"2\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F1-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "while True sikli hech qachon break bilan tugatilmaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F2-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=3\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "6\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F2-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=3\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F2-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=3\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"0\"",
+        "1-qator: \"3\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F2-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"11\\n1\". Rostmi?",
+      "code": "x=11\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"66\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F3-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=4\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "10\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F3-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=4\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F3-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=4\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"0\"",
+        "1-qator: \"4\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F3-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"78\\n0\". Rostmi?",
+      "code": "x=12\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"78\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F4-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=5\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "15\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F4-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=5\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F4-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=5\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"15\"",
+        "2-qator: \"0\"",
+        "1-qator: \"5\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"15\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F4-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"13\\n1\". Rostmi?",
+      "code": "x=13\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"91\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F5-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=6\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "21\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F5-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=6\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F5-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=6\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"21\"",
+        "2-qator: \"0\"",
+        "1-qator: \"6\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"21\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F5-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"105\\n0\". Rostmi?",
+      "code": "x=14\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"105\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F6-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=7\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "28\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F6-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=7\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F6-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=7\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"0\"",
+        "1-qator: \"7\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F6-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"15\\n1\". Rostmi?",
+      "code": "x=15\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"120\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F7-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=8\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "36\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F7-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=8\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F7-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=8\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"36\"",
+        "2-qator: \"0\"",
+        "1-qator: \"8\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"36\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F7-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"136\\n0\". Rostmi?",
+      "code": "x=16\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"136\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T6-F8-output",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=9\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "45\n0",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F8-missing",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Shart rost bo‘lguncha ishlaydigan sikl.",
+      "code": "x=9\ns=0\n___ x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [],
+      "answer": "while",
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F8-multi",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "x=9\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "1-qator: \"45\"",
+        "2-qator: \"0\"",
+        "1-qator: \"9\"",
+        "2-qator: \"1\""
+      ],
+      "answer": [
+        "1-qator: \"45\"",
+        "2-qator: \"0\""
+      ],
+      "why": "while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T6-F8-concept-tf",
+      "topic": 32,
+      "sectionId": 4,
+      "family": "S4-T6-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"17\\n1\". Rostmi?",
+      "code": "x=17\ns=0\nwhile x>0:\n    s+=x\n    x-=1\nprint(s)\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"153\\n0\". while shart yolg‘on bo‘lganda tugaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F1-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,2):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "2\n4",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F1-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,2):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F1-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,2):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\"",
+        "1-qator: \"3\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F1-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "enumerate indeks va qiymat juftligini beradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F2-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,3):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "3\n5",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F2-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,3):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F2-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,3):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"5\"",
+        "1-qator: \"4\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"5\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F2-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n14\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,11):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"11\\n13\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F3-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,4):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "4\n6",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F3-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,4):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F3-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,4):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"6\"",
+        "1-qator: \"5\"",
+        "2-qator: \"7\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"6\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F3-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n14\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,12):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12\\n14\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F4-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,5):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "5\n7",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F4-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,5):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F4-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,5):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"7\"",
+        "1-qator: \"6\"",
+        "2-qator: \"8\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"7\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F4-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n16\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,13):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13\\n15\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F5-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,6):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "6\n8",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F5-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,6):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F5-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,6):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"8\"",
+        "1-qator: \"7\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"8\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F5-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n16\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,14):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14\\n16\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F6-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,7):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "7\n9",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F6-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,7):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F6-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,7):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"9\"",
+        "1-qator: \"8\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"9\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F6-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n18\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,15):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"15\\n17\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F7-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,8):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "8\n10",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F7-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,8):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F7-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,8):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"10\"",
+        "1-qator: \"9\"",
+        "2-qator: \"11\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"10\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F7-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n18\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,16):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\n18\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T7-F8-output",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,9):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "9\n11",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F8-missing",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Indeks va qiymat juftligini beruvchi funksiya.",
+      "code": "s=\"ABC\"\nfor i,ch in ___(s,9):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [],
+      "answer": "enumerate",
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F8-multi",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,9):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"11\"",
+        "1-qator: \"10\"",
+        "2-qator: \"12\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"11\""
+      ],
+      "why": "enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T7-F8-concept-tf",
+      "topic": 33,
+      "sectionId": 4,
+      "family": "S4-T7-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"18\\n20\". Rostmi?",
+      "code": "s=\"ABC\"\nfor i,ch in enumerate(s,17):\n    if ch==\"A\":\n        print(i)\n    if ch==\"C\":\n        print(i)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"17\\n19\". enumerate ketma-ketlik elementlarini indeks bilan qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F1-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(2,6,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "2\n4",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F1-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(2,6,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F1-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F1",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(2,6,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\"",
+        "1-qator: \"4\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F1-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F1-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "range(1,5) ichiga 5 ham kiradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F2-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(3,9,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "3\n6",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F2-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(3,9,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F2-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F2",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(3,9,3)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"6\"",
+        "1-qator: \"6\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"6\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F2-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F2-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"13\\n15\". Rostmi?",
+      "code": "r=range(11,15,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"11\\n13\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F3-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(4,12,4)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "4\n8",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F3-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(4,12,4)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F3-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F3",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(4,12,4)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"8\"",
+        "1-qator: \"8\"",
+        "2-qator: \"12\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"8\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F3-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F3-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n15\". Rostmi?",
+      "code": "r=range(12,18,3)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12\\n15\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F4-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(5,9,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "5\n7",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F4-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(5,9,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F4-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F4",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(5,9,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"7\"",
+        "1-qator: \"7\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"7\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F4-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F4-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"17\\n21\". Rostmi?",
+      "code": "r=range(13,21,4)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13\\n17\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F5-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(6,12,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "6\n9",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F5-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(6,12,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F5-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F5",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(6,12,3)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"9\"",
+        "1-qator: \"9\"",
+        "2-qator: \"12\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"9\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F5-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F5-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n16\". Rostmi?",
+      "code": "r=range(14,18,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14\\n16\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F6-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(7,15,4)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "7\n11",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F6-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(7,15,4)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F6-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F6",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(7,15,4)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"11\"",
+        "1-qator: \"11\"",
+        "2-qator: \"15\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"11\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F6-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F6-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"18\\n21\". Rostmi?",
+      "code": "r=range(15,21,3)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"15\\n18\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F7-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(8,12,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "8\n10",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F7-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(8,12,2)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F7-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F7",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(8,12,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"10\"",
+        "1-qator: \"10\"",
+        "2-qator: \"12\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"10\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F7-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F7-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n20\". Rostmi?",
+      "code": "r=range(16,24,4)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\n20\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S4-T8-F8-output",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "r=range(9,15,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "9\n12",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F8-missing",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Boshlanish, tugash va qadam bo‘yicha sonlar hosil qiluvchi funksiya.",
+      "code": "r=___(9,15,3)\nfor x in r:\n    print(x)",
+      "options": [],
+      "answer": "range",
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F8-multi",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F8",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Ikki qatorga mos ikkita javobni belgilang.",
+      "code": "r=range(9,15,3)\nfor x in r:\n    print(x)",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"12\"",
+        "1-qator: \"12\"",
+        "2-qator: \"15\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"12\""
+      ],
+      "why": "range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 50
+    },
+    {
+      "id": "S4-T8-F8-concept-tf",
+      "topic": 34,
+      "sectionId": 4,
+      "family": "S4-T8-F8-concept",
+      "origin": "arena-v4-control-flow",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"19\\n21\". Rostmi?",
+      "code": "r=range(17,21,2)\nfor x in r:\n    print(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"17\\n19\". range tugash chegarasini o‘z ichiga olmaydi.",
+      "seconds": 30
     }
   ],
   "problems": [
@@ -17015,6 +21607,586 @@
       ],
       "points": 1000,
       "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-01",
+      "sectionId": 4,
+      "topic": 27,
+      "title": "Son ishorasi",
+      "description": "Butun son beriladi. musbat, manfiy yoki nol chiqaring.",
+      "solution": "n=int(input())\nif n>0:\n    print('musbat')\nelif n<0:\n    print('manfiy')\nelse:\n    print('nol')",
+      "tests": [
+        {
+          "input": "5\n",
+          "output": "musbat"
+        },
+        {
+          "input": "-2\n",
+          "output": "manfiy"
+        },
+        {
+          "input": "0\n",
+          "output": "nol"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-02",
+      "sectionId": 4,
+      "topic": 27,
+      "title": "Baho",
+      "description": "0–100 ball beriladi. 90+ A, 70–89 B, 60–69 C, aks holda F.",
+      "solution": "n=int(input())\nif n>=90:\n    print('A')\nelif n>=70:\n    print('B')\nelif n>=60:\n    print('C')\nelse:\n    print('F')",
+      "tests": [
+        {
+          "input": "90\n",
+          "output": "A"
+        },
+        {
+          "input": "69\n",
+          "output": "C"
+        },
+        {
+          "input": "59\n",
+          "output": "F"
+        },
+        {
+          "input": "80\n",
+          "output": "B"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-03",
+      "sectionId": 4,
+      "topic": 27,
+      "title": "Eng katta son",
+      "description": "Uch butun son alohida qatorda. Eng kattasini chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nc=int(input())\nif a>=b and a>=c:\n    print(a)\nelif b>=c:\n    print(b)\nelse:\n    print(c)",
+      "tests": [
+        {
+          "input": "1\n9\n2\n",
+          "output": "9"
+        },
+        {
+          "input": "-1\n-2\n-3\n",
+          "output": "-1"
+        },
+        {
+          "input": "1\n1\n5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-04",
+      "sectionId": 4,
+      "topic": 28,
+      "title": "Ichki shart",
+      "description": "Butun son n. Musbat juft bo‘lsa juft, musbat toq bo‘lsa toq, boshqa holda nomusbat.",
+      "solution": "n=int(input())\nif n>0:\n    if n%2==0:\n        print('juft')\n    else:\n        print('toq')\nelse:\n    print('nomusbat')",
+      "tests": [
+        {
+          "input": "4\n",
+          "output": "juft"
+        },
+        {
+          "input": "3\n",
+          "output": "toq"
+        },
+        {
+          "input": "0\n",
+          "output": "nomusbat"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-05",
+      "sectionId": 4,
+      "topic": 28,
+      "title": "Kirish nazorati",
+      "description": "Yosh va ball alohida qatorda. Yosh 16+ va ball 70+ bo‘lsa ruxsat, aks holda rad.",
+      "solution": "a=int(input())\nb=int(input())\nif a>=16:\n    if b>=70:\n        print('ruxsat')\n    else:\n        print('rad')\nelse:\n    print('rad')",
+      "tests": [
+        {
+          "input": "16\n70\n",
+          "output": "ruxsat"
+        },
+        {
+          "input": "15\n99\n",
+          "output": "rad"
+        },
+        {
+          "input": "18\n69\n",
+          "output": "rad"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-06",
+      "sectionId": 4,
+      "topic": 28,
+      "title": "O‘zgarmas nol",
+      "description": "n beriladi. Musbat bo‘lsa pass, boshqa holda n=0. Yakuniy n ni chiqaring.",
+      "solution": "n=int(input())\nif n>0:\n    pass\nelse:\n    n=0\nprint(n)",
+      "tests": [
+        {
+          "input": "8\n",
+          "output": "8"
+        },
+        {
+          "input": "-2\n",
+          "output": "0"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-07",
+      "sectionId": 4,
+      "topic": 29,
+      "title": "Menyu",
+      "description": "1 bo‘lsa boshlash, 2 bo‘lsa sozlamalar, boshqa holda noma’lum chiqaring.",
+      "solution": "n=int(input())\nmatch n:\n    case 1:\n        print('boshlash')\n    case 2:\n        print('sozlamalar')\n    case _:\n        print('noma’lum')",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "boshlash"
+        },
+        {
+          "input": "2\n",
+          "output": "sozlamalar"
+        },
+        {
+          "input": "7\n",
+          "output": "noma’lum"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-08",
+      "sectionId": 4,
+      "topic": 29,
+      "title": "Hafta turi",
+      "description": "1–5 kun ish, 6–7 dam, boshqa raqam xato. match-case ishlating.",
+      "solution": "n=int(input())\nmatch n:\n    case 1|2|3|4|5:\n        print('ish')\n    case 6|7:\n        print('dam')\n    case _:\n        print('xato')",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "ish"
+        },
+        {
+          "input": "7\n",
+          "output": "dam"
+        },
+        {
+          "input": "8\n",
+          "output": "xato"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-09",
+      "sectionId": 4,
+      "topic": 29,
+      "title": "Buyruq",
+      "description": "Matn beriladi. start → boshla, stop → tugat, boshqa matn → xato.",
+      "solution": "s=input()\nmatch s:\n    case 'start':\n        print('boshla')\n    case 'stop':\n        print('tugat')\n    case _:\n        print('xato')",
+      "tests": [
+        {
+          "input": "start\n",
+          "output": "boshla"
+        },
+        {
+          "input": "stop\n",
+          "output": "tugat"
+        },
+        {
+          "input": "go\n",
+          "output": "xato"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-10",
+      "sectionId": 4,
+      "topic": 30,
+      "title": "Yig‘indi",
+      "description": "1≤n≤100. 1 dan n gacha sonlar yig‘indisini chiqaring.",
+      "solution": "n=int(input())\ns=0\nfor i in range(1,n+1):\n    s+=i\nprint(s)",
+      "tests": [
+        {
+          "input": "5\n",
+          "output": "15"
+        },
+        {
+          "input": "1\n",
+          "output": "1"
+        },
+        {
+          "input": "100\n",
+          "output": "5050"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-11",
+      "sectionId": 4,
+      "topic": 30,
+      "title": "Belgi qidirish",
+      "description": "Satr va bitta belgi alohida qatorlarda. Belgi mavjud bo‘lsa bor, aks holda yo‘q. for…else ishlating.",
+      "solution": "s=input()\nc=input()\nfor x in s:\n    if x==c:\n        print('bor')\n        break\nelse:\n    print('yo‘q')",
+      "tests": [
+        {
+          "input": "Python\nt\n",
+          "output": "bor"
+        },
+        {
+          "input": "Mirae\nz\n",
+          "output": "yo‘q"
+        },
+        {
+          "input": "aaa\na\n",
+          "output": "bor"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-12",
+      "sectionId": 4,
+      "topic": 30,
+      "title": "Juftlarni qo‘shish",
+      "description": "1≤n≤100. 1 dan n gacha juft sonlar yig‘indisini chiqaring.",
+      "solution": "n=int(input())\ns=0\nfor i in range(1,n+1):\n    if i%2==1:\n        continue\n    s+=i\nprint(s)",
+      "tests": [
+        {
+          "input": "6\n",
+          "output": "12"
+        },
+        {
+          "input": "1\n",
+          "output": "0"
+        },
+        {
+          "input": "9\n",
+          "output": "20"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-13",
+      "sectionId": 4,
+      "topic": 31,
+      "title": "To‘rtburchak",
+      "description": "a,b (1–10) alohida qatorda. a qatorning har birida b ta * chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nfor i in range(a):\n    for k in range(b):\n        print('*',end='')\n    print()",
+      "tests": [
+        {
+          "input": "2\n3\n",
+          "output": "***\n***"
+        },
+        {
+          "input": "1\n1\n",
+          "output": "*"
+        },
+        {
+          "input": "3\n2\n",
+          "output": "**\n**\n**"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-14",
+      "sectionId": 4,
+      "topic": 31,
+      "title": "Juftliklar",
+      "description": "a,b (1–10). Ikkala siklda jami nechta juftlik hosil bo‘lishini chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\ns=0\nfor i in range(a):\n    for k in range(b):\n        s+=1\nprint(s)",
+      "tests": [
+        {
+          "input": "3\n4\n",
+          "output": "12"
+        },
+        {
+          "input": "1\n8\n",
+          "output": "8"
+        },
+        {
+          "input": "10\n10\n",
+          "output": "100"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-15",
+      "sectionId": 4,
+      "topic": 31,
+      "title": "Uchburchak",
+      "description": "1≤n≤10. 1 dan n gacha o‘suvchi yulduzcha qatorlarini chiqaring.",
+      "solution": "n=int(input())\nfor i in range(1,n+1):\n    for k in range(i):\n        print('*',end='')\n    print()",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "*\n**\n***"
+        },
+        {
+          "input": "1\n",
+          "output": "*"
+        },
+        {
+          "input": "4\n",
+          "output": "*\n**\n***\n****"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-16",
+      "sectionId": 4,
+      "topic": 32,
+      "title": "Raqamlar yig‘indisi",
+      "description": "0≤n≤999999. Raqamlar yig‘indisini chiqaring.",
+      "solution": "n=int(input())\ns=0\nwhile n>0:\n    s+=n%10\n    n//=10\nprint(s)",
+      "tests": [
+        {
+          "input": "123\n",
+          "output": "6"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        },
+        {
+          "input": "909\n",
+          "output": "18"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-17",
+      "sectionId": 4,
+      "topic": 32,
+      "title": "Raqamlar soni",
+      "description": "1≤n≤999999. Nechta raqam borligini chiqaring.",
+      "solution": "n=int(input())\ns=0\nwhile n>0:\n    s+=1\n    n//=10\nprint(s)",
+      "tests": [
+        {
+          "input": "9\n",
+          "output": "1"
+        },
+        {
+          "input": "1000\n",
+          "output": "4"
+        },
+        {
+          "input": "987654\n",
+          "output": "6"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-18",
+      "sectionId": 4,
+      "topic": 32,
+      "title": "Ikki darajasi",
+      "description": "1≤n≤1000. n dan kichik bo‘lmagan eng kichik 2 darajasini chiqaring.",
+      "solution": "n=int(input())\nx=1\nwhile x<n:\n    x*=2\nprint(x)",
+      "tests": [
+        {
+          "input": "7\n",
+          "output": "8"
+        },
+        {
+          "input": "1\n",
+          "output": "1"
+        },
+        {
+          "input": "65\n",
+          "output": "128"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-19",
+      "sectionId": 4,
+      "topic": 33,
+      "title": "Indeks",
+      "description": "Satr (1–20 belgi) va belgi beriladi. Birinchi mos indeksni, topilmasa -1 chiqaring.",
+      "solution": "s=input()\nc=input()\nfor i,x in enumerate(s):\n    if x==c:\n        print(i)\n        break\nelse:\n    print(-1)",
+      "tests": [
+        {
+          "input": "Mirae\nr\n",
+          "output": "2"
+        },
+        {
+          "input": "abc\nz\n",
+          "output": "-1"
+        },
+        {
+          "input": "aaa\na\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-20",
+      "sectionId": 4,
+      "topic": 33,
+      "title": "Juft satrlar",
+      "description": "Bir xil uzunlikdagi 1–20 belgili ikki satr. zip yordamida mos belgilar sonini chiqaring.",
+      "solution": "a=input()\nb=input()\ns=0\nfor x,y in zip(a,b):\n    if x==y:\n        s+=1\nprint(s)",
+      "tests": [
+        {
+          "input": "abc\naxc\n",
+          "output": "2"
+        },
+        {
+          "input": "aa\nbb\n",
+          "output": "0"
+        },
+        {
+          "input": "abc\nabc\n",
+          "output": "3"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-21",
+      "sectionId": 4,
+      "topic": 33,
+      "title": "Tartiblangan belgilar",
+      "description": "Kichik lotin harflaridan iborat satrni alifbo bo‘yicha tartiblab chiqaring.",
+      "solution": "s=input()\nprint(''.join(sorted(s)))",
+      "tests": [
+        {
+          "input": "cba\n",
+          "output": "abc"
+        },
+        {
+          "input": "python\n",
+          "output": "hnopty"
+        },
+        {
+          "input": "aaa\n",
+          "output": "aaa"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P4-22",
+      "sectionId": 4,
+      "topic": 34,
+      "title": "Oraliq",
+      "description": "a,b (0≤a<b≤30) alohida qatorda. a dan b gacha (b kirmaydi) sonlarni alohida qatorda chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nfor i in range(a,b):\n    print(i)",
+      "tests": [
+        {
+          "input": "2\n5\n",
+          "output": "2\n3\n4"
+        },
+        {
+          "input": "0\n1\n",
+          "output": "0"
+        },
+        {
+          "input": "4\n6\n",
+          "output": "4\n5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-23",
+      "sectionId": 4,
+      "topic": 34,
+      "title": "Teskari sanoq",
+      "description": "1≤n≤20. n dan 1 gacha kamayish tartibida alohida qatorda chiqaring.",
+      "solution": "n=int(input())\nfor i in range(n,0,-1):\n    print(i)",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "3\n2\n1"
+        },
+        {
+          "input": "1\n",
+          "output": "1"
+        },
+        {
+          "input": "4\n",
+          "output": "4\n3\n2\n1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P4-24",
+      "sectionId": 4,
+      "topic": 34,
+      "title": "Qadam",
+      "description": "n,k (1–30) alohida qatorda. 0 dan n gacha (n kirmaydi) k qadamli sonlarni alohida qatorda chiqaring.",
+      "solution": "n=int(input())\nk=int(input())\nfor i in range(0,n,k):\n    print(i)",
+      "tests": [
+        {
+          "input": "8\n3\n",
+          "output": "0\n3\n6"
+        },
+        {
+          "input": "1\n5\n",
+          "output": "0"
+        },
+        {
+          "input": "6\n2\n",
+          "output": "0\n2\n4"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
     }
   ],
   "schemaVersion": 3,
@@ -17059,6 +22231,22 @@
         24,
         25,
         26
+      ]
+    },
+    {
+      "id": 4,
+      "order": 3,
+      "title": "Boshqaruv oqimi",
+      "source": "Mirae Python Academy, 4.1–4.8",
+      "topicIds": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
       ]
     }
   ]
