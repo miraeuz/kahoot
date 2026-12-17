@@ -106,3 +106,7 @@ Section 3 Operatorlar adds 320 questions, 20 problems; preserves all section 2 r
 ## V4 Studio RC1
 
 Unfold-inspired React interface, not a Django migration. Collapsible remembered sidebar, breadcrumb, section cards, recent real game summaries, appearance settings, neutral light/dark palette and full-width responsive workspace. Quiz topics and coding sections may be selected independently; problem section selections are saved with sets. Legacy rooms and clients preserve section 2 defaults. Existing SVG icon system is retained and used in new navigation. Production remains V3 until browser verification.
+
+## V4 RC2 — Boshqaruv oqimi
+
+Adds the eight Academy section 4 topics, 256 generated quiz variants and 24 original coding tasks, bringing totals to 1,152 questions and 64 coding problems. Existing sections stay unchanged. Restricted AST interpreter now supports if/elif/else, pass, literal/OR/wildcard match, for/while, loop else, break/continue, and bounded range/enumerate/zip/sorted/list/tuple. Iterables max 1,000 items, 12,000 interpretation steps, existing CPU/memory/process limits remain. No arbitrary execution, functions or imports beyond existing math allowlist. CI checks reference solutions, fixture outputs, loop bounds and selection. Generated variants are not equivalent to 256 independently authored conceptual questions.
