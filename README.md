@@ -110,3 +110,7 @@ Unfold-inspired React interface, not a Django migration. Collapsible remembered 
 ## V4 RC2 — Boshqaruv oqimi
 
 Adds the eight Academy section 4 topics, 256 generated quiz variants and 24 original coding tasks, bringing totals to 1,152 questions and 64 coding problems. Existing sections stay unchanged. Restricted AST interpreter now supports if/elif/else, pass, literal/OR/wildcard match, for/while, loop else, break/continue, and bounded range/enumerate/zip/sorted/list/tuple. Iterables max 1,000 items, 12,000 interpretation steps, existing CPU/memory/process limits remain. No arbitrary execution, functions or imports beyond existing math allowlist. CI checks reference solutions, fixture outputs, loop bounds and selection. Generated variants are not equivalent to 256 independently authored conceptual questions.
+
+## V4 RC3 — Funksiyalar
+
+Adds 11 topics from Academy section 5, 352 generated quiz variants and 33 coding tasks (99 cases), total 1,504 questions and 97 problems. Judge supports bounded user functions, positional and keyword/default arguments, *args/**kwargs, lexical frames, global/nonlocal, lambda, recursion (32 active function calls), lazy yield generators and single-clause generator expressions, and user-function decorators. The subset is intentionally not full Python; annotations, arbitrary imports, classes, yield from, send, and arbitrary execution are unsupported. Existing execution limits remain. Each new reference solution and quiz fixture is checked in CI. Existing UI and curriculum retained.
