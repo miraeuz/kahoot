@@ -140,3 +140,7 @@ Section 10 adds 20 lessons, 640 quiz variants and 60 coding problems with 180 ca
 ## V4 RC9 — PyPI va virtual muhitlar
 
 Six Academy lessons (11.1–11.6), 192 quiz variants, 18 coding tasks and 54 test cases. The coding tasks operate on supplied fixtures and strings, not real package installation, publishing, environment access or introspection. Total: 111 topics, 3,616 quiz questions, 286 problems. CI verification required before release.
+
+## V4 RC10 — Mashhur paketlar (amaliy)
+
+All ten Academy lessons (12.1–12.10): 320 quiz variants, 30 coding tasks, 90 test cases. Total: 121 topics, 3,936 questions and 316 problems across 11 sections. HTTP, business search, secrets, SMS, scraping, browser automation, PDF, Excel, CQS and NumPy tasks use supplied data or pure Python models. No real external API calls, environment access, file manipulation, browser automation or third-party imports are enabled in the student judge. Existing curriculum preserved; CI verification required.

@@ -4,7 +4,7 @@ import judge
 bank=json.loads((pathlib.Path(__file__).resolve().parents[1]/'bank.json').read_text())
 class TestJudge(unittest.TestCase):
  def test_reference(self):
-  self.assertEqual(len(bank['problems']),286)
+  self.assertEqual(len(bank['problems']),316)
   for p in bank['problems']:
    with self.subTest(p=p['id']):self.assertTrue(judge.check(p['solution'],p)['passed'])
  def test_restrictions(self):

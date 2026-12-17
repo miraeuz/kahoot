@@ -54,6 +54,7 @@ jobs:
           python tests/test_modules_bank.py
           python tests/test_stdlib_bank.py
           python tests/test_packaging_bank.py
+          python tests/test_popular_packages_bank.py
       - name: Install browser audit tools
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
