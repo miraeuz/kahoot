@@ -117,3 +117,30 @@ html[data-theme=light] .studio-view .ambient-field{opacity:.025}
 @media(prefers-reduced-motion:reduce){.ambient-field{display:none!important}.portal-core,.quickset,.avatar-choice{transition:none!important}}
 
 @media(max-width:38rem){.rankrow .universe-avatar{width:2.15rem;height:2.15rem}.universe-user{max-width:2.1rem}.universe-hero .universe-stats strong{font-size:1.3rem}}
+
+/* RC2 — expanded character universe and focused Host Studio */
+.mirae-orbit{position:absolute;inset:0;display:grid;place-items:center;isolation:isolate;pointer-events:none}
+.mirae-orbit canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mirae-word-fallback{font-size:clamp(3rem,7vw,6.3rem);font-weight:850;letter-spacing:-.075em;line-height:1.1;color:#e6ddff;text-shadow:0 .06em 0 #6651ba,0 .12em .16em #05081999,0 0 .4em #9979ff77;transform:rotate(-7deg);z-index:1}
+.mirae-orbit[data-webgl=ready] .mirae-word-fallback{visibility:hidden}
+.mirae-orbit-caption{position:absolute;bottom:.7rem;color:#b7c7f5;font-size:.6rem;letter-spacing:.19em;text-transform:uppercase;z-index:2}
+.portal-art{height:clamp(12rem,23vw,19rem);background:radial-gradient(ellipse at 46% 54%,#6b42c766,transparent 58%),radial-gradient(ellipse at 85% 0%,#1491a44d,transparent 48%),#14172d}
+.portal-character{z-index:3;opacity:.95;box-shadow:0 0 1.25rem #957bff44!important}.portal-art .orbit-0{left:8%;top:9%}.portal-art .orbit-1{right:8%;top:10%}.portal-art .orbit-2{left:12%;bottom:11%}.portal-art .orbit-3{right:12%;bottom:11%}
+.rc2-avatar-tabs{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.rc2-avatar-tabs button{flex:0 1 auto;min-width:0;white-space:normal;line-height:1.25;min-height:2.2rem;padding:.35rem .55rem;text-align:left}
+.avatar-picker .field{margin:0}.avatar-picker input[type=search],.rc2-collection-panel input[type=search]{width:100%;min-height:2.5rem}
+.avatar-result-count{font-size:.75rem;margin:0}.avatar-grid{max-height:21rem;min-height:2rem}
+.universe-dialog.student-join-dialog{width:min(100%,74rem);max-width:74rem}.student-join-dialog .entry-modal-body{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+.universe-dashboard .dashmetrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.universe-dashboard .dashmetric{min-height:6.8rem;border-top-width:1px;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 7%,var(--panel)),var(--panel))}
+.universe-dashhero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 91% 8%,color-mix(in srgb,var(--universe-cyan) 19%,transparent),transparent 52%),linear-gradient(110deg,color-mix(in srgb,var(--accent) 13%,var(--panel)),var(--panel))}
+.rc2-collection-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));gap:.5rem;margin-top:.75rem}
+.rc2-collection-tile{display:flex;align-items:center;gap:.65rem;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:.65rem;padding:.5rem;color:var(--text);min-width:0}
+.rc2-collection-tile>span:last-child{display:grid;min-width:0;gap:.18rem}.rc2-collection-tile strong{font-size:.8rem;overflow-wrap:anywhere}.rc2-collection-tile small{font-size:.72rem}
+.rc2-collection-panel{display:grid;gap:.75rem}.rc2-collection-panel .field{max-width:28rem}
+.rc2-admin-avatar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr));gap:.55rem}
+.rc2-avatar-card{display:flex;flex-direction:column;align-items:center;gap:.35rem;text-align:center;min-width:0;padding:.6rem;background:var(--surface);border:1px solid var(--line);border-radius:.7rem}
+.rc2-avatar-card .universe-avatar{width:min(100%,5.5rem);height:auto;aspect-ratio:1}.rc2-avatar-card strong{font-size:.8rem;overflow-wrap:anywhere}.rc2-avatar-card small{font-size:.7rem}
+.rc2-collection-tile:hover{border-color:var(--accent)}.rc2-collection-tile:focus-visible,.rc2-avatar-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:65rem){.universe-dashboard .dashmetrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:55rem){.portal-art{height:12rem}}
+@media(max-width:42rem){.student-join-dialog .entry-modal-body{grid-template-columns:minmax(0,1fr)}.avatar-grid{max-height:15rem}.rc2-avatar-tabs button{font-size:.72rem;min-height:2.3rem}.rc2-collection-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.rc2-admin-avatar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.rc2-avatar-card{padding:.45rem}.mirae-word-fallback{font-size:4rem}}

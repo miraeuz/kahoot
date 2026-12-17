@@ -3,6 +3,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -
 WORKDIR /app
 COPY --chown=node:node public ./public
 COPY --chown=node:node server.mjs question-selection.mjs judge.py bank.json package.json ./
+COPY scripts/vendor-three.mjs ./scripts/vendor-three.mjs
+RUN npm install --omit=dev --package-lock=false --no-audit --no-fund && chown -R node:node /app/public/vendor/three
 RUN mkdir /data && chown node:node /data
 USER node
 ENV NODE_ENV=production PORT=5173 STATE_FILE=/data/state.json
