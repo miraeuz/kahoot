@@ -178,3 +178,6 @@ Real metrics, saved history activity graph (30 stored rooms maximum), curriculum
 
 ## Phase 05 — Avatar management
 202 immutable bundled avatars, up to 12 additional collections and 40 custom avatars. Host-only upload, rename and deletion; raster normalized to 96 × 96 PNG; public catalog contains metadata only. State-file storage may reset on Render free instances.
+
+## Phase 06 — Team Arena Universe
+Team identities use the existing public avatar catalog and are validated by the server; old rooms remain compatible. Projector fullscreen uses the browser API with an in-page viewport fallback. Updated scoring feedback, hidden tiles, power-up cards, progress and tied winner podium. Quiz/classic rules and answer reveal boundaries are unchanged.
