@@ -473,6 +473,42 @@
       "source": "8.13",
       "title": "Mixinlar, __slots__ va sinf dekoratorlari",
       "sectionId": 8
+    },
+    {
+      "id": 80,
+      "source": "9.1",
+      "title": "Modul yaratish va import",
+      "sectionId": 9
+    },
+    {
+      "id": 81,
+      "source": "9.2",
+      "title": "Modul qayerdan topiladi? (sys.path va .pyc)",
+      "sectionId": 9
+    },
+    {
+      "id": 82,
+      "source": "9.3",
+      "title": "Paketlar va ichki paketlar",
+      "sectionId": 9
+    },
+    {
+      "id": 83,
+      "source": "9.4",
+      "title": "Paket ichidagi havolalar (nisbiy import)",
+      "sectionId": 9
+    },
+    {
+      "id": 84,
+      "source": "9.5",
+      "title": "dir() va introspeksiya",
+      "sectionId": 9
+    },
+    {
+      "id": 85,
+      "source": "9.6",
+      "title": "Modulni skript sifatida ishga tushirish",
+      "sectionId": 9
     }
   ],
   "questions": [
@@ -47763,6 +47799,3798 @@
       "answer": "Yolg‘on",
       "why": "Haqiqiy natija: \"ID-17\\nID-18\". Mixin boshqa sinfga qo‘shimcha metodlar beradi.",
       "seconds": 30
+    },
+    {
+      "id": "S9-T1-F1-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(4))\nprint(root(9))",
+      "options": [],
+      "answer": "2.0\n3.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F1-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(4))\nprint(root(9))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F1-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(4))\nprint(root(9))",
+      "options": [
+        "1-qator: \"2.0\"",
+        "2-qator: \"3.0\"",
+        "1-qator: \"3.0\"",
+        "2-qator: \"4.0\""
+      ],
+      "answer": [
+        "1-qator: \"2.0\"",
+        "2-qator: \"3.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F1-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "import math as m yozuvida m orqali math modulining nomlariga murojaat qilinadi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "as modulga taxallus beradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F2-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(9))\nprint(root(16))",
+      "options": [],
+      "answer": "3.0\n4.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F2-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(9))\nprint(root(16))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F2-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(9))\nprint(root(16))",
+      "options": [
+        "1-qator: \"3.0\"",
+        "2-qator: \"4.0\"",
+        "1-qator: \"4.0\"",
+        "2-qator: \"5.0\""
+      ],
+      "answer": [
+        "1-qator: \"3.0\"",
+        "2-qator: \"4.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F2-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12.0\\n12.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(121))\nprint(root(144))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"11.0\\n12.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F3-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(16))\nprint(root(25))",
+      "options": [],
+      "answer": "4.0\n5.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F3-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(16))\nprint(root(25))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F3-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(16))\nprint(root(25))",
+      "options": [
+        "1-qator: \"4.0\"",
+        "2-qator: \"5.0\"",
+        "1-qator: \"5.0\"",
+        "2-qator: \"6.0\""
+      ],
+      "answer": [
+        "1-qator: \"4.0\"",
+        "2-qator: \"5.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F3-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12.0\\n13.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(144))\nprint(root(169))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12.0\\n13.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F4-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(25))\nprint(root(36))",
+      "options": [],
+      "answer": "5.0\n6.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F4-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(25))\nprint(root(36))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F4-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(25))\nprint(root(36))",
+      "options": [
+        "1-qator: \"5.0\"",
+        "2-qator: \"6.0\"",
+        "1-qator: \"6.0\"",
+        "2-qator: \"7.0\""
+      ],
+      "answer": [
+        "1-qator: \"5.0\"",
+        "2-qator: \"6.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F4-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14.0\\n14.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(169))\nprint(root(196))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13.0\\n14.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F5-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(36))\nprint(root(49))",
+      "options": [],
+      "answer": "6.0\n7.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F5-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(36))\nprint(root(49))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F5-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(36))\nprint(root(49))",
+      "options": [
+        "1-qator: \"6.0\"",
+        "2-qator: \"7.0\"",
+        "1-qator: \"7.0\"",
+        "2-qator: \"8.0\""
+      ],
+      "answer": [
+        "1-qator: \"6.0\"",
+        "2-qator: \"7.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F5-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14.0\\n15.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(196))\nprint(root(225))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14.0\\n15.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F6-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(49))\nprint(root(64))",
+      "options": [],
+      "answer": "7.0\n8.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F6-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(49))\nprint(root(64))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F6-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(49))\nprint(root(64))",
+      "options": [
+        "1-qator: \"7.0\"",
+        "2-qator: \"8.0\"",
+        "1-qator: \"8.0\"",
+        "2-qator: \"9.0\""
+      ],
+      "answer": [
+        "1-qator: \"7.0\"",
+        "2-qator: \"8.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F6-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16.0\\n16.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(225))\nprint(root(256))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"15.0\\n16.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F7-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(64))\nprint(root(81))",
+      "options": [],
+      "answer": "8.0\n9.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F7-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(64))\nprint(root(81))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F7-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(64))\nprint(root(81))",
+      "options": [
+        "1-qator: \"8.0\"",
+        "2-qator: \"9.0\"",
+        "1-qator: \"9.0\"",
+        "2-qator: \"10.0\""
+      ],
+      "answer": [
+        "1-qator: \"8.0\"",
+        "2-qator: \"9.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F7-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16.0\\n17.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(256))\nprint(root(289))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16.0\\n17.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T1-F8-output",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from math import sqrt as root\nprint(root(81))\nprint(root(100))",
+      "options": [],
+      "answer": "9.0\n10.0",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F8-missing",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "sqrt funksiyasining ishlatilayotgan taxallusini yozing.",
+      "code": "from math import sqrt as ___\nprint(root(81))\nprint(root(100))",
+      "options": [],
+      "answer": "root",
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F8-multi",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from math import sqrt as root\nprint(root(81))\nprint(root(100))",
+      "options": [
+        "1-qator: \"9.0\"",
+        "2-qator: \"10.0\"",
+        "1-qator: \"10.0\"",
+        "2-qator: \"11.0\""
+      ],
+      "answer": [
+        "1-qator: \"9.0\"",
+        "2-qator: \"10.0\""
+      ],
+      "why": "from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T1-F8-concept-tf",
+      "topic": 80,
+      "sectionId": 9,
+      "family": "S9-T1-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"18.0\\n18.0\". Rostmi?",
+      "code": "from math import sqrt as root\nprint(root(289))\nprint(root(324))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"17.0\\n18.0\". from import as tanlangan nomni taxallus bilan bog‘laydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F1-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m2\":2}\nprint(\"m2\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n2",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F1-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m2\":2}\nprint(\"m2\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F1-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m2\":2}\nprint(\"m2\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\"",
+        "1-qator: \"False\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F1-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": ".pyc fayl har bir importda albatta qayta yaratiladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Baytkod keshi qayta ishlatilishi mumkin.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F2-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m3\":3}\nprint(\"m3\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n3",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F2-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m3\":3}\nprint(\"m3\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F2-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m3\":3}\nprint(\"m3\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\"",
+        "1-qator: \"False\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F2-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"False\\n3\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m11\":3}\nprint(\"m11\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"True\\n3\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F3-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m4\":4}\nprint(\"m4\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n2",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F3-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m4\":4}\nprint(\"m4\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F3-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m4\":4}\nprint(\"m4\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\"",
+        "1-qator: \"False\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F3-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"True\\n2\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m12\":4}\nprint(\"m12\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"True\\n2\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F4-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m5\":5}\nprint(\"m5\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n3",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F4-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m5\":5}\nprint(\"m5\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F4-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m5\":5}\nprint(\"m5\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\"",
+        "1-qator: \"False\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F4-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"False\\n3\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m13\":5}\nprint(\"m13\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"True\\n3\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F5-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m6\":2}\nprint(\"m6\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n2",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F5-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m6\":2}\nprint(\"m6\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F5-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m6\":2}\nprint(\"m6\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\"",
+        "1-qator: \"False\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F5-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"True\\n2\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m14\":2}\nprint(\"m14\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"True\\n2\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F6-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m7\":3}\nprint(\"m7\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n3",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F6-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m7\":3}\nprint(\"m7\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F6-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m7\":3}\nprint(\"m7\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\"",
+        "1-qator: \"False\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F6-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"False\\n3\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m15\":3}\nprint(\"m15\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"True\\n3\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F7-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m8\":4}\nprint(\"m8\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n2",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F7-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m8\":4}\nprint(\"m8\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F7-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m8\":4}\nprint(\"m8\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\"",
+        "1-qator: \"False\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F7-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"True\\n2\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"lib\"]\nkesh={\"m16\":4}\nprint(\"m16\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"True\\n2\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T2-F8-output",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qator natijani yozing.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m9\":5}\nprint(\"m9\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "True\n3",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F8-missing",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Keshda nom mavjudligini tekshiruvchi operator.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m9\":5}\nprint(\"m9\" ___ kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [],
+      "answer": "in",
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F8-multi",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m9\":5}\nprint(\"m9\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\"",
+        "1-qator: \"False\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T2-F8-concept-tf",
+      "topic": 81,
+      "sectionId": 9,
+      "family": "S9-T2-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Model: yol — qidiruv yo‘li, hit — modul fayli bor kataloglar, kesh — yuklangan modullar. Kod quyidagi natijani chiqaradi: \"False\\n3\". Rostmi?",
+      "code": "yol=[\"app\",\"lib\",\"vendor\"]\nhit=[\"vendor\"]\nkesh={\"m17\":5}\nprint(\"m17\" in kesh)\nprint(yol.index(hit[0])+1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"True\\n3\". Bu qidiruv modeli: Python avval yuklangan modullar keshini, keyin tegishli qidiruv yo‘llarini tekshiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F1-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*2)\nprint(narx*3)",
+      "options": [],
+      "answer": "14\n21",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F1-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*2)\nprint(narx*3)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F1-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*2)\nprint(narx*3)",
+      "options": [
+        "1-qator: \"14\"",
+        "2-qator: \"21\"",
+        "1-qator: \"15\"",
+        "2-qator: \"22\""
+      ],
+      "answer": [
+        "1-qator: \"14\"",
+        "2-qator: \"21\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F1-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Oddiy Python paketida __init__.py boshlang‘ich kod saqlashi mumkin.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Paket importida __init__.py bajarilishi mumkin.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F2-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*3)\nprint(narx*4)",
+      "options": [],
+      "answer": "21\n28",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F2-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*3)\nprint(narx*4)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F2-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*3)\nprint(narx*4)",
+      "options": [
+        "1-qator: \"21\"",
+        "2-qator: \"28\"",
+        "1-qator: \"22\"",
+        "2-qator: \"29\""
+      ],
+      "answer": [
+        "1-qator: \"21\"",
+        "2-qator: \"28\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F2-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"78\\n84\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*11)\nprint(narx*12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"77\\n84\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F3-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*4)\nprint(narx*5)",
+      "options": [],
+      "answer": "28\n35",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F3-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*4)\nprint(narx*5)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F3-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*4)\nprint(narx*5)",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"35\"",
+        "1-qator: \"29\"",
+        "2-qator: \"36\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"35\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F3-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"84\\n91\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*12)\nprint(narx*13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"84\\n91\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F4-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*5)\nprint(narx*6)",
+      "options": [],
+      "answer": "35\n42",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F4-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*5)\nprint(narx*6)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F4-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*5)\nprint(narx*6)",
+      "options": [
+        "1-qator: \"35\"",
+        "2-qator: \"42\"",
+        "1-qator: \"36\"",
+        "2-qator: \"43\""
+      ],
+      "answer": [
+        "1-qator: \"35\"",
+        "2-qator: \"42\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F4-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"92\\n98\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*13)\nprint(narx*14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"91\\n98\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F5-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*6)\nprint(narx*7)",
+      "options": [],
+      "answer": "42\n49",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F5-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*6)\nprint(narx*7)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F5-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*6)\nprint(narx*7)",
+      "options": [
+        "1-qator: \"42\"",
+        "2-qator: \"49\"",
+        "1-qator: \"43\"",
+        "2-qator: \"50\""
+      ],
+      "answer": [
+        "1-qator: \"42\"",
+        "2-qator: \"49\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F5-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"98\\n105\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*14)\nprint(narx*15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"98\\n105\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F6-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*7)\nprint(narx*8)",
+      "options": [],
+      "answer": "49\n56",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F6-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*7)\nprint(narx*8)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F6-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*7)\nprint(narx*8)",
+      "options": [
+        "1-qator: \"49\"",
+        "2-qator: \"56\"",
+        "1-qator: \"50\"",
+        "2-qator: \"57\""
+      ],
+      "answer": [
+        "1-qator: \"49\"",
+        "2-qator: \"56\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F6-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"106\\n112\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*15)\nprint(narx*16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"105\\n112\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F7-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*8)\nprint(narx*9)",
+      "options": [],
+      "answer": "56\n63",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F7-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*8)\nprint(narx*9)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F7-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*8)\nprint(narx*9)",
+      "options": [
+        "1-qator: \"56\"",
+        "2-qator: \"63\"",
+        "1-qator: \"57\"",
+        "2-qator: \"64\""
+      ],
+      "answer": [
+        "1-qator: \"56\"",
+        "2-qator: \"63\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F7-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"112\\n119\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*16)\nprint(narx*17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"112\\n119\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T3-F8-output",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*9)\nprint(narx*10)",
+      "options": [],
+      "answer": "63\n70",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F8-missing",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. PRICE uchun ishlatilayotgan taxallusni yozing.",
+      "code": "from arena_demo.catalog import PRICE as ___\nprint(narx*9)\nprint(narx*10)",
+      "options": [],
+      "answer": "narx",
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F8-multi",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*9)\nprint(narx*10)",
+      "options": [
+        "1-qator: \"63\"",
+        "2-qator: \"70\"",
+        "1-qator: \"64\"",
+        "2-qator: \"71\""
+      ],
+      "answer": [
+        "1-qator: \"63\"",
+        "2-qator: \"70\""
+      ],
+      "why": "Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T3-F8-concept-tf",
+      "topic": 82,
+      "sectionId": 9,
+      "family": "S9-T3-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Mashqdagi arena_demo/catalog.py faylida PRICE = 7. Kod quyidagi natijani chiqaradi: \"120\\n126\". Rostmi?",
+      "code": "from arena_demo.catalog import PRICE as narx\nprint(narx*17)\nprint(narx*18)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"119\\n126\". Paket ichidagi moduldan alohida nom import qilinadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F1-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*2)\nprint(PRICE*3)",
+      "options": [],
+      "answer": "14\n21",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F1-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*2)\nprint(PRICE*3)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F1-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*2)\nprint(PRICE*3)",
+      "options": [
+        "1-qator: \"14\"",
+        "2-qator: \"21\"",
+        "1-qator: \"15\"",
+        "2-qator: \"22\""
+      ],
+      "answer": [
+        "1-qator: \"14\"",
+        "2-qator: \"21\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F1-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "from .. import x joriy paketning ota paketiga nisbiy murojaat qiladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ikki nuqta bir daraja yuqoriga murojaat qiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F2-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*3)\nprint(PRICE*4)",
+      "options": [],
+      "answer": "21\n28",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F2-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*3)\nprint(PRICE*4)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F2-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*3)\nprint(PRICE*4)",
+      "options": [
+        "1-qator: \"21\"",
+        "2-qator: \"28\"",
+        "1-qator: \"22\"",
+        "2-qator: \"29\""
+      ],
+      "answer": [
+        "1-qator: \"21\"",
+        "2-qator: \"28\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F2-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"78\\n84\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*11)\nprint(PRICE*12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"77\\n84\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F3-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*4)\nprint(PRICE*5)",
+      "options": [],
+      "answer": "28\n35",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F3-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*4)\nprint(PRICE*5)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F3-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*4)\nprint(PRICE*5)",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"35\"",
+        "1-qator: \"29\"",
+        "2-qator: \"36\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"35\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F3-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"84\\n91\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*12)\nprint(PRICE*13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"84\\n91\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F4-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*5)\nprint(PRICE*6)",
+      "options": [],
+      "answer": "35\n42",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F4-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*5)\nprint(PRICE*6)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F4-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*5)\nprint(PRICE*6)",
+      "options": [
+        "1-qator: \"35\"",
+        "2-qator: \"42\"",
+        "1-qator: \"36\"",
+        "2-qator: \"43\""
+      ],
+      "answer": [
+        "1-qator: \"35\"",
+        "2-qator: \"42\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F4-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"92\\n98\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*13)\nprint(PRICE*14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"91\\n98\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F5-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*6)\nprint(PRICE*7)",
+      "options": [],
+      "answer": "42\n49",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F5-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*6)\nprint(PRICE*7)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F5-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*6)\nprint(PRICE*7)",
+      "options": [
+        "1-qator: \"42\"",
+        "2-qator: \"49\"",
+        "1-qator: \"43\"",
+        "2-qator: \"50\""
+      ],
+      "answer": [
+        "1-qator: \"42\"",
+        "2-qator: \"49\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F5-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"98\\n105\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*14)\nprint(PRICE*15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"98\\n105\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F6-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*7)\nprint(PRICE*8)",
+      "options": [],
+      "answer": "49\n56",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F6-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*7)\nprint(PRICE*8)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F6-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*7)\nprint(PRICE*8)",
+      "options": [
+        "1-qator: \"49\"",
+        "2-qator: \"56\"",
+        "1-qator: \"50\"",
+        "2-qator: \"57\""
+      ],
+      "answer": [
+        "1-qator: \"49\"",
+        "2-qator: \"56\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F6-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"106\\n112\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*15)\nprint(PRICE*16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"105\\n112\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F7-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*8)\nprint(PRICE*9)",
+      "options": [],
+      "answer": "56\n63",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F7-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*8)\nprint(PRICE*9)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F7-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*8)\nprint(PRICE*9)",
+      "options": [
+        "1-qator: \"56\"",
+        "2-qator: \"63\"",
+        "1-qator: \"57\"",
+        "2-qator: \"64\""
+      ],
+      "answer": [
+        "1-qator: \"56\"",
+        "2-qator: \"63\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F7-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"112\\n119\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*16)\nprint(PRICE*17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"112\\n119\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T4-F8-output",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qator natijani yozing.",
+      "code": "from .catalog import PRICE\nprint(PRICE*9)\nprint(PRICE*10)",
+      "options": [],
+      "answer": "63\n70",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F8-missing",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. catalog modulidan import qilinadigan nom.",
+      "code": "from .catalog import ___\nprint(PRICE*9)\nprint(PRICE*10)",
+      "options": [],
+      "answer": "PRICE",
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F8-multi",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "from .catalog import PRICE\nprint(PRICE*9)\nprint(PRICE*10)",
+      "options": [
+        "1-qator: \"63\"",
+        "2-qator: \"70\"",
+        "1-qator: \"64\"",
+        "2-qator: \"71\""
+      ],
+      "answer": [
+        "1-qator: \"63\"",
+        "2-qator: \"70\""
+      ],
+      "why": "Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T4-F8-concept-tf",
+      "topic": 83,
+      "sectionId": 9,
+      "family": "S9-T4-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod arena_demo/report.py ichida modul sifatida bajariladi. arena_demo/catalog.py da PRICE = 7. Kod quyidagi natijani chiqaradi: \"120\\n126\". Rostmi?",
+      "code": "from .catalog import PRICE\nprint(PRICE*17)\nprint(PRICE*18)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"119\\n126\". Bitta nuqta joriy paketga nisbiy importni bildiradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F1-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=2\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "2\n4",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F1-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=2\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F1-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=2\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\"",
+        "1-qator: \"3\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"4\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F1-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "dir() barcha atributlarni o‘zgartirish huquqini beradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "dir nomlarni ko‘rsatadi, huquq bermaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F2-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=3\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "3\n9",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F2-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=3\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F2-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=3\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"9\"",
+        "1-qator: \"4\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"9\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F2-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n33\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=11\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"11\\n33\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F3-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=4\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "4\n16",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F3-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=4\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F3-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=4\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"16\"",
+        "1-qator: \"5\"",
+        "2-qator: \"17\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"16\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F3-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n48\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=12\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12\\n48\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F4-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=5\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "5\n25",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F4-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=5\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F4-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=5\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"25\"",
+        "1-qator: \"6\"",
+        "2-qator: \"26\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"25\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F4-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n65\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=13\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13\\n65\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F5-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=6\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "6\n12",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F5-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=6\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F5-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=6\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"12\"",
+        "1-qator: \"7\"",
+        "2-qator: \"13\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"12\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F5-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n28\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=14\n    def hisob(self): return self.level*2\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14\\n28\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F6-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=7\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "7\n21",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F6-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=7\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F6-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=7\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"21\"",
+        "1-qator: \"8\"",
+        "2-qator: \"22\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"21\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F6-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n45\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=15\n    def hisob(self): return self.level*3\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"15\\n45\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F7-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=8\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "8\n32",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F7-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=8\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F7-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=8\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"32\"",
+        "1-qator: \"9\"",
+        "2-qator: \"33\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"32\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F7-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n64\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=16\n    def hisob(self): return self.level*4\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\n64\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T5-F8-output",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=9\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "9\n45",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F8-missing",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Atributni nomi va standart qiymati orqali oluvchi built-in.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=9\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(___(x,\"level\",0))\nprint(x.hisob())",
+      "options": [],
+      "answer": "getattr",
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F8-multi",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=9\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"45\"",
+        "1-qator: \"10\"",
+        "2-qator: \"46\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"45\""
+      ],
+      "why": "getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T5-F8-concept-tf",
+      "topic": 84,
+      "sectionId": 9,
+      "family": "S9-T5-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"18\\n85\". Rostmi?",
+      "code": "class Qurilma:\n    def __init__(self):\n        self.level=17\n    def hisob(self): return self.level*5\nx=Qurilma()\nprint(getattr(x,\"level\",0))\nprint(x.hisob())",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"17\\n85\". getattr mavjud atributni oladi, yo‘q bo‘lsa berilgan standartni qaytaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F1-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(2*2)\nif __name__ == \"__main__\":\n    asosiy()\nprint(2)",
+      "options": [],
+      "answer": "4\n2",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F1-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(2*2)\nif __name__ == \"___\":\n    asosiy()\nprint(2)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F1-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F1",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(2*2)\nif __name__ == \"__main__\":\n    asosiy()\nprint(2)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"2\"",
+        "1-qator: \"5\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F1-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F1-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Import qilingan modulning __name__ qiymati har doim __main__ bo‘ladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Import qilinganda odatda modulning to‘liq nomi ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F2-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(3*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(3)",
+      "options": [],
+      "answer": "9\n3",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F2-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(3*3)\nif __name__ == \"___\":\n    asosiy()\nprint(3)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F2-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F2",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(3*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(3)",
+      "options": [
+        "1-qator: \"9\"",
+        "2-qator: \"3\"",
+        "1-qator: \"10\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"9\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F2-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F2-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"34\\n11\". Rostmi?",
+      "code": "def asosiy():\n    print(11*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(11)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"33\\n11\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F3-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(4*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(4)",
+      "options": [],
+      "answer": "16\n4",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F3-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(4*4)\nif __name__ == \"___\":\n    asosiy()\nprint(4)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F3-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F3",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(4*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(4)",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"4\"",
+        "1-qator: \"17\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"4\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F3-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F3-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"48\\n12\". Rostmi?",
+      "code": "def asosiy():\n    print(12*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"48\\n12\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F4-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(5*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(5)",
+      "options": [],
+      "answer": "25\n5",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F4-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(5*5)\nif __name__ == \"___\":\n    asosiy()\nprint(5)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F4-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F4",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(5*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(5)",
+      "options": [
+        "1-qator: \"25\"",
+        "2-qator: \"5\"",
+        "1-qator: \"26\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"25\"",
+        "2-qator: \"5\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F4-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F4-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"66\\n13\". Rostmi?",
+      "code": "def asosiy():\n    print(13*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"65\\n13\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F5-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(6*2)\nif __name__ == \"__main__\":\n    asosiy()\nprint(6)",
+      "options": [],
+      "answer": "12\n6",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F5-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(6*2)\nif __name__ == \"___\":\n    asosiy()\nprint(6)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F5-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F5",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(6*2)\nif __name__ == \"__main__\":\n    asosiy()\nprint(6)",
+      "options": [
+        "1-qator: \"12\"",
+        "2-qator: \"6\"",
+        "1-qator: \"13\"",
+        "2-qator: \"7\""
+      ],
+      "answer": [
+        "1-qator: \"12\"",
+        "2-qator: \"6\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F5-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F5-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"28\\n14\". Rostmi?",
+      "code": "def asosiy():\n    print(14*2)\nif __name__ == \"__main__\":\n    asosiy()\nprint(14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"28\\n14\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F6-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(7*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(7)",
+      "options": [],
+      "answer": "21\n7",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F6-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(7*3)\nif __name__ == \"___\":\n    asosiy()\nprint(7)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F6-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F6",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(7*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(7)",
+      "options": [
+        "1-qator: \"21\"",
+        "2-qator: \"7\"",
+        "1-qator: \"22\"",
+        "2-qator: \"8\""
+      ],
+      "answer": [
+        "1-qator: \"21\"",
+        "2-qator: \"7\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F6-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F6-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"46\\n15\". Rostmi?",
+      "code": "def asosiy():\n    print(15*3)\nif __name__ == \"__main__\":\n    asosiy()\nprint(15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"45\\n15\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F7-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(8*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(8)",
+      "options": [],
+      "answer": "32\n8",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F7-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(8*4)\nif __name__ == \"___\":\n    asosiy()\nprint(8)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F7-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F7",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(8*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(8)",
+      "options": [
+        "1-qator: \"32\"",
+        "2-qator: \"8\"",
+        "1-qator: \"33\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"32\"",
+        "2-qator: \"8\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F7-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F7-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"64\\n16\". Rostmi?",
+      "code": "def asosiy():\n    print(16*4)\nif __name__ == \"__main__\":\n    asosiy()\nprint(16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"64\\n16\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S9-T6-F8-output",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qator natijani yozing.",
+      "code": "def asosiy():\n    print(9*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(9)",
+      "options": [],
+      "answer": "45\n9",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F8-missing",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Skript bevosita ishga tushirilgandagi __name__ qiymati.",
+      "code": "def asosiy():\n    print(9*5)\nif __name__ == \"___\":\n    asosiy()\nprint(9)",
+      "options": [],
+      "answer": "__main__",
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F8-multi",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F8",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Konsoldagi ikki qatorga mos ikkita javobni belgilang.",
+      "code": "def asosiy():\n    print(9*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(9)",
+      "options": [
+        "1-qator: \"45\"",
+        "2-qator: \"9\"",
+        "1-qator: \"46\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"45\"",
+        "2-qator: \"9\""
+      ],
+      "why": "Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S9-T6-F8-concept-tf",
+      "topic": 85,
+      "sectionId": 9,
+      "family": "S9-T6-F8-concept",
+      "origin": "academy-modules-adapted",
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod bevosita skript sifatida bajariladi. Kod quyidagi natijani chiqaradi: \"86\\n17\". Rostmi?",
+      "code": "def asosiy():\n    print(17*5)\nif __name__ == \"__main__\":\n    asosiy()\nprint(17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"85\\n17\". Main guard faqat bevosita skript sifatida bajarilganda ishga tushadi.",
+      "seconds": 30
     }
   ],
   "problems": [
@@ -52423,6 +56251,474 @@
       ],
       "points": 1000,
       "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-01",
+      "sectionId": 9,
+      "topic": 80,
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Kvadrat ildiz moduli",
+      "description": "n (0..20) beriladi. math modulini m taxallusi bilan import qilib n² ning kvadrat ildizini chiqaring.",
+      "solution": "import math as m\nn=int(input())\nprint(m.sqrt(n*n))",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "3.0"
+        },
+        {
+          "input": "0\n",
+          "output": "0.0"
+        },
+        {
+          "input": "12\n",
+          "output": "12.0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-02",
+      "sectionId": 9,
+      "topic": 80,
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Umumiy bo‘luvchi",
+      "description": "Ikki musbat butun son alohida qatorda. math.gcd ni from import orqali olib EKUB ni chiqaring.",
+      "solution": "from math import gcd\na=int(input())\nb=int(input())\nprint(gcd(a,b))",
+      "tests": [
+        {
+          "input": "12\n18\n",
+          "output": "6"
+        },
+        {
+          "input": "7\n5\n",
+          "output": "1"
+        },
+        {
+          "input": "8\n8\n",
+          "output": "8"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-03",
+      "sectionId": 9,
+      "topic": 80,
+      "sourceLesson": "9.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Yuqoriga yaxlitlash",
+      "description": "Kasr son beriladi. math.ceil ni taxallus orqali chaqirib natijani chiqaring.",
+      "solution": "from math import ceil as yuqori\nprint(yuqori(float(input())))",
+      "tests": [
+        {
+          "input": "2.1\n",
+          "output": "3"
+        },
+        {
+          "input": "-2.1\n",
+          "output": "-2"
+        },
+        {
+          "input": "5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-04",
+      "sectionId": 9,
+      "topic": 81,
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Birinchi modul manzili",
+      "description": "Qidiruv yo‘li modeli: birinchi qatorda bo‘sh joy bilan kataloglar, ikkinchida modul mavjud kataloglar. Birinchi mos katalogni yoki YOQ chiqaring. Haqiqiy fayl qidirish kerak emas.",
+      "solution": "yol=input().split()\nhit=input().split()\nfor p in yol:\n    if p in hit:\n        print(p)\n        break\nelse: print('YOQ')",
+      "tests": [
+        {
+          "input": "app lib vendor\nlib vendor\n",
+          "output": "lib"
+        },
+        {
+          "input": "lib app\napp\n",
+          "output": "app"
+        },
+        {
+          "input": "app lib\nother\n",
+          "output": "YOQ"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-05",
+      "sectionId": 9,
+      "topic": 81,
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Kesh belgisi",
+      "description": "Birinchi qatorda yuklangan modul nomlari, ikkinchida so‘ralgan nom. Keshda mavjudligini chiqaring.",
+      "solution": "kesh=input().split()\nprint(input() in kesh)",
+      "tests": [
+        {
+          "input": "math io\nmath\n",
+          "output": "True"
+        },
+        {
+          "input": "math io\njson\n",
+          "output": "False"
+        },
+        {
+          "input": "\nmath\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-06",
+      "sectionId": 9,
+      "topic": 81,
+      "sourceLesson": "9.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Baytkod fayllari",
+      "description": "Bitta qatorda namunaviy fayl nomlari. .pyc bilan tugaganlar sonini chiqaring. Haqiqiy diskka murojaat qilmang.",
+      "solution": "a=input().split()\nprint(sum(x.endswith('.pyc') for x in a))",
+      "tests": [
+        {
+          "input": "a.py b.pyc c.pyc\n",
+          "output": "2"
+        },
+        {
+          "input": "main.py\n",
+          "output": "0"
+        },
+        {
+          "input": "x.pyc\n",
+          "output": "1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-07",
+      "sectionId": 9,
+      "topic": 82,
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Paketdagi savdo",
+      "description": "Paket hisoblash amali modeli: ikki qatorda birlik narxi va miqdor. alohida narx funksiyasidan foydalanib jami summani chiqaring.",
+      "solution": "def narx(p,n): return p*n\nprint(narx(int(input()),int(input())))",
+      "tests": [
+        {
+          "input": "7\n3\n",
+          "output": "21"
+        },
+        {
+          "input": "10\n0\n",
+          "output": "0"
+        },
+        {
+          "input": "2\n4\n",
+          "output": "8"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-08",
+      "sectionId": 9,
+      "topic": 82,
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Paket yo‘li",
+      "description": "Nuqta bilan ajratilgan to‘liq modul nomi beriladi. Oxirgi nomni va undan oldingi paket yo‘lini alohida qatorlarda chiqaring. Kamida bitta nuqta bor.",
+      "solution": "a=input().split('.')\nprint(a[-1])\nprint('.'.join(a[:-1]))",
+      "tests": [
+        {
+          "input": "dokon.tolov.karta\n",
+          "output": "karta\ndokon.tolov"
+        },
+        {
+          "input": "app.core\n",
+          "output": "core\napp"
+        },
+        {
+          "input": "a.b.c.d\n",
+          "output": "d\na.b.c"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-09",
+      "sectionId": 9,
+      "topic": 82,
+      "sourceLesson": "9.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Katalog bo‘yicha jami",
+      "description": "Namunaviy katalogda A=7, B=10. Ikki qatorda A va B miqdori. Funksiya orqali savat qiymatini chiqaring.",
+      "solution": "def hisob(a,b): return a*7+b*10\nprint(hisob(int(input()),int(input())))",
+      "tests": [
+        {
+          "input": "2\n3\n",
+          "output": "44"
+        },
+        {
+          "input": "0\n1\n",
+          "output": "10"
+        },
+        {
+          "input": "1\n0\n",
+          "output": "7"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P9-10",
+      "sectionId": 9,
+      "topic": 83,
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Ota paket nomi",
+      "description": "Kamida ikki qismli nuqtali paket yo‘li beriladi. Ota paket nomini chiqaring. Bu nisbiy import yo‘lining modeli.",
+      "solution": "a=input().split('.')\nprint('.'.join(a[:-1]))",
+      "tests": [
+        {
+          "input": "dokon.tolov\n",
+          "output": "dokon"
+        },
+        {
+          "input": "app.core.data\n",
+          "output": "app.core"
+        },
+        {
+          "input": "a.b\n",
+          "output": "a"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-11",
+      "sectionId": 9,
+      "topic": 83,
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Nisbiy modul manzili",
+      "description": "Birinchi qatorda joriy paket nomi, ikkinchida bitta nuqtaga nisbiy modul nomi (nuqtasiz). To‘liq modul nomini chiqaring. Import bajarmang.",
+      "solution": "p=input()\nm=input()\nprint(p+'.'+m)",
+      "tests": [
+        {
+          "input": "dokon.tolov\nhisob\n",
+          "output": "dokon.tolov.hisob"
+        },
+        {
+          "input": "app\ncore\n",
+          "output": "app.core"
+        },
+        {
+          "input": "a.b\nc\n",
+          "output": "a.b.c"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-12",
+      "sectionId": 9,
+      "topic": 83,
+      "sourceLesson": "9.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Sensor kalibrovkasi",
+      "description": "Paket ichidagi kalibrovka funksiyasi modeli: birinchi qatorda sonlar, ikkinchida tuzatish k. Har songa k qo‘shib chiqaring.",
+      "solution": "def tuzat(x,k): return x+k\na=list(map(int,input().split()))\nk=int(input())\nprint(*[tuzat(x,k) for x in a])",
+      "tests": [
+        {
+          "input": "1 2 3\n2\n",
+          "output": "3 4 5"
+        },
+        {
+          "input": "0\n-1\n",
+          "output": "-1"
+        },
+        {
+          "input": "-3 4\n0\n",
+          "output": "-3 4"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-13",
+      "sectionId": 9,
+      "topic": 84,
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Sozlama zaxirasi",
+      "description": "Qurilma obyektida level atributi bo‘lsin. n beriladi, n manfiy bo‘lsa atribut yaratilmang. getattr bilan level yoki 0 chiqaring.",
+      "solution": "class Qurilma:\n    pass\nx=Qurilma()\nn=int(input())\nif n>=0: x.level=n\nprint(getattr(x,'level',0))",
+      "tests": [
+        {
+          "input": "8\n",
+          "output": "8"
+        },
+        {
+          "input": "-2\n",
+          "output": "0"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-14",
+      "sectionId": 9,
+      "topic": 84,
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Atribut mavjudmi",
+      "description": "Qurilma obyektida name va level atributlari bor. Kiritilgan ochiq nom mavjudligini hasattr bilan chiqaring.",
+      "solution": "class Qurilma:\n    pass\nx=Qurilma()\nx.name='Mirae'\nx.level=2\nprint(hasattr(x,input()))",
+      "tests": [
+        {
+          "input": "name\n",
+          "output": "True"
+        },
+        {
+          "input": "mode\n",
+          "output": "False"
+        },
+        {
+          "input": "level\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-15",
+      "sectionId": 9,
+      "topic": 84,
+      "sourceLesson": "9.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Ochiq metodni aniqlash",
+      "description": "Model da count metodi va level qiymati bor. Kiritilgan ochiq nom chaqiriladimi? Yo‘q bo‘lsa False.",
+      "solution": "class Model:\n    level=3\n    def count(self): return 2\nprint(callable(getattr(Model(),input(),None)))",
+      "tests": [
+        {
+          "input": "count\n",
+          "output": "True"
+        },
+        {
+          "input": "level\n",
+          "output": "False"
+        },
+        {
+          "input": "mode\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-16",
+      "sectionId": 9,
+      "topic": 85,
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Skript orqali to‘lov",
+      "description": "Bitta qatorda butun sonlar. asosiy() funksiyasi yig‘indini chiqarsin. Main guard orqali chaqiring.",
+      "solution": "def asosiy():\n    a=list(map(int,input().split()))\n    print(sum(a))\nif __name__=='__main__': asosiy()",
+      "tests": [
+        {
+          "input": "1 2 3\n",
+          "output": "6"
+        },
+        {
+          "input": "-2 1\n",
+          "output": "-1"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-17",
+      "sectionId": 9,
+      "topic": 85,
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Manfiy yozuvlar",
+      "description": "Bitta qatorda sonlar. Main guard orqali manfiy sonlar sonini chiqaring.",
+      "solution": "def asosiy():\n    a=list(map(int,input().split()))\n    print(sum(x<0 for x in a))\nif __name__=='__main__': asosiy()",
+      "tests": [
+        {
+          "input": "1 -2 -3\n",
+          "output": "2"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        },
+        {
+          "input": "-5\n",
+          "output": "1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P9-18",
+      "sectionId": 9,
+      "topic": 85,
+      "sourceLesson": "9.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Noyob qiymatlar",
+      "description": "Bitta qatorda sonlar. Main guard orqali turli qiymatlar sonini chiqaring.",
+      "solution": "def asosiy():\n    a=list(map(int,input().split()))\n    print(len(set(a)))\nif __name__=='__main__': asosiy()",
+      "tests": [
+        {
+          "input": "1 1 2\n",
+          "output": "2"
+        },
+        {
+          "input": "0\n",
+          "output": "1"
+        },
+        {
+          "input": "-1 2 -1\n",
+          "output": "2"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
     }
   ],
   "schemaVersion": 3,
@@ -52560,6 +56856,20 @@
         77,
         78,
         79
+      ]
+    },
+    {
+      "id": 9,
+      "order": 8,
+      "title": "Modullar va paketlar",
+      "source": "Mirae Python Academy 9.1–9.6 @ ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "topicIds": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
       ]
     }
   ]
