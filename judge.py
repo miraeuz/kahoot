@@ -34,13 +34,31 @@ class UserGenerator:
    value=next(self.flow);self.count+=1;return r.guard(value)
   except Returned:raise StopIteration
   finally:self.depth=r.loop_depth;r.frame=old;r.loop_depth=depth;self.active=False
+class UserClass:
+ def __init__(self,name,bases,fields):self.name=name;self.bases=bases;self.fields=fields;self.order=[self];self.abstract=set()
+class UserObject:
+ def __init__(self,cls):self.cls=cls;self.fields={}
+class Bound:
+ def __init__(self,fn,args):self.fn=fn;self.args=args
+class Descriptor:
+ def __init__(self,kind,fn,setter=None):self.kind=kind;self.fn=fn;self.setter=setter
+class ParentRef:
+ def __init__(self,obj,owner):self.obj=obj;self.owner=owner
+ABC_MARKER=object()
+ABC_METHOD=object()
 class Runner:
- def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.error_types=set(ERROR_TYPES);self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
+ def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.error_types=set(ERROR_TYPES);self.class_count=0;self.method_stack=[];self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
  def guard(self,v):
   if type(v) is int and v.bit_length()>4096:raise Invalid('Son juda katta')
   if isinstance(v,(str,)+COLLECTIONS) and len(v)>8192:raise Invalid('Qiymat juda katta')
   return v
  def calc(self,o,a,b):
+  if type(a) is UserObject:
+   name={ast.Add:'__add__',ast.Sub:'__sub__',ast.Mult:'__mul__'}.get(type(o))
+   if name:
+    ok,v=self.special(a,name,[b])
+    if ok:return v
+   raise Invalid('Obyekt operatori')
   if isinstance(o,(ast.LShift,ast.RShift)) and (type(a) is not int or type(b) is not int or b<0 or b>4096 or (isinstance(o,ast.LShift) and a.bit_length()+b>4096)):raise Invalid('Bit siljitish chegarasi')
   if isinstance(o,ast.Pow) and (not isinstance(b,(int,float)) or abs(b)>1000):raise Invalid('Daraja chegarasi')
   if isinstance(o,ast.Mult) and ((isinstance(a,(str,list,tuple)) and isinstance(b,int) and len(a)*max(b,0)>8192) or (isinstance(b,(str,list,tuple)) and isinstance(a,int) and len(b)*max(a,0)>8192)):raise Invalid('Takrorlash chegarasi')
@@ -117,12 +135,127 @@ class Runner:
   b=fn.sig.bind(*args,**kw);b.apply_defaults()
   frame=Frame(fn.frame,fn.local,fn.glob,fn.nonlocal_);frame.values.update(b.arguments)
   if fn.generator:return UserGenerator(self,self.flow(fn.node.body),frame)
-  old,depth=self.frame,self.loop_depth;self.frame=frame;self.loop_depth=0;self.call_depth+=1
+  old,depth=self.frame,self.loop_depth;self.frame=frame;self.loop_depth=0;self.call_depth+=1;self.method_stack.append((getattr(fn,'owner',None),args[0] if args else None))
   try:
    if isinstance(fn.node,ast.Lambda):return self.expr(fn.node.body)
    self.block(fn.node.body);return None
   except Returned as r:return r.value
-  finally:self.frame=old;self.loop_depth=depth;self.call_depth-=1
+  finally:self.frame=old;self.loop_depth=depth;self.call_depth-=1;self.method_stack.pop()
+ def class_lookup(self,cls,name,after=None):
+  order=cls.order
+  if after is not None:
+   if after not in order:raise Invalid('super sinfi')
+   order=order[order.index(after)+1:]
+  for owner in order:
+   if name in owner.fields:return owner,owner.fields[name]
+  return None,None
+ def attr(self,v,name):
+  self.tick()
+  if name.startswith('__') and name not in ('__name__','__init__'):raise Invalid('Atribut ruxsat etilmagan')
+  if type(v) is ParentRef:
+   obj=v.obj;cls=obj.cls if type(obj) is UserObject else obj
+   owner,field=self.class_lookup(cls,name,v.owner)
+  elif type(v) is UserObject:
+   obj=v;cls=v.cls;owner,field=self.class_lookup(cls,name)
+   if type(field) is Descriptor and field.kind=='property':return self.invoke(field.fn,[obj],{})
+   if name in v.fields:return v.fields[name]
+  elif type(v) is UserClass:
+   if name=='__name__':return v.name
+   obj=v;cls=v;owner,field=self.class_lookup(cls,name)
+  else:raise Invalid('Obyekt atributi ruxsat etilmagan')
+  if owner is None:raise AttributeError(name)
+  if type(field) is Descriptor:
+   if field.kind=='static':return Bound(field.fn,[])
+   if field.kind=='class':return Bound(field.fn,[cls])
+   if field.kind=='property':return field
+   if field.kind=='abstract':raise TypeError('Abstrakt metod')
+  if type(field) is UserFunction:return Bound(field,[obj] if type(obj) is UserObject else [])
+  return field
+ def setattr_user(self,obj,name,value):
+  if name.startswith('__'):raise Invalid('Atribut ruxsat etilmagan')
+  if type(obj) is UserObject:
+   owner,field=self.class_lookup(obj.cls,name)
+   if type(field) is Descriptor and field.kind=='property':
+    if field.setter is None:raise AttributeError(name)
+    self.invoke(field.setter,[obj,value],{});return
+   slots=[c.fields['__slots__'] for c in obj.cls.order if '__slots__' in c.fields]
+   if slots and all('__slots__' in c.fields for c in obj.cls.order) and name not in {x for s in slots for x in s}:raise AttributeError(name)
+   obj.fields[name]=value;self.guard(obj.fields);return
+  if type(obj) is UserClass:obj.fields[name]=value;self.guard(obj.fields);return
+  raise Invalid('Atribut qiymati ruxsat etilmagan')
+ def special(self,obj,name,args):
+  if type(obj) is not UserObject:return False,None
+  owner,fn=self.class_lookup(obj.cls,name)
+  if owner is None:return False,None
+  if type(fn) is not UserFunction:raise Invalid('Maxsus metod')
+  return True,self.invoke(fn,[obj]+args,{})
+ def display(self,v,rep=False):
+  if type(v) is UserObject:
+   ok,s=self.special(v,'__repr__' if rep else '__str__',[])
+   if not ok and not rep:ok,s=self.special(v,'__repr__',[])
+   if ok:
+    if type(s) is not str:raise TypeError('Matn talab qilinadi')
+    return self.guard(s)
+   return '<'+v.cls.name+' object>'
+  return repr(v) if rep else str(v)
+ def call_user(self,v,args,kw):
+  if type(v) is Bound:return self.invoke(v.fn,v.args+args,kw)
+  if type(v) is UserFunction:return self.invoke(v,args,kw)
+  if type(v) is UserClass:
+   if v.abstract:raise TypeError('Abstrakt sinf')
+   obj=UserObject(v);owner,fn=self.class_lookup(v,'__init__')
+   if owner is not None:
+    if type(fn) is not UserFunction:raise Invalid('Konstruktor')
+    if self.invoke(fn,[obj]+args,kw) is not None:raise TypeError('Konstruktor None qaytarishi kerak')
+   elif args or kw:raise TypeError('Konstruktor argumentlari')
+   return obj
+  if type(v) is UserObject:
+   owner,fn=self.class_lookup(v.cls,'__call__')
+   if owner is not None and type(fn) is UserFunction:return self.invoke(fn,[v]+args,kw)
+  raise Invalid('Chaqiruv ruxsat etilmagan')
+ def make_class(self,n,bases):
+  if n.keywords or n.decorator_list or n.name.startswith('_') or self.class_count>=64:raise Invalid('Sinf chegarasi')
+  if any(type(b) is not UserClass and b is not ABC_MARKER for b in bases):raise Invalid('Bazaviy sinf ruxsat etilmagan')
+  self.class_count+=1;bases=[b for b in bases if b is not ABC_MARKER]
+  if len(bases)>4 or len(set(bases))!=len(bases):raise Invalid('Vorislik chegarasi')
+  cls=UserClass(n.name,bases,{})
+  seqs=[list(b.order) for b in bases]+[list(bases)]
+  while any(seqs):
+   cand=next((s[0] for s in seqs if s and all(s[0] not in x[1:] for x in seqs)),None)
+   if cand is None:raise TypeError('MRO xatosi')
+   cls.order.append(cand)
+   for s in seqs:
+    if s and s[0] is cand:s.pop(0)
+  for item in n.body:
+   self.tick()
+   if isinstance(item,ast.Pass) or isinstance(item,ast.Expr) and isinstance(item.value,ast.Constant) and type(item.value.value) is str:continue
+   if isinstance(item,ast.Assign) and all(isinstance(t,ast.Name) for t in item.targets):
+    value=self.expr(item.value)
+    for t in item.targets:
+     if t.id.startswith('__') and t.id!='__slots__':raise Invalid('Sinf atributi')
+     if t.id=='__slots__' and (type(value) not in (tuple,list) or any(type(x) is not str or x.startswith('__') for x in value)):raise Invalid('slots')
+     cls.fields[t.id]=value
+   elif isinstance(item,ast.FunctionDef):
+    allowed={'__init__','__str__','__repr__','__eq__','__lt__','__len__','__add__','__sub__','__mul__','__call__','__contains__','__getitem__','__bool__'}
+    if item.name.startswith('__') and item.name not in allowed:raise Invalid('Maxsus metod ruxsat etilmagan')
+    fn=self.function(item);fn.owner=cls
+    if not item.decorator_list:cls.fields[item.name]=fn
+    elif len(item.decorator_list)==1:
+     d=item.decorator_list[0]
+     if isinstance(d,ast.Name) and d.id in ('staticmethod','classmethod','property','abstractmethod'):
+      cls.fields[item.name]=Descriptor({'staticmethod':'static','classmethod':'class','property':'property','abstractmethod':'abstract'}[d.id],fn)
+     elif isinstance(d,ast.Attribute) and isinstance(d.value,ast.Name) and d.attr=='setter' and type(cls.fields.get(d.value.id)) is Descriptor and cls.fields[d.value.id].kind=='property':
+      cls.fields[d.value.id].setter=fn
+     else:raise Invalid('Metod dekoratori')
+    else:raise Invalid('Metod dekoratori')
+   elif isinstance(item,ast.ClassDef):
+    cls.fields[item.name]=self.make_class(item,[self.expr(b) for b in item.bases])
+   else:raise Invalid('Sinf tanasi ruxsat etilmagan')
+  for c in cls.order:
+   for name in c.fields:
+    _,field=self.class_lookup(cls,name)
+    if type(field) is Descriptor and field.kind=='abstract':cls.abstract.add(name)
+  return cls
  def genexpr(self,n):
   if len(n.generators)!=1 or n.generators[0].is_async:raise Invalid('Bitta generator sikli qo‘llanadi')
   g=n.generators[0];source=self.iterable(self.expr(g.iter));frame=Frame(self.frame)
@@ -185,12 +318,24 @@ class Runner:
    a=e(n.left)
    for o,x in zip(n.ops,n.comparators):
     b=e(x)
-    if not C[type(o)](a,b):return False
+    if type(a) is UserObject and type(o) in (ast.Eq,ast.NotEq,ast.Lt):
+     ok,result=self.special(a,'__lt__' if type(o) is ast.Lt else '__eq__',[b]);result=(a is b) if not ok else result
+     if type(o) is ast.NotEq:result=not result
+    elif type(b) is UserObject and type(o) in (ast.In,ast.NotIn):
+     ok,result=self.special(b,'__contains__',[a])
+     if not ok:raise Invalid('Obyekt a’zoligi')
+     if type(o) is ast.NotIn:result=not result
+    else:result=C[type(o)](a,b)
+    if not result:return False
     a=b
    return True
   if isinstance(n,ast.Slice):return slice(*(e(x) if x is not None else None for x in (n.lower,n.upper,n.step)))
   if isinstance(n,ast.Subscript):
    a=e(n.value)
+   if type(a) is UserObject:
+    ok,v=self.special(a,'__getitem__',[e(n.slice)])
+    if ok:return v
+    raise Invalid('Obyekt indeksi')
    if type(a) not in (str,list,tuple,dict,range,Counter,defaultdict,deque,array):raise Invalid('Indeks faqat satr yoki ketma-ketlik uchun')
    return self.guard(a[e(n.slice)])
   if isinstance(n,ast.JoinedStr):return self.guard(''.join(str(e(x)) for x in n.values))
@@ -211,6 +356,7 @@ class Runner:
   if isinstance(n,ast.Attribute) and n.attr in ('real','imag'):
    v=e(n.value)
    if type(v) in (int,float,complex):return getattr(v,n.attr)
+  if isinstance(n,ast.Attribute):return self.attr(e(n.value),n.attr)
   if isinstance(n,ast.Call):
    args=[];kw={}
    for x in n.args:
@@ -224,11 +370,22 @@ class Runner:
      if type(key) is not str or key in kw:raise Invalid('Kalitli argument xatosi')
      kw[key]=value
      if len(kw)>1000:raise Invalid('Argumentlar chegarasi')
-   if not isinstance(n.func,(ast.Name,ast.Attribute)):return self.invoke(e(n.func),args,kw)
+   if not isinstance(n.func,(ast.Name,ast.Attribute)):return self.call_user(e(n.func),args,kw)
    if isinstance(n.func,ast.Name):
     name=n.func.id
     fn=self.defined(name)
-    if type(fn) is UserFunction:return self.invoke(fn,args,kw)
+    if type(fn) in (UserFunction,UserClass,UserObject,Bound):return self.call_user(fn,args,kw)
+    if name=='super':
+     if args or kw or not self.method_stack:raise Invalid('super argumentlari')
+     owner,obj=self.method_stack[-1]
+     if owner is None or type(obj) not in (UserObject,UserClass):raise Invalid('super konteksti')
+     return ParentRef(obj,owner)
+    if name in ('str','repr') and len(args)==1 and not kw and (type(args[0]) is UserObject or name=='repr'):return self.display(args[0],name=='repr')
+    if name=='type' and len(args)==1 and not kw and type(args[0]) is UserObject:return args[0].cls
+    if name=='len' and len(args)==1 and not kw and type(args[0]) is UserObject:
+     ok,result=self.special(args[0],'__len__',[])
+     if not ok or type(result) is not int or result<0:raise TypeError('Obyekt uzunligi')
+     return result
     if isinstance(fn,type) and fn in self.error_types:
      if kw or len(args)>16:raise Invalid('Istisno argumentlari')
      return fn(*args)
@@ -271,7 +428,7 @@ class Runner:
     if name=='print':
      if set(kw)-{'sep','end'}:raise Invalid('print faqat sep/end')
      sep=kw.get('sep',' ');end=kw.get('end','\n')
-     self.out=self.guard(self.out+sep.join(map(str,args))+end);return None
+     self.out=self.guard(self.out+sep.join(self.display(x) for x in args)+end);return None
     if name=='pow':
      if len(args)!=2 or kw:raise Invalid('pow(a,b) ishlating')
      return self.calc(ast.Pow(),*args)
@@ -301,6 +458,7 @@ class Runner:
     attr=n.func.attr
     if isinstance(n.func.value,ast.Name) and n.func.value.id=='math' and self.defined('math')=='math' and attr in MATH and callable(MATH[attr]):return self.guard(MATH[attr](*args,**kw))
     v=e(n.func.value)
+    if type(v) in (UserObject,UserClass,ParentRef):return self.call_user(self.attr(v,attr),args,kw)
     if type(v) is io.StringIO and attr in ('read','readline','tell','seek','close'):
      if kw or len(args)>1 or (args and (type(args[0]) is not int or abs(args[0])>8192)):raise Invalid('Oqim chegarasi')
      return self.guard(getattr(v,attr)(*args))
@@ -341,6 +499,7 @@ class Runner:
     if tail:
      for a,b in zip(t.elts[k+1:],values[-tail:]):self.assign(a,b)
    else:raise Invalid('Unpacking shakli')
+  elif isinstance(t,ast.Attribute):self.setattr_user(self.expr(t.value),t.attr,v)
   elif isinstance(t,ast.Subscript):
    obj=self.expr(t.value);key=self.expr(t.slice)
    if type(obj) not in (list,dict,Counter,defaultdict,array,deque):raise Invalid('O‘zgarmas qiymat')
@@ -375,7 +534,7 @@ class Runner:
    if isinstance(n,ast.Assign):
     v=self.expr(n.value)
     for t in n.targets:self.assign(t,v)
-   elif isinstance(n,ast.AugAssign) and isinstance(n.target,(ast.Name,ast.Subscript)):self.assign(n.target,self.calc(n.op,self.expr(n.target),self.expr(n.value)))
+   elif isinstance(n,ast.AugAssign) and isinstance(n.target,(ast.Name,ast.Subscript,ast.Attribute)):self.assign(n.target,self.calc(n.op,self.expr(n.target),self.expr(n.value)))
    elif isinstance(n,ast.Expr) and isinstance(n.value,ast.Yield):yield self.expr(n.value.value) if n.value.value else None
    elif isinstance(n,ast.Expr):self.expr(n.value)
    elif isinstance(n,ast.FunctionDef):
@@ -387,15 +546,21 @@ class Runner:
     raise Returned(self.expr(n.value) if n.value else None)
    elif isinstance(n,(ast.Global,ast.Nonlocal)):pass
    elif isinstance(n,ast.Import) and len(n.names)==1 and n.names[0].name=='math' and n.names[0].asname is None:self.target_frame('math').values['math']='math'
+   elif isinstance(n,ast.ImportFrom) and n.level==0 and n.module=='abc':
+    for x in n.names:
+     if x.name not in ('ABC','abstractmethod'):raise Invalid('ABC importi')
+     self.assign(ast.Name(id=x.asname or x.name),ABC_MARKER if x.name=='ABC' else ABC_METHOD)
    elif isinstance(n,ast.ImportFrom) and n.level==0 and n.module in FACTORIES:
     for x in n.names:
      if x.name not in FACTORIES[n.module]:raise Invalid('Import ruxsat etilmagan')
      self.assign(ast.Name(id=x.asname or x.name),FACTORIES[n.module][x.name])
    elif isinstance(n,ast.ClassDef):
-    if len(n.bases)!=1 or n.keywords or n.decorator_list or n.name.startswith('_') or not all(isinstance(x,ast.Pass) for x in n.body):raise Invalid('Faqat sodda istisno sinfi')
-    base=self.expr(n.bases[0])
-    if not isinstance(base,type) or base not in self.error_types or len(self.error_types)>=48:raise Invalid('Istisno sinfi chegarasi')
-    cls=type(n.name,(base,),{});self.error_types.add(cls);self.assign(ast.Name(id=n.name),cls)
+    bases=[self.expr(b) for b in n.bases]
+    if len(bases)==1 and isinstance(bases[0],type) and bases[0] in self.error_types:
+     if n.keywords or n.decorator_list or n.name.startswith('_') or not all(isinstance(x,ast.Pass) for x in n.body) or len(self.error_types)>=48:raise Invalid('Faqat sodda istisno sinfi')
+     cls=type(n.name,(bases[0],),{});self.error_types.add(cls)
+    else:cls=self.make_class(n,bases)
+    self.assign(ast.Name(id=n.name),cls)
    elif isinstance(n,ast.Assert):
     if not self.expr(n.test):raise AssertionError(self.expr(n.msg)) if n.msg else AssertionError()
    elif isinstance(n,ast.Raise):
