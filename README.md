@@ -168,3 +168,7 @@ Rebuilds the landing page around the published Universe reference: lowercase mir
 ## Reference design phase 2 — Student registration
 
 Large right-side desktop registration overlay with the original landing visible alongside it; stacked mobile dialog, progress indicator, two-column student name and room PIN, searchable ten-collection avatar chooser, and explicit back/submit actions. Existing six-digit PIN and optional avatar rules are unchanged. Native form validation, focus trap, inert background, Escape and remembered avatar selection are retained. No account is created before joining a room.
+
+## Reference design phase 3 — Admin login and original artwork
+
+Adds locally served, optimized WebP galaxy art (1439×810, 109,554 bytes) to the landing, registration header and Host Studio entry. The new admin dialog uses an illustrated control-center panel, existing server authentication, password visibility, accessible focus management, invalid-login feedback, responsive layouts and the existing light/dark setting. No third-party image CDN or external authentication is required. Existing character avatars and all game modes are preserved. The visual reference remains the target; this phase does not yet redesign the full dashboard.
