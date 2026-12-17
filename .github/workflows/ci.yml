@@ -79,7 +79,7 @@ jobs:
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
           mkdir -p "$RUNNER_TEMP/arena-release"
-          cp -r public scripts server.mjs question-selection.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
+          cp -r public scripts server.mjs team-arena.mjs question-selection.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
       - uses: actions/upload-artifact@v4
         with:
           name: mirae-arena-server
