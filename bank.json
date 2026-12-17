@@ -71812,7 +71812,7 @@
       "sourceLesson": "10.19",
       "title": "SHA-256 format modeli",
       "description": "Satr 64 ta kichik o‘n oltilik belgidan iboratligini tekshiring; xesh hisoblamang.",
-      "solution": "s=input()\nprint(len(s)==64 and all(c in '0123456789abcdef' for c in s))",
+      "solution": "s=input()\nok=len(s)==64\nfor c in s:\n    if c not in '0123456789abcdef':\n        ok=False\nprint(ok)",
       "tests": [
         {
           "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n",
