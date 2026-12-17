@@ -10,7 +10,7 @@ test('host dashboard catalog, subset creation, safe active room guard, archived 
  try{
  await ready();assert.equal((await api('dashboard')).status,403);
  const host=(await api('login',{login:'admin',password:'12345678'})).token;assert.ok(host);
- const d=await api('dashboard',{},host);assert.equal(d.catalog.questionCount,3424);assert.equal(d.catalog.topics.length,105);assert.equal(d.history.length,0);assert.equal(d.catalog.questions,undefined);assert.equal(d.catalog.topics[0].formats.output,9);
+ const d=await api('dashboard',{},host);assert.equal(d.catalog.questionCount,3616);assert.equal(d.catalog.topics.length,111);assert.equal(d.history.length,0);assert.equal(d.catalog.questions,undefined);assert.equal(d.catalog.topics[0].formats.output,9);
  assert.equal((await api('create',{topicIds:[]},host)).status,400);
  const first=await api('create',{count:64,topicIds:[11,12,13],title:'Satrlar',accuracy:true},host);
  assert.equal(first.room.total,12);assert.equal(first.room.title,'Satrlar');const pin=first.room.pin;

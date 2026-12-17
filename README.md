@@ -135,3 +135,8 @@ Source: Academy course.json, model_modules/9.1–9.2 and package_labs/9.3–9.6 
 ## V4 RC8 — Standart kutubxona
 
 Section 10 adds 20 lessons, 640 quiz variants and 60 coding problems with 180 cases. Coding tasks model library operations with bounded existing interpreter primitives; they do not enable filesystem, subprocess, networking or unsafe deserialization. Only the existing restricted math imports are available. Total: 105 topics, 3,424 questions, 268 problems. Release requires CI verification.
+
+
+## V4 RC9 — PyPI va virtual muhitlar
+
+Six Academy lessons (11.1–11.6), 192 quiz variants, 18 coding tasks and 54 test cases. The coding tasks operate on supplied fixtures and strings, not real package installation, publishing, environment access or introspection. Total: 111 topics, 3,616 quiz questions, 286 problems. CI verification required before release.
