@@ -95,6 +95,66 @@
       "title": "Maxsus belgilar (escape)",
       "source": "2.16",
       "sectionId": 2
+    },
+    {
+      "id": 17,
+      "source": "3.1",
+      "title": "Arifmetik operatorlar",
+      "sectionId": 3
+    },
+    {
+      "id": 18,
+      "source": "3.2",
+      "title": "Qiymat berish operatorlari",
+      "sectionId": 3
+    },
+    {
+      "id": 19,
+      "source": "3.3",
+      "title": "Taqqoslash operatorlari",
+      "sectionId": 3
+    },
+    {
+      "id": 20,
+      "source": "3.4",
+      "title": "Mantiqiy operatorlar",
+      "sectionId": 3
+    },
+    {
+      "id": 21,
+      "source": "3.5",
+      "title": "is va in operatorlari",
+      "sectionId": 3
+    },
+    {
+      "id": 22,
+      "source": "3.6",
+      "title": "Bitli operatorlar",
+      "sectionId": 3
+    },
+    {
+      "id": 23,
+      "source": "3.7",
+      "title": "Ternar operator",
+      "sectionId": 3
+    },
+    {
+      "id": 24,
+      "source": "3.8",
+      "title": "Operatorlar ustuvorligi",
+      "sectionId": 3
+    },
+    {
+      "id": 25,
+      "source": "3.9",
+      "title": "Zanjirli taqqoslash",
+      "sectionId": 3
+    },
+    {
+      "id": 26,
+      "source": "3.10",
+      "title": "Qisqa tutashuv (short-circuit)",
+      "sectionId": 3
     }
   ],
   "questions": [
@@ -10321,6 +10381,5686 @@
       "answer": "Yolg‘on",
       "why": "Bitta yangi qator belgisi.",
       "seconds": 25
+    },
+    {
+      "id": "S3-T1-F1-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=10\nb=2\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "5\n0",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F1-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=10\nb=2\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F1-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=10\nb=2\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"0\"",
+        "1-qator: \"12\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"0\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F1-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "-7 // 2 natijasi -4.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "// pastga yaxlitlaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F2-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=13\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "4\n1",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F2-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=13\nb=3\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F2-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=13\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"1\"",
+        "1-qator: \"16\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"1\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F2-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"40\\n3\". Rostmi?",
+      "code": "a=37\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"12\\n1\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F3-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=16\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "4\n0",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F3-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=16\nb=4\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F3-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=16\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\"",
+        "1-qator: \"20\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F3-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"10\\n0\". Rostmi?",
+      "code": "a=40\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"10\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F4-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=19\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "3\n4",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F4-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=19\nb=5\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F4-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=19\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"4\"",
+        "1-qator: \"24\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"4\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F4-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"48\\n5\". Rostmi?",
+      "code": "a=43\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"8\\n3\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F5-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=22\nb=2\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "11\n0",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F5-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=22\nb=2\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F5-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=22\nb=2\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"11\"",
+        "2-qator: \"0\"",
+        "1-qator: \"24\"",
+        "2-qator: \"2\""
+      ],
+      "answer": [
+        "1-qator: \"11\"",
+        "2-qator: \"0\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F5-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"23\\n0\". Rostmi?",
+      "code": "a=46\nb=2\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"23\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F6-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=25\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "8\n1",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F6-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=25\nb=3\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F6-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=25\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"1\"",
+        "1-qator: \"28\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"1\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F6-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"52\\n3\". Rostmi?",
+      "code": "a=49\nb=3\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"16\\n1\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F7-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=28\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "7\n0",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F7-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=28\nb=4\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F7-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=28\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"0\"",
+        "1-qator: \"32\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"0\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F7-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"13\\n0\". Rostmi?",
+      "code": "a=52\nb=4\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"13\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T1-F8-output",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=31\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [],
+      "answer": "6\n1",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F8-missing",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Butun bo‘linma operatori.",
+      "code": "a=31\nb=5\nprint(a ___ b)\nprint(a%b)",
+      "options": [],
+      "answer": "//",
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F8-multi",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=31\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"1\"",
+        "1-qator: \"36\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"1\""
+      ],
+      "why": "// butun bo‘linma, % qoldiq.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T1-F8-concept-tf",
+      "topic": 17,
+      "sectionId": 3,
+      "family": "S3-T1-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"60\\n5\". Rostmi?",
+      "code": "a=55\nb=5\nprint(a // b)\nprint(a%b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "// butun bo‘linma, % qoldiq. Haqiqiy natija: \"11\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F1-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=10\nx += 2\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "12\n36",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F1-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "x ni 2 ga oshiruvchi qisqartirilgan operator.",
+      "code": "x=10\nx ___ 2\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "+=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F1-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=10\nx += 2\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "1-qator: \"12\"",
+        "2-qator: \"36\"",
+        "1-qator: \"10\"",
+        "2-qator: \"30\""
+      ],
+      "answer": [
+        "1-qator: \"12\"",
+        "2-qator: \"36\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F1-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "+= qiymatni yangilaydi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "x += 2 eski qiymatni oshiradi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F2-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=13\nx -= 3\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "10\n40",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F2-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "x ni 3 ga kamaytiruvchi qisqartirilgan operator.",
+      "code": "x=13\nx ___ 3\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "-=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F2-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=13\nx -= 3\nprint(x)\nx*=4\nprint(x)",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"40\"",
+        "1-qator: \"13\"",
+        "2-qator: \"52\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"40\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F2-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"37\\n111\". Rostmi?",
+      "code": "x=37\nx -= 3\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"34\\n102\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F3-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=16\nx += 4\nprint(x)\nx*=5\nprint(x)",
+      "options": [],
+      "answer": "20\n100",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F3-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "x ni 4 ga oshiruvchi qisqartirilgan operator.",
+      "code": "x=16\nx ___ 4\nprint(x)\nx*=5\nprint(x)",
+      "options": [],
+      "answer": "+=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F3-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=16\nx += 4\nprint(x)\nx*=5\nprint(x)",
+      "options": [
+        "1-qator: \"20\"",
+        "2-qator: \"100\"",
+        "1-qator: \"16\"",
+        "2-qator: \"80\""
+      ],
+      "answer": [
+        "1-qator: \"20\"",
+        "2-qator: \"100\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F3-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"44\\n176\". Rostmi?",
+      "code": "x=40\nx += 4\nprint(x)\nx*=4\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"44\\n176\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F4-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=19\nx -= 5\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "14\n42",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F4-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "x ni 5 ga kamaytiruvchi qisqartirilgan operator.",
+      "code": "x=19\nx ___ 5\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "-=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F4-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=19\nx -= 5\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "1-qator: \"14\"",
+        "2-qator: \"42\"",
+        "1-qator: \"19\"",
+        "2-qator: \"57\""
+      ],
+      "answer": [
+        "1-qator: \"14\"",
+        "2-qator: \"42\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F4-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"43\\n215\". Rostmi?",
+      "code": "x=43\nx -= 5\nprint(x)\nx*=5\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"38\\n190\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F5-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=22\nx += 2\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "24\n96",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F5-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "x ni 2 ga oshiruvchi qisqartirilgan operator.",
+      "code": "x=22\nx ___ 2\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "+=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F5-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=22\nx += 2\nprint(x)\nx*=4\nprint(x)",
+      "options": [
+        "1-qator: \"24\"",
+        "2-qator: \"96\"",
+        "1-qator: \"22\"",
+        "2-qator: \"88\""
+      ],
+      "answer": [
+        "1-qator: \"24\"",
+        "2-qator: \"96\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F5-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"48\\n144\". Rostmi?",
+      "code": "x=46\nx += 2\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"48\\n144\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F6-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=25\nx -= 3\nprint(x)\nx*=5\nprint(x)",
+      "options": [],
+      "answer": "22\n110",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F6-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "x ni 3 ga kamaytiruvchi qisqartirilgan operator.",
+      "code": "x=25\nx ___ 3\nprint(x)\nx*=5\nprint(x)",
+      "options": [],
+      "answer": "-=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F6-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=25\nx -= 3\nprint(x)\nx*=5\nprint(x)",
+      "options": [
+        "1-qator: \"22\"",
+        "2-qator: \"110\"",
+        "1-qator: \"25\"",
+        "2-qator: \"125\""
+      ],
+      "answer": [
+        "1-qator: \"22\"",
+        "2-qator: \"110\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F6-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"49\\n196\". Rostmi?",
+      "code": "x=49\nx -= 3\nprint(x)\nx*=4\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"46\\n184\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F7-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=28\nx += 4\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "32\n96",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F7-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "x ni 4 ga oshiruvchi qisqartirilgan operator.",
+      "code": "x=28\nx ___ 4\nprint(x)\nx*=3\nprint(x)",
+      "options": [],
+      "answer": "+=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F7-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=28\nx += 4\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "1-qator: \"32\"",
+        "2-qator: \"96\"",
+        "1-qator: \"28\"",
+        "2-qator: \"84\""
+      ],
+      "answer": [
+        "1-qator: \"32\"",
+        "2-qator: \"96\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F7-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"56\\n280\". Rostmi?",
+      "code": "x=52\nx += 4\nprint(x)\nx*=5\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"56\\n280\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T2-F8-output",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=31\nx -= 5\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "26\n104",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F8-missing",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "x ni 5 ga kamaytiruvchi qisqartirilgan operator.",
+      "code": "x=31\nx ___ 5\nprint(x)\nx*=4\nprint(x)",
+      "options": [],
+      "answer": "-=",
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F8-multi",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=31\nx -= 5\nprint(x)\nx*=4\nprint(x)",
+      "options": [
+        "1-qator: \"26\"",
+        "2-qator: \"104\"",
+        "1-qator: \"31\"",
+        "2-qator: \"124\""
+      ],
+      "answer": [
+        "1-qator: \"26\"",
+        "2-qator: \"104\""
+      ],
+      "why": "Qiymat berish eski qiymatni yangilaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T2-F8-concept-tf",
+      "topic": 18,
+      "sectionId": 3,
+      "family": "S3-T2-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"55\\n165\". Rostmi?",
+      "code": "x=55\nx -= 5\nprint(x)\nx*=3\nprint(x)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qiymat berish eski qiymatni yangilaydi. Haqiqiy natija: \"50\\n150\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F1-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=10\nb=10\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F1-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=10\nb=10\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F1-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=10\nb=10\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F1-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "== qiymat berish operatoridir.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "= qiymat beradi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F2-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=13\nb=14\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F2-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=13\nb=14\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F2-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=13\nb=14\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F2-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=37\nb=38\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F3-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=16\nb=16\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F3-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=16\nb=16\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F3-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=16\nb=16\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F3-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=40\nb=40\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F4-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=19\nb=20\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F4-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=19\nb=20\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F4-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=19\nb=20\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F4-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=43\nb=44\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F5-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=22\nb=22\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F5-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=22\nb=22\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F5-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=22\nb=22\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F5-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=46\nb=46\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F6-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=25\nb=26\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F6-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=25\nb=26\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F6-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=25\nb=26\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F6-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=49\nb=50\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F7-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=28\nb=28\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F7-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=28\nb=28\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F7-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=28\nb=28\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F7-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=52\nb=52\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T3-F8-output",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=31\nb=32\nprint(a == b)\nprint(a!=b)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F8-missing",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Tenglik operatori.",
+      "code": "a=31\nb=32\nprint(a ___ b)\nprint(a!=b)",
+      "options": [],
+      "answer": "==",
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F8-multi",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=31\nb=32\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "== tenglik, != teng emaslik.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T3-F8-concept-tf",
+      "topic": 19,
+      "sectionId": 3,
+      "family": "S3-T3-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=55\nb=56\nprint(a == b)\nprint(a!=b)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "== tenglik, != teng emaslik. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F1-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=10\nprint(a>0 and a<11)\nprint(not (a<0))",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F1-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=10\nprint(a>0 ___ a<11)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F1-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=10\nprint(a>0 and a<11)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F1-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "True and False True qaytaradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ikkala shart rost bo‘lishi kerak.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F2-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=13\nprint(a>0 and a<13)\nprint(not (a<0))",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F2-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=13\nprint(a>0 ___ a<13)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F2-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=13\nprint(a>0 and a<13)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F2-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=37\nprint(a>0 and a<37)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F3-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=16\nprint(a>0 and a<17)\nprint(not (a<0))",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F3-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=16\nprint(a>0 ___ a<17)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F3-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=16\nprint(a>0 and a<17)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F3-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "a=40\nprint(a>0 and a<41)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F4-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=19\nprint(a>0 and a<19)\nprint(not (a<0))",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F4-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=19\nprint(a>0 ___ a<19)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F4-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=19\nprint(a>0 and a<19)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F4-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=43\nprint(a>0 and a<43)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F5-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=22\nprint(a>0 and a<23)\nprint(not (a<0))",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F5-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=22\nprint(a>0 ___ a<23)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F5-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=22\nprint(a>0 and a<23)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F5-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "a=46\nprint(a>0 and a<47)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F6-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=25\nprint(a>0 and a<25)\nprint(not (a<0))",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F6-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=25\nprint(a>0 ___ a<25)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F6-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=25\nprint(a>0 and a<25)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F6-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=49\nprint(a>0 and a<49)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F7-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=28\nprint(a>0 and a<29)\nprint(not (a<0))",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F7-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=28\nprint(a>0 ___ a<29)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F7-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=28\nprint(a>0 and a<29)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F7-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "a=52\nprint(a>0 and a<53)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T4-F8-output",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=31\nprint(a>0 and a<31)\nprint(not (a<0))",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F8-missing",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ikkala shart rost bo‘lishini talab qiluvchi operator.",
+      "code": "a=31\nprint(a>0 ___ a<31)\nprint(not (a<0))",
+      "options": [],
+      "answer": "and",
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F8-multi",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=31\nprint(a>0 and a<31)\nprint(not (a<0))",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "and ikkala shartni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T4-F8-concept-tf",
+      "topic": 20,
+      "sectionId": 3,
+      "family": "S3-T4-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "a=55\nprint(a>0 and a<55)\nprint(not (a<0))",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "and ikkala shartni tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F1-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Python0\"\nprint(\"yt\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F1-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Python0\"\nprint(\"yt\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F1-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Python0\"\nprint(\"yt\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F1-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "is va == har doim bir xil.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "is obyekt identifikatsiyasini tekshiradi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F2-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Mirae1\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "False\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F2-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Mirae1\"\nprint(\"ZZ\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F2-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Mirae1\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\"",
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F2-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "s=\"Mirae9\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"False\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F3-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Arena2\"\nprint(\"re\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F3-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Arena2\"\nprint(\"re\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F3-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Arena2\"\nprint(\"re\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F3-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "s=\"Arena10\"\nprint(\"re\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F4-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Server3\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "False\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F4-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Server3\"\nprint(\"ZZ\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F4-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Server3\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\"",
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F4-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "s=\"Server11\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"False\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F5-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Dastur4\"\nprint(\"as\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F5-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Dastur4\"\nprint(\"as\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F5-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Dastur4\"\nprint(\"as\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F5-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "s=\"Dastur12\"\nprint(\"as\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F6-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Namangan5\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "False\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F6-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Namangan5\"\nprint(\"ZZ\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F6-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Namangan5\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\"",
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F6-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "s=\"Namangan13\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"False\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F7-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Operator6\"\nprint(\"pe\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "True\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F7-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Operator6\"\nprint(\"pe\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F7-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Operator6\"\nprint(\"pe\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\"",
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F7-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "s=\"Operator14\"\nprint(\"pe\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"True\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T5-F8-output",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "s=\"Academy7\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [],
+      "answer": "False\nFalse",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F8-missing",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Satr ichida qism borligini tekshiruvchi operator.",
+      "code": "s=\"Academy7\"\nprint(\"ZZ\" ___ s)\nprint(s is None)",
+      "options": [],
+      "answer": "in",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F8-multi",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "s=\"Academy7\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\"",
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T5-F8-concept-tf",
+      "topic": 21,
+      "sectionId": 3,
+      "family": "S3-T5-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "s=\"Academy15\"\nprint(\"ZZ\" in s)\nprint(s is None)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "in a'zolikni, is aynan bir obyektni tekshiradi. Haqiqiy natija: \"False\\nFalse\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F1-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=10\nb=2\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "2\n20",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F1-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=10\nb=2\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F1-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=10\nb=2\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"20\"",
+        "1-qator: \"10\"",
+        "2-qator: \"11\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"20\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F1-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "^ bitli XOR operatoridir.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Farqli bitlardan 1 hosil bo‘ladi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F2-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=13\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "1\n26",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F2-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=13\nb=3\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F2-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=13\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"1\"",
+        "2-qator: \"26\"",
+        "1-qator: \"15\"",
+        "2-qator: \"14\""
+      ],
+      "answer": [
+        "1-qator: \"1\"",
+        "2-qator: \"26\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F2-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"39\\n38\". Rostmi?",
+      "code": "a=37\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"1\\n74\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F3-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=16\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "0\n32",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F3-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=16\nb=4\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F3-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=16\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"0\"",
+        "2-qator: \"32\"",
+        "1-qator: \"20\"",
+        "2-qator: \"17\""
+      ],
+      "answer": [
+        "1-qator: \"0\"",
+        "2-qator: \"32\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F3-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"0\\n80\". Rostmi?",
+      "code": "a=40\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"0\\n80\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F4-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=19\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "1\n38",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F4-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=19\nb=5\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F4-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=19\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"1\"",
+        "2-qator: \"38\"",
+        "1-qator: \"23\"",
+        "2-qator: \"20\""
+      ],
+      "answer": [
+        "1-qator: \"1\"",
+        "2-qator: \"38\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F4-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"47\\n44\". Rostmi?",
+      "code": "a=43\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"1\\n86\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F5-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=22\nb=2\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "2\n44",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F5-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=22\nb=2\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F5-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=22\nb=2\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"44\"",
+        "1-qator: \"22\"",
+        "2-qator: \"23\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"44\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F5-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"2\\n92\". Rostmi?",
+      "code": "a=46\nb=2\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"2\\n92\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F6-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=25\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "1\n50",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F6-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=25\nb=3\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F6-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=25\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"1\"",
+        "2-qator: \"50\"",
+        "1-qator: \"27\"",
+        "2-qator: \"26\""
+      ],
+      "answer": [
+        "1-qator: \"1\"",
+        "2-qator: \"50\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F6-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"51\\n50\". Rostmi?",
+      "code": "a=49\nb=3\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"1\\n98\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F7-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=28\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "4\n56",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F7-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=28\nb=4\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F7-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=28\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"56\"",
+        "1-qator: \"28\"",
+        "2-qator: \"29\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"56\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F7-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"4\\n104\". Rostmi?",
+      "code": "a=52\nb=4\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"4\\n104\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T6-F8-output",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=31\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [],
+      "answer": "5\n62",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F8-missing",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Bitli AND operatori.",
+      "code": "a=31\nb=5\nprint(a ___ b)\nprint(a<<1)",
+      "options": [],
+      "answer": "&",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F8-multi",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=31\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "1-qator: \"5\"",
+        "2-qator: \"62\"",
+        "1-qator: \"31\"",
+        "2-qator: \"32\""
+      ],
+      "answer": [
+        "1-qator: \"5\"",
+        "2-qator: \"62\""
+      ],
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T6-F8-concept-tf",
+      "topic": 22,
+      "sectionId": 3,
+      "family": "S3-T6-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"55\\n56\". Rostmi?",
+      "code": "a=55\nb=5\nprint(a & b)\nprint(a<<1)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "& mos bitlarni tekshiradi; << chapga siljitadi. Haqiqiy natija: \"5\\n110\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F1-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=10\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "10\nmusbat",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F1-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=10\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F1-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=10\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"10\"",
+        "2-qator: \"musbat\"",
+        "1-qator: \"-10\"",
+        "2-qator: \"manfiy\""
+      ],
+      "answer": [
+        "1-qator: \"10\"",
+        "2-qator: \"musbat\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F1-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Ternar ifodada else majburiy emas.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "A if shart else B shakli talab qilinadi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F2-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=-13\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "13\nmanfiy",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F2-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=-13\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F2-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=-13\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"13\"",
+        "2-qator: \"manfiy\"",
+        "1-qator: \"-13\"",
+        "2-qator: \"musbat\""
+      ],
+      "answer": [
+        "1-qator: \"13\"",
+        "2-qator: \"manfiy\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F2-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"-37\\nmusbat\". Rostmi?",
+      "code": "n=-37\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"37\\nmanfiy\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F3-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=16\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "16\nmusbat",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F3-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=16\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F3-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=16\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"musbat\"",
+        "1-qator: \"-16\"",
+        "2-qator: \"manfiy\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"musbat\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F3-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"40\\nmusbat\". Rostmi?",
+      "code": "n=40\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"40\\nmusbat\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F4-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=-19\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "19\nmanfiy",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F4-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=-19\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F4-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=-19\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"19\"",
+        "2-qator: \"manfiy\"",
+        "1-qator: \"-19\"",
+        "2-qator: \"musbat\""
+      ],
+      "answer": [
+        "1-qator: \"19\"",
+        "2-qator: \"manfiy\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F4-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"-43\\nmusbat\". Rostmi?",
+      "code": "n=-43\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"43\\nmanfiy\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F5-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=22\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "22\nmusbat",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F5-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=22\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F5-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=22\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"22\"",
+        "2-qator: \"musbat\"",
+        "1-qator: \"-22\"",
+        "2-qator: \"manfiy\""
+      ],
+      "answer": [
+        "1-qator: \"22\"",
+        "2-qator: \"musbat\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F5-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"46\\nmusbat\". Rostmi?",
+      "code": "n=46\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"46\\nmusbat\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F6-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=-25\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "25\nmanfiy",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F6-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=-25\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F6-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=-25\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"25\"",
+        "2-qator: \"manfiy\"",
+        "1-qator: \"-25\"",
+        "2-qator: \"musbat\""
+      ],
+      "answer": [
+        "1-qator: \"25\"",
+        "2-qator: \"manfiy\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F6-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"-49\\nmusbat\". Rostmi?",
+      "code": "n=-49\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"49\\nmanfiy\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F7-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=28\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "28\nmusbat",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F7-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=28\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F7-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=28\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"28\"",
+        "2-qator: \"musbat\"",
+        "1-qator: \"-28\"",
+        "2-qator: \"manfiy\""
+      ],
+      "answer": [
+        "1-qator: \"28\"",
+        "2-qator: \"musbat\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F7-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"52\\nmusbat\". Rostmi?",
+      "code": "n=52\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"52\\nmusbat\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T7-F8-output",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=-31\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "31\nmanfiy",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F8-missing",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ternar ifodadagi shart kalit so‘zi.",
+      "code": "n=-31\nprint(n ___ n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [],
+      "answer": "if",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F8-multi",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "n=-31\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "1-qator: \"31\"",
+        "2-qator: \"manfiy\"",
+        "1-qator: \"-31\"",
+        "2-qator: \"musbat\""
+      ],
+      "answer": [
+        "1-qator: \"31\"",
+        "2-qator: \"manfiy\""
+      ],
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T7-F8-concept-tf",
+      "topic": 23,
+      "sectionId": 3,
+      "family": "S3-T7-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"-55\\nmusbat\". Rostmi?",
+      "code": "n=-55\nprint(n if n>=0 else -n)\nprint(\"musbat\" if n>0 else \"manfiy\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ternar ifoda shartga qarab bitta qiymat tanlaydi. Haqiqiy natija: \"55\\nmanfiy\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F1-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(10+2 * 3)\nprint((10+2)*3)",
+      "options": [],
+      "answer": "16\n36",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F1-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(10+2 ___ 3)\nprint((10+2)*3)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F1-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(10+2 * 3)\nprint((10+2)*3)",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"36\"",
+        "1-qator: \"36\"",
+        "2-qator: \"16\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"36\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F1-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Ko‘paytirish qo‘shishdan oldin bajariladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qavs tartibni o‘zgartirishi mumkin.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F2-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(13+3 * 4)\nprint((13+3)*4)",
+      "options": [],
+      "answer": "25\n64",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F2-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(13+3 ___ 4)\nprint((13+3)*4)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F2-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(13+3 * 4)\nprint((13+3)*4)",
+      "options": [
+        "1-qator: \"25\"",
+        "2-qator: \"64\"",
+        "1-qator: \"64\"",
+        "2-qator: \"25\""
+      ],
+      "answer": [
+        "1-qator: \"25\"",
+        "2-qator: \"64\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F2-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"120\\n46\". Rostmi?",
+      "code": "print(37+3 * 3)\nprint((37+3)*3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"46\\n120\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F3-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(16+4 * 5)\nprint((16+4)*5)",
+      "options": [],
+      "answer": "36\n100",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F3-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(16+4 ___ 5)\nprint((16+4)*5)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F3-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(16+4 * 5)\nprint((16+4)*5)",
+      "options": [
+        "1-qator: \"36\"",
+        "2-qator: \"100\"",
+        "1-qator: \"100\"",
+        "2-qator: \"36\""
+      ],
+      "answer": [
+        "1-qator: \"36\"",
+        "2-qator: \"100\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F3-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"56\\n176\". Rostmi?",
+      "code": "print(40+4 * 4)\nprint((40+4)*4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"56\\n176\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F4-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(19+5 * 3)\nprint((19+5)*3)",
+      "options": [],
+      "answer": "34\n72",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F4-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(19+5 ___ 3)\nprint((19+5)*3)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F4-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(19+5 * 3)\nprint((19+5)*3)",
+      "options": [
+        "1-qator: \"34\"",
+        "2-qator: \"72\"",
+        "1-qator: \"72\"",
+        "2-qator: \"34\""
+      ],
+      "answer": [
+        "1-qator: \"34\"",
+        "2-qator: \"72\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F4-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"240\\n68\". Rostmi?",
+      "code": "print(43+5 * 5)\nprint((43+5)*5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"68\\n240\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F5-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(22+2 * 4)\nprint((22+2)*4)",
+      "options": [],
+      "answer": "30\n96",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F5-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(22+2 ___ 4)\nprint((22+2)*4)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F5-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(22+2 * 4)\nprint((22+2)*4)",
+      "options": [
+        "1-qator: \"30\"",
+        "2-qator: \"96\"",
+        "1-qator: \"96\"",
+        "2-qator: \"30\""
+      ],
+      "answer": [
+        "1-qator: \"30\"",
+        "2-qator: \"96\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F5-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"52\\n144\". Rostmi?",
+      "code": "print(46+2 * 3)\nprint((46+2)*3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"52\\n144\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F6-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(25+3 * 5)\nprint((25+3)*5)",
+      "options": [],
+      "answer": "40\n140",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F6-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(25+3 ___ 5)\nprint((25+3)*5)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F6-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(25+3 * 5)\nprint((25+3)*5)",
+      "options": [
+        "1-qator: \"40\"",
+        "2-qator: \"140\"",
+        "1-qator: \"140\"",
+        "2-qator: \"40\""
+      ],
+      "answer": [
+        "1-qator: \"40\"",
+        "2-qator: \"140\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F6-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"208\\n61\". Rostmi?",
+      "code": "print(49+3 * 4)\nprint((49+3)*4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"61\\n208\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F7-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(28+4 * 3)\nprint((28+4)*3)",
+      "options": [],
+      "answer": "40\n96",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F7-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(28+4 ___ 3)\nprint((28+4)*3)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F7-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(28+4 * 3)\nprint((28+4)*3)",
+      "options": [
+        "1-qator: \"40\"",
+        "2-qator: \"96\"",
+        "1-qator: \"96\"",
+        "2-qator: \"40\""
+      ],
+      "answer": [
+        "1-qator: \"40\"",
+        "2-qator: \"96\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F7-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"72\\n280\". Rostmi?",
+      "code": "print(52+4 * 5)\nprint((52+4)*5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"72\\n280\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T8-F8-output",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "print(31+5 * 4)\nprint((31+5)*4)",
+      "options": [],
+      "answer": "51\n144",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F8-missing",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Ko‘paytirish operatori.",
+      "code": "print(31+5 ___ 4)\nprint((31+5)*4)",
+      "options": [],
+      "answer": "*",
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F8-multi",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "print(31+5 * 4)\nprint((31+5)*4)",
+      "options": [
+        "1-qator: \"51\"",
+        "2-qator: \"144\"",
+        "1-qator: \"144\"",
+        "2-qator: \"51\""
+      ],
+      "answer": [
+        "1-qator: \"51\"",
+        "2-qator: \"144\""
+      ],
+      "why": "Qavs ustuvorlikni o‘zgartiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T8-F8-concept-tf",
+      "topic": 24,
+      "sectionId": 3,
+      "family": "S3-T8-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"180\\n70\". Rostmi?",
+      "code": "print(55+5 * 3)\nprint((55+5)*3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Qavs ustuvorlikni o‘zgartiradi. Haqiqiy natija: \"70\\n180\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F1-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=10\nprint(8 < x<12)\nprint(x<=10)",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F1-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=10\nprint(8 ___ x<12)\nprint(x<=10)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F1-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=10\nprint(8 < x<12)\nprint(x<=10)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F1-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "1 < x < 10 ikkala chegarani tekshiradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "1 < x va x < 10.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F2-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=13\nprint(11 < x<13)\nprint(x<=13)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F2-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=13\nprint(11 ___ x<13)\nprint(x<=13)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F2-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=13\nprint(11 < x<13)\nprint(x<=13)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F2-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "x=37\nprint(35 < x<37)\nprint(x<=37)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F3-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=16\nprint(14 < x<18)\nprint(x<=16)",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F3-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=16\nprint(14 ___ x<18)\nprint(x<=16)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F3-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=16\nprint(14 < x<18)\nprint(x<=16)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F3-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "x=40\nprint(38 < x<42)\nprint(x<=40)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F4-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=19\nprint(17 < x<19)\nprint(x<=19)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F4-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=19\nprint(17 ___ x<19)\nprint(x<=19)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F4-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=19\nprint(17 < x<19)\nprint(x<=19)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F4-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "x=43\nprint(41 < x<43)\nprint(x<=43)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F5-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=22\nprint(20 < x<24)\nprint(x<=22)",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F5-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=22\nprint(20 ___ x<24)\nprint(x<=22)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F5-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=22\nprint(20 < x<24)\nprint(x<=22)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F5-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "x=46\nprint(44 < x<48)\nprint(x<=46)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F6-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=25\nprint(23 < x<25)\nprint(x<=25)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F6-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=25\nprint(23 ___ x<25)\nprint(x<=25)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F6-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=25\nprint(23 < x<25)\nprint(x<=25)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F6-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "x=49\nprint(47 < x<49)\nprint(x<=49)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F7-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=28\nprint(26 < x<30)\nprint(x<=28)",
+      "options": [],
+      "answer": "True\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F7-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=28\nprint(26 ___ x<30)\nprint(x<=28)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F7-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=28\nprint(26 < x<30)\nprint(x<=28)",
+      "options": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\"",
+        "1-qator: \"False\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"True\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F7-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nTrue\". Rostmi?",
+      "code": "x=52\nprint(50 < x<54)\nprint(x<=52)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"True\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T9-F8-output",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "x=31\nprint(29 < x<31)\nprint(x<=31)",
+      "options": [],
+      "answer": "False\nTrue",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F8-missing",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Chap chegara x dan kichik bo‘lishi uchun operator.",
+      "code": "x=31\nprint(29 ___ x<31)\nprint(x<=31)",
+      "options": [],
+      "answer": "<",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F8-multi",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "x=31\nprint(29 < x<31)\nprint(x<=31)",
+      "options": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\"",
+        "1-qator: \"True\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"False\"",
+        "2-qator: \"True\""
+      ],
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T9-F8-concept-tf",
+      "topic": 25,
+      "sectionId": 3,
+      "family": "S3-T9-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"True\\nFalse\". Rostmi?",
+      "code": "x=55\nprint(53 < x<55)\nprint(x<=55)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Zanjirli taqqoslash ikkala chegarani tekshiradi. Haqiqiy natija: \"False\\nTrue\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F1-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=0\nprint(a or 2)\nprint(a and 3)",
+      "options": [],
+      "answer": "2\n0",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F1-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=0\nprint(a ___ 2)\nprint(a and 3)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F1-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F1",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=0\nprint(a or 2)\nprint(a and 3)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"0\"",
+        "1-qator: \"0\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"0\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F1-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F1-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "False and 1/0 ZeroDivisionError beradi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Ikkinchi operand hisoblanmaydi.",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F2-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=13\nprint(a or 3)\nprint(a and 4)",
+      "options": [],
+      "answer": "13\n4",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F2-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=13\nprint(a ___ 3)\nprint(a and 4)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F2-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F2",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=13\nprint(a or 3)\nprint(a and 4)",
+      "options": [
+        "1-qator: \"13\"",
+        "2-qator: \"4\"",
+        "1-qator: \"3\"",
+        "2-qator: \"0\""
+      ],
+      "answer": [
+        "1-qator: \"13\"",
+        "2-qator: \"4\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F2-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F2-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"3\\n0\". Rostmi?",
+      "code": "a=37\nprint(a or 3)\nprint(a and 3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"37\\n3\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F3-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=0\nprint(a or 4)\nprint(a and 5)",
+      "options": [],
+      "answer": "4\n0",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F3-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=0\nprint(a ___ 4)\nprint(a and 5)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F3-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F3",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=0\nprint(a or 4)\nprint(a and 5)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\"",
+        "1-qator: \"0\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F3-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F3-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"4\\n0\". Rostmi?",
+      "code": "a=0\nprint(a or 4)\nprint(a and 4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"4\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F4-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=19\nprint(a or 5)\nprint(a and 3)",
+      "options": [],
+      "answer": "19\n3",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F4-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=19\nprint(a ___ 5)\nprint(a and 3)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F4-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F4",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=19\nprint(a or 5)\nprint(a and 3)",
+      "options": [
+        "1-qator: \"19\"",
+        "2-qator: \"3\"",
+        "1-qator: \"5\"",
+        "2-qator: \"0\""
+      ],
+      "answer": [
+        "1-qator: \"19\"",
+        "2-qator: \"3\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F4-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F4-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"5\\n0\". Rostmi?",
+      "code": "a=43\nprint(a or 5)\nprint(a and 5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"43\\n5\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F5-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=0\nprint(a or 2)\nprint(a and 4)",
+      "options": [],
+      "answer": "2\n0",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F5-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=0\nprint(a ___ 2)\nprint(a and 4)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F5-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F5",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=0\nprint(a or 2)\nprint(a and 4)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"0\"",
+        "1-qator: \"0\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"0\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F5-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F5-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"2\\n0\". Rostmi?",
+      "code": "a=0\nprint(a or 2)\nprint(a and 3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"2\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F6-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=25\nprint(a or 3)\nprint(a and 5)",
+      "options": [],
+      "answer": "25\n5",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F6-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=25\nprint(a ___ 3)\nprint(a and 5)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F6-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F6",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=25\nprint(a or 3)\nprint(a and 5)",
+      "options": [
+        "1-qator: \"25\"",
+        "2-qator: \"5\"",
+        "1-qator: \"3\"",
+        "2-qator: \"0\""
+      ],
+      "answer": [
+        "1-qator: \"25\"",
+        "2-qator: \"5\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F6-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F6-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"3\\n0\". Rostmi?",
+      "code": "a=49\nprint(a or 3)\nprint(a and 4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"49\\n4\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F7-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=0\nprint(a or 4)\nprint(a and 3)",
+      "options": [],
+      "answer": "4\n0",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F7-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=0\nprint(a ___ 4)\nprint(a and 3)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F7-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F7",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=0\nprint(a or 4)\nprint(a and 3)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\"",
+        "1-qator: \"0\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"0\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F7-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F7-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"4\\n0\". Rostmi?",
+      "code": "a=0\nprint(a or 4)\nprint(a and 5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"4\\n0\"",
+      "seconds": 25
+    },
+    {
+      "id": "S3-T10-F8-output",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "a=31\nprint(a or 5)\nprint(a and 4)",
+      "options": [],
+      "answer": "31\n4",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F8-missing",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Birinchi rost operandni yoki oxirgi operandni qaytaruvchi operator.",
+      "code": "a=31\nprint(a ___ 5)\nprint(a and 4)",
+      "options": [],
+      "answer": "or",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F8-multi",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F8",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita variantni belgilang.",
+      "code": "a=31\nprint(a or 5)\nprint(a and 4)",
+      "options": [
+        "1-qator: \"31\"",
+        "2-qator: \"4\"",
+        "1-qator: \"5\"",
+        "2-qator: \"0\""
+      ],
+      "answer": [
+        "1-qator: \"31\"",
+        "2-qator: \"4\""
+      ],
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi.",
+      "seconds": 45
+    },
+    {
+      "id": "S3-T10-F8-concept-tf",
+      "topic": 26,
+      "sectionId": 3,
+      "family": "S3-T10-F8-concept",
+      "origin": "arena-v4-operators",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"5\\n0\". Rostmi?",
+      "code": "a=55\nprint(a or 5)\nprint(a and 3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "or birinchi rost, and birinchi yolg‘on operandda to‘xtaydi. Haqiqiy natija: \"55\\n3\"",
+      "seconds": 25
     }
   ],
   "problems": [
@@ -10795,9 +16535,489 @@
       "points": 2000,
       "difficulty": "Murakkab",
       "sectionId": 2
+    },
+    {
+      "id": "P3-01",
+      "sectionId": 3,
+      "topic": 17,
+      "title": "Bo‘linma va qoldiq",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda a va musbat b. Butun bo‘linma va qoldiqni bir qatorda chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a//b,a%b)",
+      "tests": [
+        {
+          "input": "17\n5\n",
+          "output": "3 2"
+        },
+        {
+          "input": "0\n3\n",
+          "output": "0 0"
+        },
+        {
+          "input": "-7\n2\n",
+          "output": "-4 1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-02",
+      "sectionId": 3,
+      "topic": 17,
+      "title": "Daraja va yig‘indi",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda a va b. a ning kvadrati va b yig‘indisini chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a**2+b)",
+      "tests": [
+        {
+          "input": "3\n7\n",
+          "output": "16"
+        },
+        {
+          "input": "-4\n2\n",
+          "output": "18"
+        },
+        {
+          "input": "0\n-5\n",
+          "output": "-5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-03",
+      "sectionId": 3,
+      "topic": 18,
+      "title": "Balans",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda balans va xarajat. -= yordamida qolgan balansni chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\na-=b\nprint(a)",
+      "tests": [
+        {
+          "input": "100\n30\n",
+          "output": "70"
+        },
+        {
+          "input": "50\n50\n",
+          "output": "0"
+        },
+        {
+          "input": "8\n12\n",
+          "output": "-4"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-04",
+      "sectionId": 3,
+      "topic": 18,
+      "title": "Ballni oshirish",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda boshlang‘ich va qo‘shimcha ball. += bilan qo‘shing va *= bilan ikki baravar oshiring.",
+      "solution": "a=int(input())\nb=int(input())\na+=b\na*=2\nprint(a)",
+      "tests": [
+        {
+          "input": "10\n5\n",
+          "output": "30"
+        },
+        {
+          "input": "0\n8\n",
+          "output": "16"
+        },
+        {
+          "input": "-3\n5\n",
+          "output": "4"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-05",
+      "sectionId": 3,
+      "topic": 19,
+      "title": "Imtihon",
+      "description": "Ball kamida 60 bo‘lsa True, aks holda False chiqaring.",
+      "solution": "a=int(input())\nprint(a>=60)",
+      "tests": [
+        {
+          "input": "60\n",
+          "output": "True"
+        },
+        {
+          "input": "59\n",
+          "output": "False"
+        },
+        {
+          "input": "100\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-06",
+      "sectionId": 3,
+      "topic": 19,
+      "title": "Teng sonlar",
+      "description": "Har bir qiymat alohida qatorda. Ikki butun son tengligini True yoki False shaklida chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a==b)",
+      "tests": [
+        {
+          "input": "7\n7\n",
+          "output": "True"
+        },
+        {
+          "input": "7\n9\n",
+          "output": "False"
+        },
+        {
+          "input": "-2\n-2\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-07",
+      "sectionId": 3,
+      "topic": 20,
+      "title": "Dam olish",
+      "description": "Hafta kuni 6 yoki 7 bo‘lsa True chiqaring, aks holda False.",
+      "solution": "a=int(input())\nprint(a==6 or a==7)",
+      "tests": [
+        {
+          "input": "6\n",
+          "output": "True"
+        },
+        {
+          "input": "7\n",
+          "output": "True"
+        },
+        {
+          "input": "3\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-08",
+      "sectionId": 3,
+      "topic": 20,
+      "title": "Ikki shart",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda yosh va ball. Yosh kamida 16 va ball kamida 70 bo‘lsa True.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a>=16 and b>=70)",
+      "tests": [
+        {
+          "input": "16\n70\n",
+          "output": "True"
+        },
+        {
+          "input": "15\n100\n",
+          "output": "False"
+        },
+        {
+          "input": "18\n69\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-09",
+      "sectionId": 3,
+      "topic": 21,
+      "title": "Qism mavjudmi",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda satr va qidiriladigan qism. Qism satrda mavjudligini chiqaring.",
+      "solution": "a=input()\nb=input()\nprint(b in a)",
+      "tests": [
+        {
+          "input": "Python\nyth\n",
+          "output": "True"
+        },
+        {
+          "input": "Mirae\nZZ\n",
+          "output": "False"
+        },
+        {
+          "input": "Arena\nA\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-10",
+      "sectionId": 3,
+      "topic": 21,
+      "title": "Unli harf",
+      "description": "Bitta kichik lotin harfi beriladi. aeiou ichida bo‘lsa True, aks holda False.",
+      "solution": "a=input()\nprint(a in 'aeiou')",
+      "tests": [
+        {
+          "input": "a\n",
+          "output": "True"
+        },
+        {
+          "input": "z\n",
+          "output": "False"
+        },
+        {
+          "input": "u\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-11",
+      "sectionId": 3,
+      "topic": 22,
+      "title": "Bitli AND va XOR",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda 0–1000 sonlari. Bitli AND va XOR natijasini bir qatorda chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a&b,a^b)",
+      "tests": [
+        {
+          "input": "6\n3\n",
+          "output": "2 5"
+        },
+        {
+          "input": "8\n7\n",
+          "output": "0 15"
+        },
+        {
+          "input": "15\n15\n",
+          "output": "15 0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-12",
+      "sectionId": 3,
+      "topic": 22,
+      "title": "Siljitish",
+      "description": "Har bir qiymat alohida qatorda. Ikki qatorda n (0–1000) va k (0–10). Chapga va o‘ngga k bit siljitish natijasini bir qatorda chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a<<b,a>>b)",
+      "tests": [
+        {
+          "input": "6\n1\n",
+          "output": "12 3"
+        },
+        {
+          "input": "16\n3\n",
+          "output": "128 2"
+        },
+        {
+          "input": "0\n5\n",
+          "output": "0 0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-13",
+      "sectionId": 3,
+      "topic": 23,
+      "title": "Juft yoki toq",
+      "description": "Butun son beriladi. Ternar ifoda bilan juft yoki toq matnini chiqaring.",
+      "solution": "a=int(input())\nprint('juft' if a%2==0 else 'toq')",
+      "tests": [
+        {
+          "input": "2\n",
+          "output": "juft"
+        },
+        {
+          "input": "3\n",
+          "output": "toq"
+        },
+        {
+          "input": "-5\n",
+          "output": "toq"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-14",
+      "sectionId": 3,
+      "topic": 23,
+      "title": "Katta qiymat",
+      "description": "Har bir qiymat alohida qatorda. Ikki butun son. Ternar ifoda yordamida kattasini chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nprint(a if a>b else b)",
+      "tests": [
+        {
+          "input": "3\n5\n",
+          "output": "5"
+        },
+        {
+          "input": "8\n-2\n",
+          "output": "8"
+        },
+        {
+          "input": "9\n9\n",
+          "output": "9"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-15",
+      "sectionId": 3,
+      "topic": 24,
+      "title": "Formula",
+      "description": "x butun son. 3*x**2 + 2*x + 1 qiymatini chiqaring.",
+      "solution": "a=int(input())\nprint(3*a**2+2*a+1)",
+      "tests": [
+        {
+          "input": "2\n",
+          "output": "17"
+        },
+        {
+          "input": "-3\n",
+          "output": "22"
+        },
+        {
+          "input": "0\n",
+          "output": "1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-16",
+      "sectionId": 3,
+      "topic": 24,
+      "title": "Qavslar",
+      "description": "Har bir qiymat alohida qatorda. Uch qatorda a, b, c. a+b*c va (a+b)*c natijalarini alohida qatorda chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\nc=int(input())\nprint(a+b*c)\nprint((a+b)*c)",
+      "tests": [
+        {
+          "input": "2\n3\n4\n",
+          "output": "14\n20"
+        },
+        {
+          "input": "5\n0\n2\n",
+          "output": "5\n10"
+        },
+        {
+          "input": "-1\n3\n2\n",
+          "output": "5\n4"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-17",
+      "sectionId": 3,
+      "topic": 25,
+      "title": "Oraliq nazorati",
+      "description": "x butun son. 1 <= x <= 100 bo‘lsa True.",
+      "solution": "a=int(input())\nprint(1<=a<=100)",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "True"
+        },
+        {
+          "input": "100\n",
+          "output": "True"
+        },
+        {
+          "input": "101\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-18",
+      "sectionId": 3,
+      "topic": 25,
+      "title": "Ish vaqti",
+      "description": "Soat 0–23 oralig‘ida. 9 <= h < 18 bo‘lsa ochiq, aks holda yopiq.",
+      "solution": "a=int(input())\nprint('ochiq' if 9<=a<18 else 'yopiq')",
+      "tests": [
+        {
+          "input": "9\n",
+          "output": "ochiq"
+        },
+        {
+          "input": "18\n",
+          "output": "yopiq"
+        },
+        {
+          "input": "12\n",
+          "output": "ochiq"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P3-19",
+      "sectionId": 3,
+      "topic": 26,
+      "title": "Mehmon nomi",
+      "description": "Ism yoki bo‘sh satr. Bo‘sh bo‘lsa Mehmon, aks holda ismni chiqaring.",
+      "solution": "a=input()\nprint(a or 'Mehmon')",
+      "tests": [
+        {
+          "input": "Ali\n",
+          "output": "Ali"
+        },
+        {
+          "input": "\n",
+          "output": "Mehmon"
+        },
+        {
+          "input": "Mirae\n",
+          "output": "Mirae"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P3-20",
+      "sectionId": 3,
+      "topic": 26,
+      "title": "Xavfsiz bo‘lish",
+      "description": "Har bir qiymat alohida qatorda. Ikki butun son a va b. b nol bo‘lmasa va a/b > 1 bo‘lsa True, aks holda False. Nolga bo‘lmang.",
+      "solution": "a=int(input())\nb=int(input())\nprint(b!=0 and a/b>1)",
+      "tests": [
+        {
+          "input": "8\n2\n",
+          "output": "True"
+        },
+        {
+          "input": "5\n0\n",
+          "output": "False"
+        },
+        {
+          "input": "2\n4\n",
+          "output": "False"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
     }
   ],
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "sections": [
     {
       "id": 2,
@@ -10821,6 +17041,24 @@
         14,
         15,
         16
+      ]
+    },
+    {
+      "id": 3,
+      "order": 2,
+      "title": "Operatorlar",
+      "source": "Mirae Python Academy, 3.1–3.10",
+      "topicIds": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
       ]
     }
   ]

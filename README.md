@@ -98,3 +98,11 @@ Release audit run 12 successfully installed Chromium and passed welcome, dashboa
 ### V3 browser follow-up
 
 The compatible runner completed Chromium installation and passed welcome, dashboard, library, and settings overflow checks at 360/390/768/1440px, plus essential accessible-name/ARIA checks on those screens. The first lifecycle audit stopped at an exact-text participant selector because avatar initials and the name shared one element. Names are now separate, initials are decorative, and the audit checks server membership as well as the displayed name. Failure screenshots/text are retained for subsequent debugging. The release gate remains mandatory.
+
+## V4 curriculum increment
+
+Section 3 Operatorlar adds 320 questions, 20 problems; preserves all section 2 records. Explicit topic selection can span sections. Legacy clients default to section 2. Coding problem sections are validated and frozen at room creation. Judge supports bounded bit operations and ternary expressions, not arbitrary code execution. New reference-answer and section authorization tests are required.
+
+## V4 Studio RC1
+
+Unfold-inspired React interface, not a Django migration. Collapsible remembered sidebar, breadcrumb, section cards, recent real game summaries, appearance settings, neutral light/dark palette and full-width responsive workspace. Quiz topics and coding sections may be selected independently; problem section selections are saved with sets. Legacy rooms and clients preserve section 2 defaults. Existing SVG icon system is retained and used in new navigation. Production remains V3 until browser verification.
