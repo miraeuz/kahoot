@@ -70879,6 +70879,1006 @@
       ],
       "points": 1000,
       "difficulty": "Oson"
+    },
+    {
+      "id": "P10-21",
+      "sectionId": 10,
+      "topic": 86,
+      "sourceLesson": "10.1",
+      "title": "Kengaytma",
+      "description": "Nuqtali fayl nomining oxirgi kengaytmasini nuqtasiz chiqaring.",
+      "solution": "print(input().split('/')[-1].split('.')[-1])",
+      "tests": [
+        {
+          "input": "a/b.txt\n",
+          "output": "txt"
+        },
+        {
+          "input": "x.py\n",
+          "output": "py"
+        },
+        {
+          "input": "dir/a.csv\n",
+          "output": "csv"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-22",
+      "sectionId": 10,
+      "topic": 86,
+      "sourceLesson": "10.1",
+      "title": "Ota yo‘l",
+      "description": "Kamida ikki qismli nisbiy yo‘lning ota katalogini chiqaring.",
+      "solution": "print('/'.join(input().split('/')[:-1]))",
+      "tests": [
+        {
+          "input": "a/b/c\n",
+          "output": "a/b"
+        },
+        {
+          "input": "a/b\n",
+          "output": "a"
+        },
+        {
+          "input": "x/y/z\n",
+          "output": "x/y"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-23",
+      "sectionId": 10,
+      "topic": 87,
+      "sourceLesson": "10.2",
+      "title": "Katalog nomlari",
+      "description": "Kataloglar modeli: takrorlanmagan nomlar soni.",
+      "solution": "print(len(set(input().split())))",
+      "tests": [
+        {
+          "input": "a b a\n",
+          "output": "2"
+        },
+        {
+          "input": "x\n",
+          "output": "1"
+        },
+        {
+          "input": "a b c\n",
+          "output": "3"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-24",
+      "sectionId": 10,
+      "topic": 87,
+      "sourceLesson": "10.2",
+      "title": "Quyi yo‘l",
+      "description": "Ikki bo‘sh bo‘lmagan nisbiy yo‘lni / bilan ulang.",
+      "solution": "a=input()\nb=input()\nprint(a+'/'+b)",
+      "tests": [
+        {
+          "input": "docs\n2026\n",
+          "output": "docs/2026"
+        },
+        {
+          "input": "a\nb\n",
+          "output": "a/b"
+        },
+        {
+          "input": "src\ndata\n",
+          "output": "src/data"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-25",
+      "sectionId": 10,
+      "topic": 88,
+      "sourceLesson": "10.3",
+      "title": "Qator qo‘shish",
+      "description": "Faylga qator qo‘shish modeli: eski va yangi qatorni ketma-ket chiqaring.",
+      "solution": "a=input()\nb=input()\nprint(a)\nprint(b)",
+      "tests": [
+        {
+          "input": "A\nB\n",
+          "output": "A\nB"
+        },
+        {
+          "input": "salom\ndunyo\n",
+          "output": "salom\ndunyo"
+        },
+        {
+          "input": "1\n2\n",
+          "output": "1\n2"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-26",
+      "sectionId": 10,
+      "topic": 88,
+      "sourceLesson": "10.3",
+      "title": "So‘zlar soni",
+      "description": "Matn qatoridagi so‘zlarni sanang.",
+      "solution": "print(len(input().split()))",
+      "tests": [
+        {
+          "input": "a b c\n",
+          "output": "3"
+        },
+        {
+          "input": "salom\n",
+          "output": "1"
+        },
+        {
+          "input": "a  b\n",
+          "output": "2"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-27",
+      "sectionId": 10,
+      "topic": 89,
+      "sourceLesson": "10.4",
+      "title": "Arxiv hajmi",
+      "description": "Arxiv aʼzolarining baytlardagi hajmlari yig‘indisi.",
+      "solution": "print(sum(map(int,input().split())))",
+      "tests": [
+        {
+          "input": "10 20\n",
+          "output": "30"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        },
+        {
+          "input": "7 8 9\n",
+          "output": "24"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-28",
+      "sectionId": 10,
+      "topic": 89,
+      "sourceLesson": "10.4",
+      "title": "Arxiv aʼzosi",
+      "description": "Berilgan nom arxiv aʼzolari ro‘yxatida bormi?",
+      "solution": "a=input().split()\nprint(input() in a)",
+      "tests": [
+        {
+          "input": "a b\nb\n",
+          "output": "True"
+        },
+        {
+          "input": "a b\nc\n",
+          "output": "False"
+        },
+        {
+          "input": "x\nx\n",
+          "output": "True"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-29",
+      "sectionId": 10,
+      "topic": 90,
+      "sourceLesson": "10.5",
+      "title": "CSV yig‘indi",
+      "description": "Qo‘shtirnoqsiz butun sonli CSV maydonlarini qo‘shing.",
+      "solution": "print(sum(map(int,input().split(','))))",
+      "tests": [
+        {
+          "input": "1,2,3\n",
+          "output": "6"
+        },
+        {
+          "input": "-1,1\n",
+          "output": "0"
+        },
+        {
+          "input": "5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-30",
+      "sectionId": 10,
+      "topic": 90,
+      "sourceLesson": "10.5",
+      "title": "CSV qator",
+      "description": "Vergulsiz va bo‘shliqsiz maydonlardan oddiy CSV qatorini yarating.",
+      "solution": "print(','.join(input().split()))",
+      "tests": [
+        {
+          "input": "Ali 17\n",
+          "output": "Ali,17"
+        },
+        {
+          "input": "a b c\n",
+          "output": "a,b,c"
+        },
+        {
+          "input": "x\n",
+          "output": "x"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-31",
+      "sectionId": 10,
+      "topic": 91,
+      "sourceLesson": "10.6",
+      "title": "JSON obyekt modeli",
+      "description": "Kalit va qiymatlar alohida qatorlarda, so‘ng mavjud kalit beriladi. Qiymatni chiqaring.",
+      "solution": "k=input().split()\nv=input().split()\nd=dict(zip(k,v))\nprint(d[input()])",
+      "tests": [
+        {
+          "input": "a b\n1 2\nb\n",
+          "output": "2"
+        },
+        {
+          "input": "x\n7\nx\n",
+          "output": "7"
+        },
+        {
+          "input": "name age\nAli 17\nname\n",
+          "output": "Ali"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-32",
+      "sectionId": 10,
+      "topic": 91,
+      "sourceLesson": "10.6",
+      "title": "JSON boolean modeli",
+      "description": "Sonning mantiqiy qiymatini JSON literal ko‘rinishida chiqaring.",
+      "solution": "print('true' if int(input())!=0 else 'false')",
+      "tests": [
+        {
+          "input": "0\n",
+          "output": "false"
+        },
+        {
+          "input": "1\n",
+          "output": "true"
+        },
+        {
+          "input": "-2\n",
+          "output": "true"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-33",
+      "sectionId": 10,
+      "topic": 92,
+      "sourceLesson": "10.7",
+      "title": "Jadval COUNT",
+      "description": "SQL COUNT modeli: 10 dan kam bo‘lmagan qiymatlar soni.",
+      "solution": "a=list(map(int,input().split()))\nprint(len([x for x in a if x>=10]))",
+      "tests": [
+        {
+          "input": "1 10 20\n",
+          "output": "2"
+        },
+        {
+          "input": "0 2\n",
+          "output": "0"
+        },
+        {
+          "input": "10 10\n",
+          "output": "2"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-34",
+      "sectionId": 10,
+      "topic": 92,
+      "sourceLesson": "10.7",
+      "title": "Jadval ORDER BY",
+      "description": "SQL ORDER BY modeli: sonlarni o‘sish tartibida chiqaring.",
+      "solution": "a=list(map(int,input().split()))\nprint(*sorted(a))",
+      "tests": [
+        {
+          "input": "3 1 2\n",
+          "output": "1 2 3"
+        },
+        {
+          "input": "-1 0\n",
+          "output": "-1 0"
+        },
+        {
+          "input": "5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-35",
+      "sectionId": 10,
+      "topic": 93,
+      "sourceLesson": "10.8",
+      "title": "Vaqt farqi",
+      "description": "Bir kun ichidagi boshlanish va tugash soatlari berilgan. Farqni chiqaring.",
+      "solution": "a,b=map(int,input().split())\nprint(b-a)",
+      "tests": [
+        {
+          "input": "8 12\n",
+          "output": "4"
+        },
+        {
+          "input": "0 23\n",
+          "output": "23"
+        },
+        {
+          "input": "5 5\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-36",
+      "sectionId": 10,
+      "topic": 93,
+      "sourceLesson": "10.8",
+      "title": "Daqiqa va soniya",
+      "description": "Manfiy bo‘lmagan soniyalarni daqiqa va qolgan soniyaga ajrating.",
+      "solution": "n=int(input())\nprint(n//60,n%60)",
+      "tests": [
+        {
+          "input": "125\n",
+          "output": "2 5"
+        },
+        {
+          "input": "0\n",
+          "output": "0 0"
+        },
+        {
+          "input": "60\n",
+          "output": "1 0"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-37",
+      "sectionId": 10,
+      "topic": 94,
+      "sourceLesson": "10.9",
+      "title": "Tanlov oralig‘i",
+      "description": "randint(a,b) qaytarishi mumkin bo‘lgan butun qiymatlar soni (a<=b).",
+      "solution": "a,b=map(int,input().split())\nprint(b-a+1)",
+      "tests": [
+        {
+          "input": "1 6\n",
+          "output": "6"
+        },
+        {
+          "input": "3 3\n",
+          "output": "1"
+        },
+        {
+          "input": "-2 2\n",
+          "output": "5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-38",
+      "sectionId": 10,
+      "topic": 94,
+      "sourceLesson": "10.9",
+      "title": "Takrorsiz tanlov modeli",
+      "description": "Tanlov havzasidagi noyob qiymatlar soni.",
+      "solution": "a=input().split()\nprint(len(set(a)))",
+      "tests": [
+        {
+          "input": "a a b\n",
+          "output": "2"
+        },
+        {
+          "input": "x\n",
+          "output": "1"
+        },
+        {
+          "input": "1 2 3\n",
+          "output": "3"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-39",
+      "sectionId": 10,
+      "topic": 95,
+      "sourceLesson": "10.10",
+      "title": "Xat manzili",
+      "description": "Email xati modeli: To sarlavhasini chiqaring, xat yubormang.",
+      "solution": "print('To: '+input())",
+      "tests": [
+        {
+          "input": "a@example.com\n",
+          "output": "To: a@example.com"
+        },
+        {
+          "input": "b@example.org\n",
+          "output": "To: b@example.org"
+        },
+        {
+          "input": "x@example.net\n",
+          "output": "To: x@example.net"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-40",
+      "sectionId": 10,
+      "topic": 95,
+      "sourceLesson": "10.10",
+      "title": "URL modeli",
+      "description": "Faqat harflardan iborat yo‘l qismi beriladi. Namuna URL yarating, brauzer ochmang.",
+      "solution": "print('https://example.com/'+input())",
+      "tests": [
+        {
+          "input": "docs\n",
+          "output": "https://example.com/docs"
+        },
+        {
+          "input": "help\n",
+          "output": "https://example.com/help"
+        },
+        {
+          "input": "home\n",
+          "output": "https://example.com/home"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-41",
+      "sectionId": 10,
+      "topic": 96,
+      "sourceLesson": "10.11",
+      "title": "Ikki o‘rinbosar",
+      "description": "Shablon modeli: $a va $b ni berilgan qiymatlar bilan almashtiring (qiymatlarda $ yo‘q).",
+      "solution": "s=input()\na=input()\nb=input()\nprint(s.replace('$a',a).replace('$b',b))",
+      "tests": [
+        {
+          "input": "$a+$b\n2\n3\n",
+          "output": "2+3"
+        },
+        {
+          "input": "$b $a\nAli\nVali\n",
+          "output": "Vali Ali"
+        },
+        {
+          "input": "$a\nX\nY\n",
+          "output": "X"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-42",
+      "sectionId": 10,
+      "topic": 96,
+      "sourceLesson": "10.11",
+      "title": "Dollar belgisi",
+      "description": "Template escape modeli: $$ juftliklarini $ bilan almashtiring.",
+      "solution": "print(input().replace('$$','$'))",
+      "tests": [
+        {
+          "input": "$$5\n",
+          "output": "$5"
+        },
+        {
+          "input": "a$$b\n",
+          "output": "a$b"
+        },
+        {
+          "input": "$$$$\n",
+          "output": "$$"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-43",
+      "sectionId": 10,
+      "topic": 97,
+      "sourceLesson": "10.12",
+      "title": "Skript nomi",
+      "description": "Oddiy argumentlar qatorining birinchi qismini chiqaring.",
+      "solution": "print(input().split()[0])",
+      "tests": [
+        {
+          "input": "run.py a\n",
+          "output": "run.py"
+        },
+        {
+          "input": "main.py\n",
+          "output": "main.py"
+        },
+        {
+          "input": "app x y\n",
+          "output": "app"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-44",
+      "sectionId": 10,
+      "topic": 97,
+      "sourceLesson": "10.12",
+      "title": "Argument qiymati",
+      "description": "Oxirgi argumentni chiqaring (qo‘shtirnoqsiz model).",
+      "solution": "a=input().split()\nprint(a[-1])",
+      "tests": [
+        {
+          "input": "run --name Ali\n",
+          "output": "Ali"
+        },
+        {
+          "input": "run 7\n",
+          "output": "7"
+        },
+        {
+          "input": "run --count 5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-45",
+      "sectionId": 10,
+      "topic": 98,
+      "sourceLesson": "10.13",
+      "title": "Jarayonlar muvaffaqiyati",
+      "description": "Jarayonlar chiqish kodlari beriladi. Muvaffaqiyatli (0) kodlar sonini chiqaring.",
+      "solution": "a=list(map(int,input().split()))\nprint(a.count(0))",
+      "tests": [
+        {
+          "input": "0 1 0\n",
+          "output": "2"
+        },
+        {
+          "input": "1 2\n",
+          "output": "0"
+        },
+        {
+          "input": "0\n",
+          "output": "1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-46",
+      "sectionId": 10,
+      "topic": 98,
+      "sourceLesson": "10.13",
+      "title": "Timeout modeli",
+      "description": "Jarayon davomiyligi va limit berilgan. Davomiylik limitdan katta bo‘lsa True.",
+      "solution": "a,b=map(int,input().split())\nprint(a>b)",
+      "tests": [
+        {
+          "input": "5 3\n",
+          "output": "True"
+        },
+        {
+          "input": "3 3\n",
+          "output": "False"
+        },
+        {
+          "input": "1 5\n",
+          "output": "False"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-47",
+      "sectionId": 10,
+      "topic": 99,
+      "sourceLesson": "10.14",
+      "title": "Yuqoriga yaxlitlash",
+      "description": "math.ceil yordamida sonni yuqoriga yaxlitlang.",
+      "solution": "import math\nprint(math.ceil(float(input())))",
+      "tests": [
+        {
+          "input": "3.1\n",
+          "output": "4"
+        },
+        {
+          "input": "-2.3\n",
+          "output": "-2"
+        },
+        {
+          "input": "7\n",
+          "output": "7"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-48",
+      "sectionId": 10,
+      "topic": 99,
+      "sourceLesson": "10.14",
+      "title": "Pastga yaxlitlash",
+      "description": "math.floor yordamida sonni pastga yaxlitlang.",
+      "solution": "import math\nprint(math.floor(float(input())))",
+      "tests": [
+        {
+          "input": "3.9\n",
+          "output": "3"
+        },
+        {
+          "input": "-2.3\n",
+          "output": "-3"
+        },
+        {
+          "input": "7\n",
+          "output": "7"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-49",
+      "sectionId": 10,
+      "topic": 100,
+      "sourceLesson": "10.15",
+      "title": "Raqam sanash",
+      "description": "Regex modeli: raqam belgilarining sonini chiqaring.",
+      "solution": "print(len([c for c in input() if c.isdigit()]))",
+      "tests": [
+        {
+          "input": "a1b2\n",
+          "output": "2"
+        },
+        {
+          "input": "abc\n",
+          "output": "0"
+        },
+        {
+          "input": "123\n",
+          "output": "3"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-50",
+      "sectionId": 10,
+      "topic": 100,
+      "sourceLesson": "10.15",
+      "title": "Harf filtri",
+      "description": "Regex modeli: faqat harf belgilarini qoldiring.",
+      "solution": "print(''.join([c for c in input() if c.isalpha()]))",
+      "tests": [
+        {
+          "input": "a1b2\n",
+          "output": "ab"
+        },
+        {
+          "input": "123\n",
+          "output": ""
+        },
+        {
+          "input": "AB-xy\n",
+          "output": "ABxy"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-51",
+      "sectionId": 10,
+      "topic": 101,
+      "sourceLesson": "10.16",
+      "title": "Tartibli juftliklar",
+      "description": "n ta turli elementdan takrorsiz tartibli ikki elementli tanlovlar soni.",
+      "solution": "n=int(input())\nprint(n*(n-1))",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "6"
+        },
+        {
+          "input": "1\n",
+          "output": "0"
+        },
+        {
+          "input": "5\n",
+          "output": "20"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-52",
+      "sectionId": 10,
+      "topic": 101,
+      "sourceLesson": "10.16",
+      "title": "Kombinatsiya",
+      "description": "n ta turli elementdan tartibsiz ikki elementli tanlovlar soni.",
+      "solution": "n=int(input())\nprint(n*(n-1)//2)",
+      "tests": [
+        {
+          "input": "4\n",
+          "output": "6"
+        },
+        {
+          "input": "1\n",
+          "output": "0"
+        },
+        {
+          "input": "6\n",
+          "output": "15"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-53",
+      "sectionId": 10,
+      "topic": 102,
+      "sourceLesson": "10.17",
+      "title": "Aniq pul modeli",
+      "description": "Pul qiymatlari butun tiyinlarda berilgan. Aniq yig‘indini tiyinlarda chiqaring.",
+      "solution": "a,b=map(int,input().split())\nprint(a+b)",
+      "tests": [
+        {
+          "input": "105 210\n",
+          "output": "315"
+        },
+        {
+          "input": "0 1\n",
+          "output": "1"
+        },
+        {
+          "input": "99 1\n",
+          "output": "100"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-54",
+      "sectionId": 10,
+      "topic": 102,
+      "sourceLesson": "10.17",
+      "title": "Kasr tengligi",
+      "description": "Maxrajlari musbat ikki kasr tengligini tekshiring.",
+      "solution": "a,b,c,d=map(int,input().split())\nprint(a*d==b*c)",
+      "tests": [
+        {
+          "input": "1 2 2 4\n",
+          "output": "True"
+        },
+        {
+          "input": "1 3 1 2\n",
+          "output": "False"
+        },
+        {
+          "input": "3 5 6 10\n",
+          "output": "True"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-55",
+      "sectionId": 10,
+      "topic": 103,
+      "sourceLesson": "10.18",
+      "title": "Fevral kunlari",
+      "description": "Berilgan yil fevral oyidagi kunlar soni.",
+      "solution": "y=int(input())\nprint(29 if y%400==0 or y%4==0 and y%100!=0 else 28)",
+      "tests": [
+        {
+          "input": "2000\n",
+          "output": "29"
+        },
+        {
+          "input": "1900\n",
+          "output": "28"
+        },
+        {
+          "input": "2025\n",
+          "output": "28"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-56",
+      "sectionId": 10,
+      "topic": 103,
+      "sourceLesson": "10.18",
+      "title": "Vaqt o‘lchovi",
+      "description": "Boshlanish va tugash millisekundlari beriladi. O‘tgan vaqtni chiqaring.",
+      "solution": "a,b=map(int,input().split())\nprint(b-a)",
+      "tests": [
+        {
+          "input": "100 150\n",
+          "output": "50"
+        },
+        {
+          "input": "0 10\n",
+          "output": "10"
+        },
+        {
+          "input": "5 5\n",
+          "output": "0"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-57",
+      "sectionId": 10,
+      "topic": 104,
+      "sourceLesson": "10.19",
+      "title": "Dayjest tekshirish",
+      "description": "Ikki tayyor dayjest satrining aynan tengligini tekshiring.",
+      "solution": "a=input()\nb=input()\nprint(a==b)",
+      "tests": [
+        {
+          "input": "abcd\nabcd\n",
+          "output": "True"
+        },
+        {
+          "input": "ab\nac\n",
+          "output": "False"
+        },
+        {
+          "input": "00\n00\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-58",
+      "sectionId": 10,
+      "topic": 104,
+      "sourceLesson": "10.19",
+      "title": "SHA-256 format modeli",
+      "description": "Satr 64 ta kichik o‘n oltilik belgidan iboratligini tekshiring; xesh hisoblamang.",
+      "solution": "s=input()\nprint(len(s)==64 and all(c in '0123456789abcdef' for c in s))",
+      "tests": [
+        {
+          "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n",
+          "output": "True"
+        },
+        {
+          "input": "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg\n",
+          "output": "False"
+        },
+        {
+          "input": "abcd\n",
+          "output": "False"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P10-59",
+      "sectionId": 10,
+      "topic": 105,
+      "sourceLesson": "10.20",
+      "title": "Saqlangan qiymat",
+      "description": "Shelve modeli: kalit va qiymat ro‘yxatidan qiymatni toping yoki MAVJUD EMAS chiqaring.",
+      "solution": "d=dict(zip(input().split(),input().split()))\nprint(d.get(input(),'MAVJUD EMAS'))",
+      "tests": [
+        {
+          "input": "a b\n1 2\nb\n",
+          "output": "2"
+        },
+        {
+          "input": "x\n7\ny\n",
+          "output": "MAVJUD EMAS"
+        },
+        {
+          "input": "k\nv\nk\n",
+          "output": "v"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P10-60",
+      "sectionId": 10,
+      "topic": 105,
+      "sourceLesson": "10.20",
+      "title": "Saqlash yangilash",
+      "description": "Saqlash modeli: lug‘atdagi berilgan kalitga yangi qiymat bering va uni chiqaring.",
+      "solution": "d=dict(zip(input().split(),input().split()))\nk=input()\nd[k]=input()\nprint(d[k])",
+      "tests": [
+        {
+          "input": "a b\n1 2\na\n9\n",
+          "output": "9"
+        },
+        {
+          "input": "x\n7\ny\n8\n",
+          "output": "8"
+        },
+        {
+          "input": "k\nv\nk\nz\n",
+          "output": "z"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
     }
   ],
   "schemaVersion": 3,
