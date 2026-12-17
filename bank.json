@@ -51720,16 +51720,13 @@
       "sourceLesson": "10.1",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('docs/a.txt'.split('/')[-1])",
       "id": "S10-T1-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "Path obyektlarini / operatori bilan birlashtirish mumkin.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "Path obyektlarini / operatori bilan birlashtirish mumkin."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "a.txt",
+      "why": "Natija: a.txt"
     },
     {
       "topic": 86,
@@ -51739,21 +51736,13 @@
       "sourceLesson": "10.1",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('docs/a.txt'.___('/')[-1])",
       "id": "S10-T1-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "Path obyektlarini / operatori bilan birlashtirish mumkin",
-        "name faylning oxirgi nomini beradi",
-        "mkdir katalog yaratadi",
-        "r rejimi oʻqish uchun"
-      ],
-      "answer": [
-        "Path obyektlarini / operatori bilan birlashtirish mumkin",
-        "name faylning oxirgi nomini beradi"
-      ],
-      "why": "Yoʻllar bilan ishlash (pathlib): Path obyektlarini / operatori bilan birlashtirish mumkin; name faylning oxirgi nomini beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: a.txt",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
     },
     {
       "topic": 86,
@@ -52408,16 +52397,13 @@
       "sourceLesson": "10.2",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('a/b/c'.split('/')))",
       "id": "S10-T2-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "mkdir katalog yaratadi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "mkdir katalog yaratadi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "3",
+      "why": "Natija: 3"
     },
     {
       "topic": 87,
@@ -52427,21 +52413,13 @@
       "sourceLesson": "10.2",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('a/b/c'.___('/')))",
       "id": "S10-T2-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "mkdir katalog yaratadi",
-        "parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi",
-        "r rejimi oʻqish uchun",
-        "ZipFile ZIP arxiv bilan ishlaydi"
-      ],
-      "answer": [
-        "mkdir katalog yaratadi",
-        "parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi"
-      ],
-      "why": "Kataloglar (papkalar) bilan ishlash: mkdir katalog yaratadi; parents=True yetishmayotgan ota kataloglarni yaratishga imkon beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 3",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
     },
     {
       "topic": 87,
@@ -53096,16 +53074,13 @@
       "sourceLesson": "10.3",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('salom'))",
       "id": "S10-T3-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "r rejimi oʻqish uchun.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "r rejimi oʻqish uchun."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "5",
+      "why": "Natija: 5"
     },
     {
       "topic": 88,
@@ -53115,21 +53090,13 @@
       "sourceLesson": "10.3",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(___('salom'))",
       "id": "S10-T3-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "r rejimi oʻqish uchun",
-        "w rejimi mavjud faylni qisqartiradi",
-        "ZipFile ZIP arxiv bilan ishlaydi",
-        "csv.reader qatorlarni roʻyxat sifatida beradi"
-      ],
-      "answer": [
-        "r rejimi oʻqish uchun",
-        "w rejimi mavjud faylni qisqartiradi"
-      ],
-      "why": "Fayllar: oʻqish va yozish: r rejimi oʻqish uchun; w rejimi mavjud faylni qisqartiradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 5",
+      "options": [],
+      "answer": "len",
+      "why": "Yetishmayotgan qism: len"
     },
     {
       "topic": 88,
@@ -53784,16 +53751,13 @@
       "sourceLesson": "10.4",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('a.txt b.txt'.split()))",
       "id": "S10-T4-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "ZipFile ZIP arxiv bilan ishlaydi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "ZipFile ZIP arxiv bilan ishlaydi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
     },
     {
       "topic": 89,
@@ -53803,21 +53767,13 @@
       "sourceLesson": "10.4",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('a.txt b.txt'.___()))",
       "id": "S10-T4-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "ZipFile ZIP arxiv bilan ishlaydi",
-        "namelist arxiv aʼzolari nomlarini beradi",
-        "csv.reader qatorlarni roʻyxat sifatida beradi",
-        "json.dumps obyektni JSON satriga aylantiradi"
-      ],
-      "answer": [
-        "ZipFile ZIP arxiv bilan ishlaydi",
-        "namelist arxiv aʼzolari nomlarini beradi"
-      ],
-      "why": "ZIP arxivlar: ZipFile ZIP arxiv bilan ishlaydi; namelist arxiv aʼzolari nomlarini beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 2",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
     },
     {
       "topic": 89,
@@ -54472,16 +54428,13 @@
       "sourceLesson": "10.5",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Ali,17'.split(',')[1])",
       "id": "S10-T5-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "csv.reader qatorlarni roʻyxat sifatida beradi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "csv.reader qatorlarni roʻyxat sifatida beradi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "17",
+      "why": "Natija: 17"
     },
     {
       "topic": 90,
@@ -54491,21 +54444,13 @@
       "sourceLesson": "10.5",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Ali,17'.___(',')[1])",
       "id": "S10-T5-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "csv.reader qatorlarni roʻyxat sifatida beradi",
-        "CSV oʻqishda qiymatlar odatda satr boʻladi",
-        "json.dumps obyektni JSON satriga aylantiradi",
-        "sqlite3.connect(':memory:') xotiradagi bazani ochadi"
-      ],
-      "answer": [
-        "csv.reader qatorlarni roʻyxat sifatida beradi",
-        "CSV oʻqishda qiymatlar odatda satr boʻladi"
-      ],
-      "why": "CSV fayllar: csv.reader qatorlarni roʻyxat sifatida beradi; CSV oʻqishda qiymatlar odatda satr boʻladi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 17",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
     },
     {
       "topic": 90,
@@ -55160,16 +55105,13 @@
       "sourceLesson": "10.6",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print({'name':'Ali','age':17}['age'])",
       "id": "S10-T6-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "json.dumps obyektni JSON satriga aylantiradi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "json.dumps obyektni JSON satriga aylantiradi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "17",
+      "why": "Natija: 17"
     },
     {
       "topic": 91,
@@ -55179,21 +55121,13 @@
       "sourceLesson": "10.6",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print({'name':'Ali','___':17}['age'])",
       "id": "S10-T6-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "json.dumps obyektni JSON satriga aylantiradi",
-        "json.loads JSON satrini tahlil qiladi",
-        "sqlite3.connect(':memory:') xotiradagi bazani ochadi",
-        "date yil oy kunni ifodalaydi"
-      ],
-      "answer": [
-        "json.dumps obyektni JSON satriga aylantiradi",
-        "json.loads JSON satrini tahlil qiladi"
-      ],
-      "why": "JSON fayllar: json.dumps obyektni JSON satriga aylantiradi; json.loads JSON satrini tahlil qiladi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 17",
+      "options": [],
+      "answer": "age",
+      "why": "Yetishmayotgan qism: age"
     },
     {
       "topic": 91,
@@ -55848,16 +55782,13 @@
       "sourceLesson": "10.7",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(sum([10,20,30]))",
       "id": "S10-T7-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "sqlite3.connect(':memory:') xotiradagi bazani ochadi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "sqlite3.connect(':memory:') xotiradagi bazani ochadi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "60",
+      "why": "Natija: 60"
     },
     {
       "topic": 92,
@@ -55867,21 +55798,13 @@
       "sourceLesson": "10.7",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(___([10,20,30]))",
       "id": "S10-T7-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "sqlite3.connect(':memory:') xotiradagi bazani ochadi",
-        "CREATE TABLE jadval yaratadi",
-        "date yil oy kunni ifodalaydi",
-        "random.randint ikkala chegarani ham qamrab oladi"
-      ],
-      "answer": [
-        "sqlite3.connect(':memory:') xotiradagi bazani ochadi",
-        "CREATE TABLE jadval yaratadi"
-      ],
-      "why": "SQLite maʼlumotlar bazasi: sqlite3.connect(':memory:') xotiradagi bazani ochadi; CREATE TABLE jadval yaratadi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 60",
+      "options": [],
+      "answer": "sum",
+      "why": "Yetishmayotgan qism: sum"
     },
     {
       "topic": 92,
@@ -56536,16 +56459,13 @@
       "sourceLesson": "10.8",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(7*24)",
       "id": "S10-T8-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "date yil oy kunni ifodalaydi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "date yil oy kunni ifodalaydi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "168",
+      "why": "Natija: 168"
     },
     {
       "topic": 93,
@@ -56555,21 +56475,13 @@
       "sourceLesson": "10.8",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(7*___)",
       "id": "S10-T8-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "date yil oy kunni ifodalaydi",
-        "timedelta vaqt farqini ifodalaydi",
-        "random.randint ikkala chegarani ham qamrab oladi",
-        "urlencode soʻrov parametrlarini kodlaydi"
-      ],
-      "answer": [
-        "date yil oy kunni ifodalaydi",
-        "timedelta vaqt farqini ifodalaydi"
-      ],
-      "why": "Sana va vaqt (datetime): date yil oy kunni ifodalaydi; timedelta vaqt farqini ifodalaydi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 168",
+      "options": [],
+      "answer": "24",
+      "why": "Yetishmayotgan qism: 24"
     },
     {
       "topic": 93,
@@ -57224,16 +57136,13 @@
       "sourceLesson": "10.9",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(['A','B','C'][1])",
       "id": "S10-T9-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "random.randint ikkala chegarani ham qamrab oladi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "random.randint ikkala chegarani ham qamrab oladi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "B",
+      "why": "Natija: B"
     },
     {
       "topic": 94,
@@ -57243,21 +57152,13 @@
       "sourceLesson": "10.9",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(['A','B','C'][___])",
       "id": "S10-T9-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "random.randint ikkala chegarani ham qamrab oladi",
-        "random.choice ketma-ketlikdan bitta element tanlaydi",
-        "urlencode soʻrov parametrlarini kodlaydi",
-        "Template $nom oʻrinbosarini qoʻllaydi"
-      ],
-      "answer": [
-        "random.randint ikkala chegarani ham qamrab oladi",
-        "random.choice ketma-ketlikdan bitta element tanlaydi"
-      ],
-      "why": "Tasodifiy qiymatlar (random, secrets): random.randint ikkala chegarani ham qamrab oladi; random.choice ketma-ketlikdan bitta element tanlaydi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: B",
+      "options": [],
+      "answer": "1",
+      "why": "Yetishmayotgan qism: 1"
     },
     {
       "topic": 94,
@@ -57912,16 +57813,13 @@
       "sourceLesson": "10.10",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Subject: '+'Salom')",
       "id": "S10-T10-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "urlencode soʻrov parametrlarini kodlaydi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "urlencode soʻrov parametrlarini kodlaydi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "Subject: Salom",
+      "why": "Natija: Subject: Salom"
     },
     {
       "topic": 95,
@@ -57931,21 +57829,13 @@
       "sourceLesson": "10.10",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Subject: '+'___')",
       "id": "S10-T10-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "urlencode soʻrov parametrlarini kodlaydi",
-        "quote URL uchun belgilarni kodlaydi",
-        "Template $nom oʻrinbosarini qoʻllaydi",
-        "sys.argv argumentlar roʻyxatini beradi"
-      ],
-      "answer": [
-        "urlencode soʻrov parametrlarini kodlaydi",
-        "quote URL uchun belgilarni kodlaydi"
-      ],
-      "why": "Brauzerni ochish va email yuborish: urlencode soʻrov parametrlarini kodlaydi; quote URL uchun belgilarni kodlaydi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: Subject: Salom",
+      "options": [],
+      "answer": "Salom",
+      "why": "Yetishmayotgan qism: Salom"
     },
     {
       "topic": 95,
@@ -58600,16 +58490,13 @@
       "sourceLesson": "10.11",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Salom $name'.replace('$name','Ali'))",
       "id": "S10-T11-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "Template $nom oʻrinbosarini qoʻllaydi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "Template $nom oʻrinbosarini qoʻllaydi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "Salom Ali",
+      "why": "Natija: Salom Ali"
     },
     {
       "topic": 96,
@@ -58619,21 +58506,13 @@
       "sourceLesson": "10.11",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('Salom $name'.___('$name','Ali'))",
       "id": "S10-T11-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "Template $nom oʻrinbosarini qoʻllaydi",
-        "substitute qiymatlarni joylashtiradi",
-        "sys.argv argumentlar roʻyxatini beradi",
-        "shlex.split qobiq uslubidagi satrni qismlarga ajratadi"
-      ],
-      "answer": [
-        "Template $nom oʻrinbosarini qoʻllaydi",
-        "substitute qiymatlarni joylashtiradi"
-      ],
-      "why": "Shablonlar (Template): Template $nom oʻrinbosarini qoʻllaydi; substitute qiymatlarni joylashtiradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: Salom Ali",
+      "options": [],
+      "answer": "replace",
+      "why": "Yetishmayotgan qism: replace"
     },
     {
       "topic": 96,
@@ -59288,16 +59167,13 @@
       "sourceLesson": "10.12",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('run a b'.split()))",
       "id": "S10-T12-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "sys.argv argumentlar roʻyxatini beradi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "sys.argv argumentlar roʻyxatini beradi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "3",
+      "why": "Natija: 3"
     },
     {
       "topic": 97,
@@ -59307,21 +59183,13 @@
       "sourceLesson": "10.12",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(___('run a b'.split()))",
       "id": "S10-T12-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "sys.argv argumentlar roʻyxatini beradi",
-        "sys.argv[0] odatda skript nomi yoki yoʻlini beradi",
-        "shlex.split qobiq uslubidagi satrni qismlarga ajratadi",
-        "math.sqrt kvadrat ildizni hisoblaydi"
-      ],
-      "answer": [
-        "sys.argv argumentlar roʻyxatini beradi",
-        "sys.argv[0] odatda skript nomi yoki yoʻlini beradi"
-      ],
-      "why": "Buyruq satri argumentlari: sys.argv argumentlar roʻyxatini beradi; sys.argv[0] odatda skript nomi yoki yoʻlini beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 3",
+      "options": [],
+      "answer": "len",
+      "why": "Yetishmayotgan qism: len"
     },
     {
       "topic": 97,
@@ -59976,16 +59844,13 @@
       "sourceLesson": "10.13",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('OK' if 0==0 else 'ERROR')",
       "id": "S10-T13-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "shlex.split qobiq uslubidagi satrni qismlarga ajratadi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "shlex.split qobiq uslubidagi satrni qismlarga ajratadi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "OK",
+      "why": "Natija: OK"
     },
     {
       "topic": 98,
@@ -59995,21 +59860,13 @@
       "sourceLesson": "10.13",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('___' if 0==0 else 'ERROR')",
       "id": "S10-T13-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "shlex.split qobiq uslubidagi satrni qismlarga ajratadi",
-        "shlex.join argumentlarni qobiq uslubida birlashtiradi",
-        "math.sqrt kvadrat ildizni hisoblaydi",
-        "re.findall barcha mos kelishlarni topadi"
-      ],
-      "answer": [
-        "shlex.split qobiq uslubidagi satrni qismlarga ajratadi",
-        "shlex.join argumentlarni qobiq uslubida birlashtiradi"
-      ],
-      "why": "Tashqi dasturlarni ishga tushirish: shlex.split qobiq uslubidagi satrni qismlarga ajratadi; shlex.join argumentlarni qobiq uslubida birlashtiradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: OK",
+      "options": [],
+      "answer": "OK",
+      "why": "Yetishmayotgan qism: OK"
     },
     {
       "topic": 98,
@@ -60664,16 +60521,13 @@
       "sourceLesson": "10.14",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "import math\nprint(math.sqrt(81))",
       "id": "S10-T14-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "math.sqrt kvadrat ildizni hisoblaydi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "math.sqrt kvadrat ildizni hisoblaydi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "9.0",
+      "why": "Natija: 9.0"
     },
     {
       "topic": 99,
@@ -60683,21 +60537,13 @@
       "sourceLesson": "10.14",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "import math\nprint(math.___(81))",
       "id": "S10-T14-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "math.sqrt kvadrat ildizni hisoblaydi",
-        "floor pastdagi butun songa yaxlitlaydi",
-        "re.findall barcha mos kelishlarni topadi",
-        "itertools.count cheksiz iterator yaratishi mumkin"
-      ],
-      "answer": [
-        "math.sqrt kvadrat ildizni hisoblaydi",
-        "floor pastdagi butun songa yaxlitlaydi"
-      ],
-      "why": "Math moduli: math.sqrt kvadrat ildizni hisoblaydi; floor pastdagi butun songa yaxlitlaydi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 9.0",
+      "options": [],
+      "answer": "sqrt",
+      "why": "Yetishmayotgan qism: sqrt"
     },
     {
       "topic": 99,
@@ -61352,16 +61198,13 @@
       "sourceLesson": "10.15",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('A1'[1].isdigit())",
       "id": "S10-T15-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "re.findall barcha mos kelishlarni topadi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "re.findall barcha mos kelishlarni topadi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
     },
     {
       "topic": 100,
@@ -61371,21 +61214,13 @@
       "sourceLesson": "10.15",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print('A1'[1].___())",
       "id": "S10-T15-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "re.findall barcha mos kelishlarni topadi",
-        "re.search satr ichidan moslik qidiradi",
-        "itertools.count cheksiz iterator yaratishi mumkin",
-        "Decimal oʻnlik hisoblash uchun ishlatiladi"
-      ],
-      "answer": [
-        "re.findall barcha mos kelishlarni topadi",
-        "re.search satr ichidan moslik qidiradi"
-      ],
-      "why": "Muntazam ifodalar (RegEx): re.findall barcha mos kelishlarni topadi; re.search satr ichidan moslik qidiradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: True",
+      "options": [],
+      "answer": "isdigit",
+      "why": "Yetishmayotgan qism: isdigit"
     },
     {
       "topic": 100,
@@ -62040,16 +61875,13 @@
       "sourceLesson": "10.16",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(3*4)",
       "id": "S10-T16-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "itertools.count cheksiz iterator yaratishi mumkin.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "itertools.count cheksiz iterator yaratishi mumkin."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "12",
+      "why": "Natija: 12"
     },
     {
       "topic": 101,
@@ -62059,21 +61891,13 @@
       "sourceLesson": "10.16",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(3*___)",
       "id": "S10-T16-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "itertools.count cheksiz iterator yaratishi mumkin",
-        "islice iteratorning cheklangan qismini oladi",
-        "Decimal oʻnlik hisoblash uchun ishlatiladi",
-        "calendar.isleap kabisa yilini tekshiradi"
-      ],
-      "answer": [
-        "itertools.count cheksiz iterator yaratishi mumkin",
-        "islice iteratorning cheklangan qismini oladi"
-      ],
-      "why": "itertools: kombinatorika va iteratorlar: itertools.count cheksiz iterator yaratishi mumkin; islice iteratorning cheklangan qismini oladi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 12",
+      "options": [],
+      "answer": "4",
+      "why": "Yetishmayotgan qism: 4"
     },
     {
       "topic": 101,
@@ -62728,16 +62552,13 @@
       "sourceLesson": "10.17",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "import math\nprint(math.gcd(12,18))",
       "id": "S10-T17-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "Decimal oʻnlik hisoblash uchun ishlatiladi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "Decimal oʻnlik hisoblash uchun ishlatiladi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "6",
+      "why": "Natija: 6"
     },
     {
       "topic": 102,
@@ -62747,21 +62568,13 @@
       "sourceLesson": "10.17",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "import math\nprint(math.___(12,18))",
       "id": "S10-T17-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "Decimal oʻnlik hisoblash uchun ishlatiladi",
-        "Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin",
-        "calendar.isleap kabisa yilini tekshiradi",
-        "hashlib.sha256 xesh obyektini yaratadi"
-      ],
-      "answer": [
-        "Decimal oʻnlik hisoblash uchun ishlatiladi",
-        "Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin"
-      ],
-      "why": "Aniq hisob: decimal va fractions: Decimal oʻnlik hisoblash uchun ishlatiladi; Decimal uchun satrdan yaratish aniq oʻnlik qiymatni ifodalashi mumkin."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 6",
+      "options": [],
+      "answer": "gcd",
+      "why": "Yetishmayotgan qism: gcd"
     },
     {
       "topic": 102,
@@ -63416,16 +63229,13 @@
       "sourceLesson": "10.18",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(2024%4==0)",
       "id": "S10-T18-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "calendar.isleap kabisa yilini tekshiradi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "calendar.isleap kabisa yilini tekshiradi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
     },
     {
       "topic": 103,
@@ -63435,21 +63245,13 @@
       "sourceLesson": "10.18",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(202___%4==0)",
       "id": "S10-T18-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "calendar.isleap kabisa yilini tekshiradi",
-        "calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi",
-        "hashlib.sha256 xesh obyektini yaratadi",
-        "pickle.dumps obyektni baytlarga aylantiradi"
-      ],
-      "answer": [
-        "calendar.isleap kabisa yilini tekshiradi",
-        "calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi"
-      ],
-      "why": "Taqvim, vaqt va kod tezligi: calendar.isleap kabisa yilini tekshiradi; calendar.monthrange oy boshidagi hafta kuni va kunlar sonini beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: True",
+      "options": [],
+      "answer": "4",
+      "why": "Yetishmayotgan qism: 4"
     },
     {
       "topic": 103,
@@ -64104,16 +63906,13 @@
       "sourceLesson": "10.19",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(len('aabbcc')//2)",
       "id": "S10-T19-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "hashlib.sha256 xesh obyektini yaratadi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "hashlib.sha256 xesh obyektini yaratadi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "3",
+      "why": "Natija: 3"
     },
     {
       "topic": 104,
@@ -64123,21 +63922,13 @@
       "sourceLesson": "10.19",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print(___('aabbcc')//2)",
       "id": "S10-T19-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "hashlib.sha256 xesh obyektini yaratadi",
-        "hexdigest xeshni oʻn oltilik satr sifatida beradi",
-        "pickle.dumps obyektni baytlarga aylantiradi",
-        "Path obyektlarini / operatori bilan birlashtirish mumkin"
-      ],
-      "answer": [
-        "hashlib.sha256 xesh obyektini yaratadi",
-        "hexdigest xeshni oʻn oltilik satr sifatida beradi"
-      ],
-      "why": "Xesh va dayjestlar (hashlib): hashlib.sha256 xesh obyektini yaratadi; hexdigest xeshni oʻn oltilik satr sifatida beradi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 3",
+      "options": [],
+      "answer": "len",
+      "why": "Yetishmayotgan qism: len"
     },
     {
       "topic": 104,
@@ -64792,16 +64583,13 @@
       "sourceLesson": "10.20",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print({'a':1,'b':2}.get('b'))",
       "id": "S10-T20-F1-concept-tf",
-      "kind": "tf",
-      "prompt": "pickle.dumps obyektni baytlarga aylantiradi.",
-      "options": [
-        "Rost",
-        "Yolg‘on"
-      ],
-      "answer": "Rost",
-      "why": "pickle.dumps obyektni baytlarga aylantiradi."
+      "kind": "output",
+      "prompt": "Quyidagi soddalashtirilgan misolning konsol natijasini yozing.",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
     },
     {
       "topic": 105,
@@ -64811,21 +64599,13 @@
       "sourceLesson": "10.20",
       "difficulty": "easy",
       "seconds": 30,
-      "code": "",
+      "code": "print({'a':1,'b':2}.___('b'))",
       "id": "S10-T20-F1-concept-multi",
-      "kind": "multi",
-      "prompt": "Ushbu mavzuga tegishli toʻgʻri fikrlarni belgilang.",
-      "options": [
-        "pickle.dumps obyektni baytlarga aylantiradi",
-        "pickle.loads baytlardan obyektni tiklaydi",
-        "Path obyektlarini / operatori bilan birlashtirish mumkin",
-        "mkdir katalog yaratadi"
-      ],
-      "answer": [
-        "pickle.dumps obyektni baytlarga aylantiradi",
-        "pickle.loads baytlardan obyektni tiklaydi"
-      ],
-      "why": "Obyektlarni saqlash: pickle va shelve: pickle.dumps obyektni baytlarga aylantiradi; pickle.loads baytlardan obyektni tiklaydi."
+      "kind": "missing",
+      "prompt": "Berilgan natijani olish uchun bo‘sh joyni to‘ldiring: 2",
+      "options": [],
+      "answer": "get",
+      "why": "Yetishmayotgan qism: get"
     },
     {
       "topic": 105,
