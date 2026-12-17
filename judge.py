@@ -5,7 +5,9 @@ import ast,json,sys,operator as op,math,io,tokenize,inspect
 from collections import Counter,defaultdict,deque
 from array import array
 COLLECTIONS=(list,tuple,dict,set,Counter,defaultdict,deque,array)
-FACTORIES={'collections':{'Counter':Counter,'defaultdict':defaultdict,'deque':deque},'array':{'array':array}}
+FACTORIES={'collections':{'Counter':Counter,'defaultdict':defaultdict,'deque':deque},'array':{'array':array},'io':{'StringIO':io.StringIO}}
+ERROR_TYPES=(Exception,ArithmeticError,ZeroDivisionError,OverflowError,ValueError,TypeError,LookupError,IndexError,KeyError,AttributeError,NameError,AssertionError,EOFError,RuntimeError,StopIteration)
+CATCHABLE=(ArithmeticError,ValueError,TypeError,LookupError,AttributeError,NameError,AssertionError,EOFError,RuntimeError,StopIteration)
 COL_METHODS={list:set('append extend insert remove pop clear index count sort reverse copy'.split()),tuple:{'count','index'},dict:set('get keys values items update pop popitem clear copy setdefault'.split()),set:set('add remove discard pop clear copy union intersection difference symmetric_difference issubset issuperset isdisjoint update'.split()),Counter:set('get keys values items update most_common elements total'.split()),defaultdict:set('get keys values items update pop clear setdefault'.split()),deque:set('append appendleft pop popleft clear extend extendleft rotate reverse count index'.split()),array:set('append extend insert remove pop count index reverse tolist'.split())}
 B={ast.Add:op.add,ast.Sub:op.sub,ast.Mult:op.mul,ast.Div:op.truediv,ast.FloorDiv:op.floordiv,ast.Mod:op.mod,ast.Pow:op.pow,ast.BitAnd:op.and_,ast.BitOr:op.or_,ast.BitXor:op.xor,ast.LShift:op.lshift,ast.RShift:op.rshift}
 C={ast.Eq:op.eq,ast.NotEq:op.ne,ast.Lt:op.lt,ast.LtE:op.le,ast.Gt:op.gt,ast.GtE:op.ge,ast.In:lambda a,b:a in b,ast.NotIn:lambda a,b:a not in b,ast.Is:op.is_,ast.IsNot:op.is_not}
@@ -33,7 +35,7 @@ class UserGenerator:
   except Returned:raise StopIteration
   finally:self.depth=r.loop_depth;r.frame=old;r.loop_depth=depth;self.active=False
 class Runner:
- def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
+ def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.error_types=set(ERROR_TYPES);self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
  def guard(self,v):
   if type(v) is int and v.bit_length()>4096:raise Invalid('Son juda katta')
   if isinstance(v,(str,)+COLLECTIONS) and len(v)>8192:raise Invalid('Qiymat juda katta')
@@ -77,6 +79,8 @@ class Runner:
    if name in f.local:raise Invalid('Mahalliy nomga qiymat berilmagan: '+name)
    f=f.parent
   if name in ('int','float','str','bool','complex','abs'):return BUILT[name]
+  for typ in ERROR_TYPES:
+   if name==typ.__name__:return typ
   if name in ('list','tuple','dict','set'):return {'list':list,'tuple':tuple,'dict':dict,'set':set}[name]
   raise Invalid('Noma’lum nom: '+name)
  def defined(self,name):
@@ -99,6 +103,7 @@ class Runner:
    if isinstance(x,(ast.Lambda,ast.GeneratorExp)):return
    if isinstance(x,ast.Global):glob.update(x.names)
    elif isinstance(x,ast.Nonlocal):nonlocal_.update(x.names)
+   elif isinstance(x,ast.ExceptHandler) and x.name:local.add(x.name)
    elif isinstance(x,ast.Name) and isinstance(x.ctx,ast.Store):local.add(x.id)
    elif isinstance(x,(ast.Yield,ast.YieldFrom)):gen=True
    for c in ast.iter_child_nodes(x):visit(c)
@@ -197,6 +202,12 @@ class Runner:
    elif n.conversion==97:v=ascii(v)
    return self.guard(format(v,spec))
   if isinstance(n,ast.Attribute) and isinstance(n.value,ast.Name) and n.value.id=='math' and n.attr=='pi' and self.defined('math')=='math':return math.pi
+  if isinstance(n,ast.Attribute) and n.attr in ('args','__name__','closed'):
+   v=e(n.value)
+   if n.attr=='args' and type(v) in self.error_types:return self.guard(v.args)
+   if n.attr=='__name__' and isinstance(v,type) and v in self.error_types:return v.__name__
+   if n.attr=='closed' and type(v) is io.StringIO:return v.closed
+   raise Invalid('Atribut ruxsat etilmagan')
   if isinstance(n,ast.Attribute) and n.attr in ('real','imag'):
    v=e(n.value)
    if type(v) in (int,float,complex):return getattr(v,n.attr)
@@ -218,6 +229,12 @@ class Runner:
     name=n.func.id
     fn=self.defined(name)
     if type(fn) is UserFunction:return self.invoke(fn,args,kw)
+    if isinstance(fn,type) and fn in self.error_types:
+     if kw or len(args)>16:raise Invalid('Istisno argumentlari')
+     return fn(*args)
+    if fn is io.StringIO:
+     if kw or len(args)>1 or (args and type(args[0]) is not str):raise Invalid('StringIO argumentlari')
+     return io.StringIO(self.guard(args[0]) if args else '')
     if fn in (Counter,defaultdict,deque,array) and any(fn is v for m in FACTORIES.values() for v in m.values()):
      if fn is array:
       if kw or not 1<=len(args)<=2 or args[0] not in ('b','B','h','H','i','I','l','L','q','Q','f','d'):raise Invalid('array tur kodi')
@@ -249,7 +266,8 @@ class Runner:
       raise
     if name=='input':
      if args or kw:raise Invalid('input() izohsiz ishlatilsin')
-     return next(self.lines)
+     try:return next(self.lines)
+     except StopIteration:raise EOFError('Kiritish tugadi')
     if name=='print':
      if set(kw)-{'sep','end'}:raise Invalid('print faqat sep/end')
      sep=kw.get('sep',' ');end=kw.get('end','\n')
@@ -257,7 +275,10 @@ class Runner:
     if name=='pow':
      if len(args)!=2 or kw:raise Invalid('pow(a,b) ishlating')
      return self.calc(ast.Pow(),*args)
-    if name=='isinstance' and len(args)==2 and args[1] in (int,float,str,bool,complex):return isinstance(*args)
+    if name=='isinstance' and len(args)==2 and not kw:
+     allowed=self.error_types|{int,float,str,bool,complex,list,tuple,dict,set};k=args[1] if type(args[1]) is tuple else (args[1],)
+     if any(not isinstance(x,type) or x not in allowed for x in k):raise Invalid('isinstance turi')
+     return isinstance(args[0],args[1])
     if name=='range':
      if kw or not 1<=len(args)<=3 or any(type(a) is not int for a in args):raise Invalid('range argumentlari')
      return self.sequence(range(*args))
@@ -280,6 +301,9 @@ class Runner:
     attr=n.func.attr
     if isinstance(n.func.value,ast.Name) and n.func.value.id=='math' and self.defined('math')=='math' and attr in MATH and callable(MATH[attr]):return self.guard(MATH[attr](*args,**kw))
     v=e(n.func.value)
+    if type(v) is io.StringIO and attr in ('read','readline','tell','seek','close'):
+     if kw or len(args)>1 or (args and (type(args[0]) is not int or abs(args[0])>8192)):raise Invalid('Oqim chegarasi')
+     return self.guard(getattr(v,attr)(*args))
     if type(v) in COL_METHODS and attr in COL_METHODS[type(v)]:
      if attr in ('extend','extendleft','update','union','intersection','difference','symmetric_difference') and args:args=[self.sequence(x) for x in args]
      if attr=='sort':kw=self.sort_kw(kw)
@@ -332,6 +356,17 @@ class Runner:
   if isinstance(p,ast.MatchAs) and p.pattern is None and p.name is None:return True
   if isinstance(p,ast.MatchOr):return any(self.match(x,v) for x in p.patterns)
   raise Invalid('Faqat literal, | va _ match naqshlari')
+ def is_user_error(self,exc):
+  return type(exc) in self.error_types or isinstance(exc,CATCHABLE) and not isinstance(exc,(Invalid,LoopBreak,LoopContinue,Returned))
+ def exception_value(self,value):
+  if isinstance(value,type) and value in self.error_types:return value()
+  if type(value) in self.error_types:return value
+  raise Invalid('Istisno turi ruxsat etilmagan')
+ def handler_matches(self,h,exc):
+  if h.type is None:return True
+  val=self.expr(h.type);types=val if type(val) is tuple else (val,)
+  if any(not isinstance(t,type) or t not in self.error_types for t in types):raise Invalid('except turi ruxsat etilmagan')
+  return isinstance(exc,types)
  def block(self,nodes):
   for value in self.flow(nodes):raise Invalid('yield faqat generator ichida')
  def flow(self,nodes):
@@ -356,6 +391,54 @@ class Runner:
     for x in n.names:
      if x.name not in FACTORIES[n.module]:raise Invalid('Import ruxsat etilmagan')
      self.assign(ast.Name(id=x.asname or x.name),FACTORIES[n.module][x.name])
+   elif isinstance(n,ast.ClassDef):
+    if len(n.bases)!=1 or n.keywords or n.decorator_list or n.name.startswith('_') or not all(isinstance(x,ast.Pass) for x in n.body):raise Invalid('Faqat sodda istisno sinfi')
+    base=self.expr(n.bases[0])
+    if not isinstance(base,type) or base not in self.error_types or len(self.error_types)>=48:raise Invalid('Istisno sinfi chegarasi')
+    cls=type(n.name,(base,),{});self.error_types.add(cls);self.assign(ast.Name(id=n.name),cls)
+   elif isinstance(n,ast.Assert):
+    if not self.expr(n.test):raise AssertionError(self.expr(n.msg)) if n.msg else AssertionError()
+   elif isinstance(n,ast.Raise):
+    if n.exc is None:
+     exc=sys.exc_info()[1]
+     if exc is None or not self.is_user_error(exc):raise Invalid('Faol istisno yo‘q')
+     raise exc
+    exc=self.exception_value(self.expr(n.exc))
+    if n.cause is not None:
+     cause=self.expr(n.cause)
+     raise exc from (None if cause is None else self.exception_value(cause))
+    raise exc
+   elif isinstance(n,ast.Try):
+    fatal=False
+    try:
+     try:yield from self.flow(n.body)
+     except Exception as exc:
+      if not self.is_user_error(exc):raise
+      handled=False
+      for h in n.handlers:
+       if self.handler_matches(h,exc):
+        handled=True
+        if h.name:self.assign(ast.Name(id=h.name),exc)
+        try:yield from self.flow(h.body)
+        finally:
+         if h.name:self.target_frame(h.name).values.pop(h.name,None)
+        break
+      if not handled:raise
+     else:yield from self.flow(n.orelse)
+    except Invalid:fatal=True;raise
+    finally:
+     if not fatal:yield from self.flow(n.finalbody)
+   elif isinstance(n,ast.With):
+    streams=[]
+    try:
+     for item in n.items:
+      stream=self.expr(item.context_expr)
+      if type(stream) is not io.StringIO:raise Invalid('Faqat xotira oqimi ruxsat etilgan')
+      stream.__enter__();streams.append(stream)
+      if item.optional_vars:self.assign(item.optional_vars,stream)
+     yield from self.flow(n.body)
+    finally:
+     for stream in reversed(streams):stream.close()
    elif isinstance(n,ast.Pass):pass
    elif isinstance(n,ast.If):yield from self.flow(n.body if self.expr(n.test) else n.orelse)
    elif isinstance(n,ast.Match):

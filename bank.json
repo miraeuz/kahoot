@@ -353,6 +353,48 @@
       "source": "6.14",
       "title": "Ochish (unpacking) va * operatori",
       "sectionId": 6
+    },
+    {
+      "id": 60,
+      "source": "7.1",
+      "title": "Istisno nima va xabarni oʻqish",
+      "sectionId": 7
+    },
+    {
+      "id": 61,
+      "source": "7.2",
+      "title": "try / except",
+      "sectionId": 7
+    },
+    {
+      "id": 62,
+      "source": "7.3",
+      "title": "Turli istisnolarni ushlash",
+      "sectionId": 7
+    },
+    {
+      "id": 63,
+      "source": "7.4",
+      "title": "finally — har doim bajariladigan blok",
+      "sectionId": 7
+    },
+    {
+      "id": 64,
+      "source": "7.5",
+      "title": "with — kontekst menejeri",
+      "sectionId": 7
+    },
+    {
+      "id": 65,
+      "source": "7.6",
+      "title": "raise va oʻz istisnolaringiz",
+      "sectionId": 7
+    },
+    {
+      "id": 66,
+      "source": "7.7",
+      "title": "Istisnolar narxi va yaxshi odatlar",
+      "sectionId": 7
     }
   ],
   "questions": [
@@ -35003,6 +35045,4430 @@
       "answer": "Yolg‘on",
       "why": "Haqiqiy natija: \"17\\n2\". Yulduzli unpacking qolgan elementlarni ro‘yxatga yig‘adi.",
       "seconds": 30
+    },
+    {
+      "id": "S7-T1-F1-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    int(\"x2\")\nexcept Exception as e:\n    print(type(e).__name__)\nprint(2)",
+      "options": [],
+      "answer": "ValueError\n2",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F1-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    int(\"x2\")\nexcept ___ as e:\n    print(type(e).__name__)\nprint(2)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F1-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    int(\"x2\")\nexcept Exception as e:\n    print(type(e).__name__)\nprint(2)",
+      "options": [
+        "1-qator: \"ValueError\"",
+        "2-qator: \"2\"",
+        "1-qator: \"ValueError!\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"ValueError\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F1-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Tracebackning oxirgi satrida odatda istisno turi va xabari bo‘ladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Xato turi va xabar muammoni aniqlashga yordam beradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F2-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    3/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(3)",
+      "options": [],
+      "answer": "ZeroDivisionError\n3",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F2-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    3/0\nexcept ___ as e:\n    print(type(e).__name__)\nprint(3)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F2-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    3/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(3)",
+      "options": [
+        "1-qator: \"ZeroDivisionError\"",
+        "2-qator: \"3\"",
+        "1-qator: \"ZeroDivisionError!\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"ZeroDivisionError\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F2-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"ZeroDivisionError!\\n11\". Rostmi?",
+      "code": "try:\n    11/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(11)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"ZeroDivisionError\\n11\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F3-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    [4][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(4)",
+      "options": [],
+      "answer": "IndexError\n4",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F3-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    [4][4]\nexcept ___ as e:\n    print(type(e).__name__)\nprint(4)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F3-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    [4][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(4)",
+      "options": [
+        "1-qator: \"IndexError\"",
+        "2-qator: \"4\"",
+        "1-qator: \"IndexError!\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"IndexError\"",
+        "2-qator: \"4\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F3-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"IndexError\\n12\". Rostmi?",
+      "code": "try:\n    [12][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"IndexError\\n12\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F4-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    {\"a\":5}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(5)",
+      "options": [],
+      "answer": "KeyError\n5",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F4-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    {\"a\":5}[\"b\"]\nexcept ___ as e:\n    print(type(e).__name__)\nprint(5)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F4-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    {\"a\":5}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(5)",
+      "options": [
+        "1-qator: \"KeyError\"",
+        "2-qator: \"5\"",
+        "1-qator: \"KeyError!\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"KeyError\"",
+        "2-qator: \"5\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F4-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"KeyError!\\n13\". Rostmi?",
+      "code": "try:\n    {\"a\":13}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"KeyError\\n13\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F5-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    int(\"x6\")\nexcept Exception as e:\n    print(type(e).__name__)\nprint(6)",
+      "options": [],
+      "answer": "ValueError\n6",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F5-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    int(\"x6\")\nexcept ___ as e:\n    print(type(e).__name__)\nprint(6)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F5-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    int(\"x6\")\nexcept Exception as e:\n    print(type(e).__name__)\nprint(6)",
+      "options": [
+        "1-qator: \"ValueError\"",
+        "2-qator: \"6\"",
+        "1-qator: \"ValueError!\"",
+        "2-qator: \"7\""
+      ],
+      "answer": [
+        "1-qator: \"ValueError\"",
+        "2-qator: \"6\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F5-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"ValueError\\n14\". Rostmi?",
+      "code": "try:\n    int(\"x14\")\nexcept Exception as e:\n    print(type(e).__name__)\nprint(14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"ValueError\\n14\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F6-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    7/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(7)",
+      "options": [],
+      "answer": "ZeroDivisionError\n7",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F6-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    7/0\nexcept ___ as e:\n    print(type(e).__name__)\nprint(7)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F6-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    7/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(7)",
+      "options": [
+        "1-qator: \"ZeroDivisionError\"",
+        "2-qator: \"7\"",
+        "1-qator: \"ZeroDivisionError!\"",
+        "2-qator: \"8\""
+      ],
+      "answer": [
+        "1-qator: \"ZeroDivisionError\"",
+        "2-qator: \"7\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F6-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"ZeroDivisionError!\\n15\". Rostmi?",
+      "code": "try:\n    15/0\nexcept Exception as e:\n    print(type(e).__name__)\nprint(15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"ZeroDivisionError\\n15\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F7-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    [8][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(8)",
+      "options": [],
+      "answer": "IndexError\n8",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F7-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    [8][4]\nexcept ___ as e:\n    print(type(e).__name__)\nprint(8)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F7-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    [8][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(8)",
+      "options": [
+        "1-qator: \"IndexError\"",
+        "2-qator: \"8\"",
+        "1-qator: \"IndexError!\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"IndexError\"",
+        "2-qator: \"8\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F7-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"IndexError\\n16\". Rostmi?",
+      "code": "try:\n    [16][4]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"IndexError\\n16\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T1-F8-output",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    {\"a\":9}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(9)",
+      "options": [],
+      "answer": "KeyError\n9",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F8-missing",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Barcha odatiy istisnolar uchun asosiy sinf nomi.",
+      "code": "try:\n    {\"a\":9}[\"b\"]\nexcept ___ as e:\n    print(type(e).__name__)\nprint(9)",
+      "options": [],
+      "answer": "Exception",
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F8-multi",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    {\"a\":9}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(9)",
+      "options": [
+        "1-qator: \"KeyError\"",
+        "2-qator: \"9\"",
+        "1-qator: \"KeyError!\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"KeyError\"",
+        "2-qator: \"9\""
+      ],
+      "why": "Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T1-F8-concept-tf",
+      "topic": 60,
+      "sectionId": 7,
+      "family": "S7-T1-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"KeyError!\\n17\". Rostmi?",
+      "code": "try:\n    {\"a\":17}[\"b\"]\nexcept Exception as e:\n    print(type(e).__name__)\nprint(17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"KeyError\\n17\". Traceback oxirida istisno turi va xabari ko‘rsatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F1-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"2\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [],
+      "answer": "4\n2",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F1-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"2\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F1-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"2\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"2\"",
+        "1-qator: \"5\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"2\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F1-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "try blokida ValueError chiqsa, mos except uni tutishi mumkin.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Mos handler bajariladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F2-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"x3\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [],
+      "answer": "XATO\n3",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F2-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"x3\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F2-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"x3\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"3\"",
+        "1-qator: \"XATO!\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"3\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F2-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"XATO!\\n3\". Rostmi?",
+      "code": "try:\n    print(int(\"x11\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"XATO\\n3\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F3-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"4\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [],
+      "answer": "8\n4",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F3-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"4\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F3-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"4\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"4\"",
+        "1-qator: \"9\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"4\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F3-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"24\\n4\". Rostmi?",
+      "code": "try:\n    print(int(\"12\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"24\\n4\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F4-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"x5\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [],
+      "answer": "XATO\n5",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F4-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"x5\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F4-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"x5\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"5\"",
+        "1-qator: \"XATO!\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"5\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F4-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"XATO!\\n5\". Rostmi?",
+      "code": "try:\n    print(int(\"x13\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"XATO\\n5\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F5-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"6\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [],
+      "answer": "12\n2",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F5-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"6\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F5-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"6\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [
+        "1-qator: \"12\"",
+        "2-qator: \"2\"",
+        "1-qator: \"13\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"12\"",
+        "2-qator: \"2\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F5-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"28\\n2\". Rostmi?",
+      "code": "try:\n    print(int(\"14\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(2)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"28\\n2\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F6-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"x7\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [],
+      "answer": "XATO\n3",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F6-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"x7\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F6-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"x7\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"3\"",
+        "1-qator: \"XATO!\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"3\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F6-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"XATO!\\n3\". Rostmi?",
+      "code": "try:\n    print(int(\"x15\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(3)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"XATO\\n3\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F7-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"8\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [],
+      "answer": "16\n4",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F7-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"8\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F7-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"8\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [
+        "1-qator: \"16\"",
+        "2-qator: \"4\"",
+        "1-qator: \"17\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"16\"",
+        "2-qator: \"4\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F7-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"32\\n4\". Rostmi?",
+      "code": "try:\n    print(int(\"16\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(4)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"32\\n4\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T2-F8-output",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(int(\"x9\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [],
+      "answer": "XATO\n5",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F8-missing",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xatoni ushlovchi kalit so‘z.",
+      "code": "try:\n    print(int(\"x9\")*2)\n___ ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [],
+      "answer": "except",
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F8-multi",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(int(\"x9\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"5\"",
+        "1-qator: \"XATO!\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"XATO\"",
+        "2-qator: \"5\""
+      ],
+      "why": "try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T2-F8-concept-tf",
+      "topic": 61,
+      "sectionId": 7,
+      "family": "S7-T2-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"XATO!\\n5\". Rostmi?",
+      "code": "try:\n    print(int(\"x17\")*2)\nexcept ValueError:\n    print(\"XATO\")\nprint(5)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"XATO\\n5\". try ichidagi ValueError boshqaruvni except ga o‘tkazadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F1-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=4//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(2)",
+      "options": [],
+      "answer": "FORMAT\n2",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F1-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=4//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(2)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F1-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=4//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(2)",
+      "options": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"2\"",
+        "1-qator: \"FORMAT!\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"2\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F1-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "try blokida xato yuz bersa, else baribir bajariladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "else faqat try xatosiz tugaganda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F2-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=6//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(3)",
+      "options": [],
+      "answer": "NOL\n3",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F2-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=6//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(3)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F2-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=6//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(3)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"3\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"3\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F2-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"FORMAT!\\n11\". Rostmi?",
+      "code": "try:\n    n=22//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(11)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"FORMAT\\n11\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F3-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=8//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(4)",
+      "options": [],
+      "answer": "4\n4",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F3-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=8//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(4)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F3-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=8//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(4)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\"",
+        "1-qator: \"5\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F3-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL\\n12\". Rostmi?",
+      "code": "try:\n    n=24//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"NOL\\n12\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F4-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=10//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(5)",
+      "options": [],
+      "answer": "FORMAT\n5",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F4-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=10//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(5)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F4-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=10//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(5)",
+      "options": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"5\"",
+        "1-qator: \"FORMAT!\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"5\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F4-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n13\". Rostmi?",
+      "code": "try:\n    n=26//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"13\\n13\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F5-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=12//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(6)",
+      "options": [],
+      "answer": "NOL\n6",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F5-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=12//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(6)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F5-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=12//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(6)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"6\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"7\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"6\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F5-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"FORMAT\\n14\". Rostmi?",
+      "code": "try:\n    n=28//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"FORMAT\\n14\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F6-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=14//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(7)",
+      "options": [],
+      "answer": "7\n7",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F6-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=14//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(7)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F6-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=14//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(7)",
+      "options": [
+        "1-qator: \"7\"",
+        "2-qator: \"7\"",
+        "1-qator: \"8\"",
+        "2-qator: \"8\""
+      ],
+      "answer": [
+        "1-qator: \"7\"",
+        "2-qator: \"7\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F6-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\n15\". Rostmi?",
+      "code": "try:\n    n=30//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\n15\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F7-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=16//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(8)",
+      "options": [],
+      "answer": "FORMAT\n8",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F7-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=16//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(8)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F7-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=16//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(8)",
+      "options": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"8\"",
+        "1-qator: \"FORMAT!\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"FORMAT\"",
+        "2-qator: \"8\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F7-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n16\". Rostmi?",
+      "code": "try:\n    n=32//int(\"2\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\n16\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T3-F8-output",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=18//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(9)",
+      "options": [],
+      "answer": "NOL\n9",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F8-missing",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Faqat try muvaffaqiyatli tugaganda bajariladigan blok.",
+      "code": "try:\n    n=18//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(n)\nprint(9)",
+      "options": [],
+      "answer": "else",
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F8-multi",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=18//int(\"0\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(9)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"9\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"9\""
+      ],
+      "why": "Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T3-F8-concept-tf",
+      "topic": 62,
+      "sectionId": 7,
+      "family": "S7-T3-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"FORMAT!\\n17\". Rostmi?",
+      "code": "try:\n    n=34//int(\"x\")\nexcept ValueError:\n    print(\"FORMAT\")\nexcept ZeroDivisionError:\n    print(\"NOL\")\nelse:\n    print(n)\nprint(17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"FORMAT\\n17\". Alohida except turlari xatolarni ajratadi; else xatosiz holatda ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F1-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "6\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F1-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F1-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"7\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F1-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "finally bloki return ishlatilgan holatda ham bajariladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Python normal boshqaruv oqimida finally blokini bajaradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F2-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "NOL\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F2-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F2-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F2-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F3-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "3\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F3-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F3-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"4\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F3-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"3\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"3\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F4-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "NOL\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F4-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F4-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F4-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F5-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "6\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F5-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F5-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"7\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F5-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"6\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//2)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"6\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F6-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "NOL\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F6-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F6-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F6-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F7-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "3\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F7-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F7-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"3\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"4\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"3\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F7-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"3\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//4)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"3\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T4-F8-output",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "NOL\nYOPILDI",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F8-missing",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Xato bo‘lsa ham bajariladigan blok.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\n___:\n    print(\"YOPILDI\")",
+      "options": [],
+      "answer": "finally",
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F8-multi",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"YOPILDI!\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"YOPILDI\""
+      ],
+      "why": "finally tozalash uchun ishlatiladi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T4-F8-concept-tf",
+      "topic": 63,
+      "sectionId": 7,
+      "family": "S7-T4-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\nYOPILDI\". Rostmi?",
+      "code": "try:\n    print(12//0)\nexcept ZeroDivisionError:\n    print(\"NOL\")\nfinally:\n    print(\"YOPILDI\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\nYOPILDI\". finally tozalash uchun ishlatiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F1-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae2\")\nwith f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [],
+      "answer": "Mi\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F1-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae2\")\n___ f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F1-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae2\")\nwith f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Mi\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Mi!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Mi\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F1-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "with kontekst menejeri blok tugaganda resursni yopishi mumkin.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "StringIO konteksti avtomatik yopiladi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F2-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Python3\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [],
+      "answer": "Pyt\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F2-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Python3\")\n___ f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F2-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Python3\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Pyt\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Pyt!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Pyt\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F2-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Pyt!\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Python11\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"Pyt\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F3-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena4\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [],
+      "answer": "Aren\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F3-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena4\")\n___ f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F3-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena4\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Aren\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Aren!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Aren\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F3-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Aren\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Arena12\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"Aren\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F4-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars5\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [],
+      "answer": "Dars5\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F4-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars5\")\n___ f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F4-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars5\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Dars5\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Dars5!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Dars5\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F4-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Dars1!\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Dars13\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"Dars1\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F5-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae6\")\nwith f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [],
+      "answer": "Mi\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F5-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae6\")\n___ f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F5-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae6\")\nwith f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Mi\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Mi!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Mi\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F5-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Mi\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Mirae14\")\nwith f as oqim:\n    print(oqim.read(2))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"Mi\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F6-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Python7\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [],
+      "answer": "Pyt\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F6-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Python7\")\n___ f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F6-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Python7\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Pyt\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Pyt!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Pyt\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F6-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Pyt!\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Python15\")\nwith f as oqim:\n    print(oqim.read(3))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"Pyt\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F7-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena8\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [],
+      "answer": "Aren\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F7-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena8\")\n___ f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F7-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Arena8\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Aren\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Aren!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Aren\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F7-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Aren\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Arena16\")\nwith f as oqim:\n    print(oqim.read(4))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"Aren\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T5-F8-output",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars9\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [],
+      "answer": "Dars9\nTrue",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F8-missing",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Resursni avtomatik yopadigan kalit so‘z.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars9\")\n___ f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [],
+      "answer": "with",
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F8-multi",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "from io import StringIO\nf=StringIO(\"Dars9\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [
+        "1-qator: \"Dars9\"",
+        "2-qator: \"True\"",
+        "1-qator: \"Dars9!\"",
+        "2-qator: \"False\""
+      ],
+      "answer": [
+        "1-qator: \"Dars9\"",
+        "2-qator: \"True\""
+      ],
+      "why": "with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T5-F8-concept-tf",
+      "topic": 64,
+      "sectionId": 7,
+      "family": "S7-T5-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"Dars1!\\nTrue\". Rostmi?",
+      "code": "from io import StringIO\nf=StringIO(\"Dars17\")\nwith f as oqim:\n    print(oqim.read(5))\nprint(f.closed)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"Dars1\\nTrue\". with kontekst tugagach oqimni yopadi; bu namuna xotirada ishlaydi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F1-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=2\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "2\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F1-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=2\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F1-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=2\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"3\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F1-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "raise faqat Python avtomatik xato chiqarganda ishlatiladi.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "raise dasturchiga istisnoni ataylab ko‘tarishga imkon beradi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F2-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=-3\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "manfiy\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F2-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=-3\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F2-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=-3\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"manfiy!\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F2-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"manfiy!\\nOK\". Rostmi?",
+      "code": "try:\n    n=-11\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F3-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=4\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "4\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F3-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=4\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F3-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=4\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"5\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F3-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\nOK\". Rostmi?",
+      "code": "try:\n    n=12\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F4-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=-5\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "manfiy\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F4-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=-5\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F4-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=-5\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"manfiy!\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F4-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"manfiy!\\nOK\". Rostmi?",
+      "code": "try:\n    n=-13\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F5-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=6\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "6\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F5-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=6\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F5-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=6\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"7\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F5-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\nOK\". Rostmi?",
+      "code": "try:\n    n=14\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F6-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=-7\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "manfiy\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F6-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=-7\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F6-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=-7\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"manfiy!\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F6-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"manfiy!\\nOK\". Rostmi?",
+      "code": "try:\n    n=-15\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F7-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=8\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "8\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F7-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=8\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F7-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=8\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"9\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F7-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\nOK\". Rostmi?",
+      "code": "try:\n    n=16\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T6-F8-output",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "try:\n    n=-9\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "manfiy\nOK",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F8-missing",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "Istisnoni ataylab chiqaruvchi kalit so‘z.",
+      "code": "try:\n    n=-9\n    if n<0:\n        ___ ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [],
+      "answer": "raise",
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F8-multi",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "try:\n    n=-9\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\"",
+        "1-qator: \"manfiy!\"",
+        "2-qator: \"OK!\""
+      ],
+      "answer": [
+        "1-qator: \"manfiy\"",
+        "2-qator: \"OK\""
+      ],
+      "why": "raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T6-F8-concept-tf",
+      "topic": 65,
+      "sectionId": 7,
+      "family": "S7-T6-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"manfiy!\\nOK\". Rostmi?",
+      "code": "try:\n    n=-17\n    if n<0:\n        raise ValueError(\"manfiy\")\n    print(n)\nexcept ValueError as e:\n    print(str(e))\nprint(\"OK\")",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"manfiy\\nOK\". raise noto‘g‘ri ma’lumotni aniq rad etadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F1-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=2\nif n!=0:\n    print(4//n)\nelse:\n    print(\"NOL\")\nprint(2)",
+      "options": [],
+      "answer": "2\n2",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F1-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=2\n___ n!=0:\n    print(4//n)\nelse:\n    print(\"NOL\")\nprint(2)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F1-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F1",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=2\nif n!=0:\n    print(4//n)\nelse:\n    print(\"NOL\")\nprint(2)",
+      "options": [
+        "1-qator: \"2\"",
+        "2-qator: \"2\"",
+        "1-qator: \"3\"",
+        "2-qator: \"3\""
+      ],
+      "answer": [
+        "1-qator: \"2\"",
+        "2-qator: \"2\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F1-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F1-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Har bir oddiy shartni keng except bilan almashtirish yaxshi odatdir.",
+      "code": "",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Aniq tekshiruvlar va tor exception handlerlar afzal.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F2-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=0\nif n!=0:\n    print(9//n)\nelse:\n    print(\"NOL\")\nprint(3)",
+      "options": [],
+      "answer": "NOL\n3",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F2-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=0\n___ n!=0:\n    print(9//n)\nelse:\n    print(\"NOL\")\nprint(3)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F2-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F2",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=0\nif n!=0:\n    print(9//n)\nelse:\n    print(\"NOL\")\nprint(3)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"3\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"4\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"3\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F2-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F2-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\n11\". Rostmi?",
+      "code": "n=0\nif n!=0:\n    print(33//n)\nelse:\n    print(\"NOL\")\nprint(11)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\n11\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F3-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=4\nif n!=0:\n    print(16//n)\nelse:\n    print(\"NOL\")\nprint(4)",
+      "options": [],
+      "answer": "4\n4",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F3-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=4\n___ n!=0:\n    print(16//n)\nelse:\n    print(\"NOL\")\nprint(4)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F3-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F3",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=4\nif n!=0:\n    print(16//n)\nelse:\n    print(\"NOL\")\nprint(4)",
+      "options": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\"",
+        "1-qator: \"5\"",
+        "2-qator: \"5\""
+      ],
+      "answer": [
+        "1-qator: \"4\"",
+        "2-qator: \"4\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F3-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F3-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"12\\n12\". Rostmi?",
+      "code": "n=4\nif n!=0:\n    print(48//n)\nelse:\n    print(\"NOL\")\nprint(12)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"12\\n12\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F4-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=0\nif n!=0:\n    print(25//n)\nelse:\n    print(\"NOL\")\nprint(5)",
+      "options": [],
+      "answer": "NOL\n5",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F4-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=0\n___ n!=0:\n    print(25//n)\nelse:\n    print(\"NOL\")\nprint(5)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F4-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F4",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=0\nif n!=0:\n    print(25//n)\nelse:\n    print(\"NOL\")\nprint(5)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"5\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"6\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"5\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F4-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F4-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "easy",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\n13\". Rostmi?",
+      "code": "n=0\nif n!=0:\n    print(65//n)\nelse:\n    print(\"NOL\")\nprint(13)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\n13\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F5-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=2\nif n!=0:\n    print(12//n)\nelse:\n    print(\"NOL\")\nprint(6)",
+      "options": [],
+      "answer": "6\n6",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F5-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=2\n___ n!=0:\n    print(12//n)\nelse:\n    print(\"NOL\")\nprint(6)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F5-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F5",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=2\nif n!=0:\n    print(12//n)\nelse:\n    print(\"NOL\")\nprint(6)",
+      "options": [
+        "1-qator: \"6\"",
+        "2-qator: \"6\"",
+        "1-qator: \"7\"",
+        "2-qator: \"7\""
+      ],
+      "answer": [
+        "1-qator: \"6\"",
+        "2-qator: \"6\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F5-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F5-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"14\\n14\". Rostmi?",
+      "code": "n=2\nif n!=0:\n    print(28//n)\nelse:\n    print(\"NOL\")\nprint(14)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"14\\n14\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F6-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=0\nif n!=0:\n    print(21//n)\nelse:\n    print(\"NOL\")\nprint(7)",
+      "options": [],
+      "answer": "NOL\n7",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F6-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=0\n___ n!=0:\n    print(21//n)\nelse:\n    print(\"NOL\")\nprint(7)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F6-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F6",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=0\nif n!=0:\n    print(21//n)\nelse:\n    print(\"NOL\")\nprint(7)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"7\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"8\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"7\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F6-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F6-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\n15\". Rostmi?",
+      "code": "n=0\nif n!=0:\n    print(45//n)\nelse:\n    print(\"NOL\")\nprint(15)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\n15\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F7-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=4\nif n!=0:\n    print(32//n)\nelse:\n    print(\"NOL\")\nprint(8)",
+      "options": [],
+      "answer": "8\n8",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F7-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=4\n___ n!=0:\n    print(32//n)\nelse:\n    print(\"NOL\")\nprint(8)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F7-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F7",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=4\nif n!=0:\n    print(32//n)\nelse:\n    print(\"NOL\")\nprint(8)",
+      "options": [
+        "1-qator: \"8\"",
+        "2-qator: \"8\"",
+        "1-qator: \"9\"",
+        "2-qator: \"9\""
+      ],
+      "answer": [
+        "1-qator: \"8\"",
+        "2-qator: \"8\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F7-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F7-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"16\\n16\". Rostmi?",
+      "code": "n=4\nif n!=0:\n    print(64//n)\nelse:\n    print(\"NOL\")\nprint(16)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Haqiqiy natija: \"16\\n16\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
+    },
+    {
+      "id": "S7-T7-F8-output",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "output",
+      "prompt": "Konsoldagi ikki qator natijani yozing.",
+      "code": "n=0\nif n!=0:\n    print(45//n)\nelse:\n    print(\"NOL\")\nprint(9)",
+      "options": [],
+      "answer": "NOL\n9",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F8-missing",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "missing",
+      "prompt": "LBYL usulida oldindan tekshiruvchi kalit so‘z.",
+      "code": "n=0\n___ n!=0:\n    print(45//n)\nelse:\n    print(\"NOL\")\nprint(9)",
+      "options": [],
+      "answer": "if",
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F8-multi",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F8",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "multi",
+      "prompt": "Konsolning ikki qatoriga mos ikkita javobni belgilang.",
+      "code": "n=0\nif n!=0:\n    print(45//n)\nelse:\n    print(\"NOL\")\nprint(9)",
+      "options": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"9\"",
+        "1-qator: \"NOL!\"",
+        "2-qator: \"10\""
+      ],
+      "answer": [
+        "1-qator: \"NOL\"",
+        "2-qator: \"9\""
+      ],
+      "why": "LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 55
+    },
+    {
+      "id": "S7-T7-F8-concept-tf",
+      "topic": 66,
+      "sectionId": 7,
+      "family": "S7-T7-F8-concept",
+      "origin": "academy-exceptions-adapted",
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "difficulty": "medium",
+      "kind": "tf",
+      "prompt": "Kod quyidagi natijani chiqaradi: \"NOL!\\n17\". Rostmi?",
+      "code": "n=0\nif n!=0:\n    print(85//n)\nelse:\n    print(\"NOL\")\nprint(17)",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Haqiqiy natija: \"NOL\\n17\". LBYL shartni oldindan tekshiradi, EAFP esa aniq istisnoni tutadi.",
+      "seconds": 30
     }
   ],
   "problems": [
@@ -38337,6 +42803,552 @@
       ],
       "points": 1000,
       "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-01",
+      "sectionId": 7,
+      "topic": 60,
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Xato turi",
+      "description": "Satr beriladi. int orqali o‘qing; muvaffaqiyatda OK, xatoda istisno sinfi nomini chiqaring.",
+      "solution": "try:\n    int(input())\n    print('OK')\nexcept ValueError as e:\n    print(type(e).__name__)",
+      "tests": [
+        {
+          "input": "12\n",
+          "output": "OK"
+        },
+        {
+          "input": "abc\n",
+          "output": "ValueError"
+        },
+        {
+          "input": "-3\n",
+          "output": "OK"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-02",
+      "sectionId": 7,
+      "topic": 60,
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Istisno xabari",
+      "description": "Satr beriladi. ValueError ga uni argument qilib bering, ushlab str(e) ni chiqaring.",
+      "solution": "s=input()\ntry:\n    raise ValueError(s)\nexcept ValueError as e:\n    print(str(e))",
+      "tests": [
+        {
+          "input": "FORMAT\n",
+          "output": "FORMAT"
+        },
+        {
+          "input": "Mirae\n",
+          "output": "Mirae"
+        },
+        {
+          "input": "\n",
+          "output": ""
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-03",
+      "sectionId": 7,
+      "topic": 60,
+      "sourceLesson": "7.1",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Dalillar soni",
+      "description": "Ikki satr beriladi. ValueError obyektiga ikkala satrni argument qilib, e.args uzunligini chiqaring.",
+      "solution": "a=input()\nb=input()\ne=ValueError(a,b)\nprint(len(e.args))",
+      "tests": [
+        {
+          "input": "A\nB\n",
+          "output": "2"
+        },
+        {
+          "input": "0\n1\n",
+          "output": "2"
+        },
+        {
+          "input": "x\ny\n",
+          "output": "2"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-04",
+      "sectionId": 7,
+      "topic": 61,
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Butun tushum",
+      "description": "Satrni int bilan o‘qing. Xato bo‘lsa None, aks holda sonni chiqaring.",
+      "solution": "try:\n    print(int(input()))\nexcept ValueError:\n    print(None)",
+      "tests": [
+        {
+          "input": " 12 \n",
+          "output": "12"
+        },
+        {
+          "input": "x\n",
+          "output": "None"
+        },
+        {
+          "input": "-5\n",
+          "output": "-5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-05",
+      "sectionId": 7,
+      "topic": 61,
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Guruhga taqsimlash",
+      "description": "Ikki qatorda a va b. a//b natijasi, nolga bo‘linishda NOL chiqaring.",
+      "solution": "a=int(input())\nb=int(input())\ntry:\n    print(a//b)\nexcept ZeroDivisionError:\n    print('NOL')",
+      "tests": [
+        {
+          "input": "17\n5\n",
+          "output": "3"
+        },
+        {
+          "input": "8\n0\n",
+          "output": "NOL"
+        },
+        {
+          "input": "0\n3\n",
+          "output": "0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-06",
+      "sectionId": 7,
+      "topic": 61,
+      "sourceLesson": "7.2",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Birinchi belgi",
+      "description": "Satrning birinchi belgisi; bo‘sh satrda BOSH chiqaring.",
+      "solution": "s=input()\ntry:\n    print(s[0])\nexcept IndexError:\n    print('BOSH')",
+      "tests": [
+        {
+          "input": "Ali\n",
+          "output": "A"
+        },
+        {
+          "input": "\n",
+          "output": "BOSH"
+        },
+        {
+          "input": "Mirae\n",
+          "output": "M"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-07",
+      "sectionId": 7,
+      "topic": 62,
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Kassirning ulush kodi",
+      "description": "Satr beriladi. 60//int(s) ni chiqaring. Noto‘g‘ri matnga FORMAT, nolga NOL.",
+      "solution": "s=input()\ntry:\n    print(60//int(s))\nexcept (TypeError,ValueError):\n    print('FORMAT')\nexcept ZeroDivisionError:\n    print('NOL')",
+      "tests": [
+        {
+          "input": "5\n",
+          "output": "12"
+        },
+        {
+          "input": "x\n",
+          "output": "FORMAT"
+        },
+        {
+          "input": "0\n",
+          "output": "NOL"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-08",
+      "sectionId": 7,
+      "topic": 62,
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "O‘rin manzili",
+      "description": "Satr beriladi. [10,20,30] dan int(s) indeksini oling. Format xatosiga KOD, indeks xatosiga JOY.",
+      "solution": "s=input()\ntry:\n    print([10,20,30][int(s)])\nexcept ValueError:\n    print('KOD')\nexcept IndexError:\n    print('JOY')",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "20"
+        },
+        {
+          "input": "x\n",
+          "output": "KOD"
+        },
+        {
+          "input": "4\n",
+          "output": "JOY"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-09",
+      "sectionId": 7,
+      "topic": 62,
+      "sourceLesson": "7.3",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Qabul holati",
+      "description": "Satrni int bilan o‘qing. Xatoda XATO, muvaffaqiyatda else ichida sonning ikki baravarini chiqaring.",
+      "solution": "try:\n    n=int(input())\nexcept ValueError:\n    print('XATO')\nelse:\n    print(n*2)",
+      "tests": [
+        {
+          "input": "4\n",
+          "output": "8"
+        },
+        {
+          "input": "x\n",
+          "output": "XATO"
+        },
+        {
+          "input": "-3\n",
+          "output": "-6"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-10",
+      "sectionId": 7,
+      "topic": 63,
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Talon yopilishi",
+      "description": "Satrni int bilan o‘qing, xatoda XATO. finally blokida YOPILDI chiqaring.",
+      "solution": "try:\n    print(int(input()))\nexcept ValueError:\n    print('XATO')\nfinally:\n    print('YOPILDI')",
+      "tests": [
+        {
+          "input": "5\n",
+          "output": "5\nYOPILDI"
+        },
+        {
+          "input": "x\n",
+          "output": "XATO\nYOPILDI"
+        },
+        {
+          "input": "0\n",
+          "output": "0\nYOPILDI"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-11",
+      "sectionId": 7,
+      "topic": 63,
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Qaytishdan keyin tozalash",
+      "description": "Funksiya satrni int ga o‘girsin yoki None qaytarsin; finally ichida TUGADI chiqarsin. So‘ng qaytgan qiymatni chiqaring.",
+      "solution": "def f(s):\n    try:\n        return int(s)\n    except ValueError:\n        return None\n    finally:\n        print('TUGADI')\nprint(f(input()))",
+      "tests": [
+        {
+          "input": "8\n",
+          "output": "TUGADI\n8"
+        },
+        {
+          "input": "x\n",
+          "output": "TUGADI\nNone"
+        },
+        {
+          "input": "0\n",
+          "output": "TUGADI\n0"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-12",
+      "sectionId": 7,
+      "topic": 63,
+      "sourceLesson": "7.4",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Hisoblash jurnali",
+      "description": "Satr beriladi. 30//int(s), xatoda HISOB YOQ. finally ichida HISOB TUGADI chiqaring.",
+      "solution": "s=input()\ntry:\n    print(30//int(s))\nexcept (ValueError,ZeroDivisionError):\n    print('HISOB YOQ')\nfinally:\n    print('HISOB TUGADI')",
+      "tests": [
+        {
+          "input": "3\n",
+          "output": "10\nHISOB TUGADI"
+        },
+        {
+          "input": "0\n",
+          "output": "HISOB YOQ\nHISOB TUGADI"
+        },
+        {
+          "input": "a\n",
+          "output": "HISOB YOQ\nHISOB TUGADI"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P7-13",
+      "sectionId": 7,
+      "topic": 64,
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Xotira oqimi uzunligi",
+      "description": "Satr beriladi. io.StringIO va with orqali matn uzunligini chiqaring. Haqiqiy fayl kerak emas.",
+      "solution": "from io import StringIO\nwith StringIO(input()) as f:\n    print(len(f.read()))",
+      "tests": [
+        {
+          "input": "Mirae\n",
+          "output": "5"
+        },
+        {
+          "input": "\n",
+          "output": "0"
+        },
+        {
+          "input": "Python\n",
+          "output": "6"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-14",
+      "sectionId": 7,
+      "topic": 64,
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Uch belgili namuna",
+      "description": "Satr beriladi. StringIO kontekstida ko‘pi bilan 3 belgi o‘qing.",
+      "solution": "from io import StringIO\nwith StringIO(input()) as f:\n    print(f.read(3))",
+      "tests": [
+        {
+          "input": "Python\n",
+          "output": "Pyt"
+        },
+        {
+          "input": "AB\n",
+          "output": "AB"
+        },
+        {
+          "input": "\n",
+          "output": ""
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-15",
+      "sectionId": 7,
+      "topic": 64,
+      "sourceLesson": "7.5",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Oqimni yopish",
+      "description": "Satr beriladi. StringIO ni with ichida o‘qing. Tashqarida closed holatini chiqaring.",
+      "solution": "from io import StringIO\nf=StringIO(input())\nwith f as stream:\n    print(stream.read())\nprint(f.closed)",
+      "tests": [
+        {
+          "input": "Mirae\n",
+          "output": "Mirae\nTrue"
+        },
+        {
+          "input": "A\n",
+          "output": "A\nTrue"
+        },
+        {
+          "input": "\n",
+          "output": "\nTrue"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-16",
+      "sectionId": 7,
+      "topic": 65,
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Manfiy zaxira",
+      "description": "n beriladi. Manfiy bo‘lsa ValueError('zaxira') ko‘taring va xabarni chiqaring; boshqa holda n.",
+      "solution": "n=int(input())\ntry:\n    if n<0: raise ValueError('zaxira')\n    print(n)\nexcept ValueError as e:\n    print(str(e))",
+      "tests": [
+        {
+          "input": "-1\n",
+          "output": "zaxira"
+        },
+        {
+          "input": "0\n",
+          "output": "0"
+        },
+        {
+          "input": "5\n",
+          "output": "5"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-17",
+      "sectionId": 7,
+      "topic": 65,
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Maxsus limit xatosi",
+      "description": "n beriladi. 1..10 dan tashqarida LimitXatosi('limit'), aks holda 10-n. Xatoni tutib xabarini chiqaring.",
+      "solution": "class LimitXatosi(ValueError):\n    pass\nn=int(input())\ntry:\n    if not 1<=n<=10: raise LimitXatosi('limit')\n    print(10-n)\nexcept LimitXatosi as e:\n    print(str(e))",
+      "tests": [
+        {
+          "input": "1\n",
+          "output": "9"
+        },
+        {
+          "input": "10\n",
+          "output": "0"
+        },
+        {
+          "input": "11\n",
+          "output": "limit"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-18",
+      "sectionId": 7,
+      "topic": 65,
+      "sourceLesson": "7.6",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Juft son tasdig‘i",
+      "description": "n beriladi. assert yordamida juftligini tekshiring. Juft bo‘lsa n//2, aks holda TOQ.",
+      "solution": "n=int(input())\ntry:\n    assert n%2==0,'TOQ'\n    print(n//2)\nexcept AssertionError as e:\n    print(str(e))",
+      "tests": [
+        {
+          "input": "4\n",
+          "output": "2"
+        },
+        {
+          "input": "3\n",
+          "output": "TOQ"
+        },
+        {
+          "input": "-2\n",
+          "output": "-1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-19",
+      "sectionId": 7,
+      "topic": 66,
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Oldindan tekshirish",
+      "description": "n beriladi. LBYL usulida n nol bo‘lsa NOL, aks holda 60//n chiqaring.",
+      "solution": "n=int(input())\nif n!=0:\n    print(60//n)\nelse:\n    print('NOL')",
+      "tests": [
+        {
+          "input": "5\n",
+          "output": "12"
+        },
+        {
+          "input": "0\n",
+          "output": "NOL"
+        },
+        {
+          "input": "-3\n",
+          "output": "-20"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-20",
+      "sectionId": 7,
+      "topic": 66,
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Xavfsiz oxirgi belgi",
+      "description": "Satr beriladi. Slicing orqali oxirgi belgini oling; bo‘sh satr bo‘sh qolsin.",
+      "solution": "s=input()\nprint(s[-1:])",
+      "tests": [
+        {
+          "input": "Mirae\n",
+          "output": "e"
+        },
+        {
+          "input": "\n",
+          "output": ""
+        },
+        {
+          "input": "A\n",
+          "output": "A"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P7-21",
+      "sectionId": 7,
+      "topic": 66,
+      "sourceLesson": "7.7",
+      "sourceRevision": "ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "title": "Son va holat",
+      "description": "Satrni int ga o‘giring. Muvaffaqiyatda OK va sonni bir qatorda, xatoda FORMAT chiqaring; nolni saqlang.",
+      "solution": "s=input()\ntry:\n    n=int(s)\nexcept ValueError:\n    print('FORMAT')\nelse:\n    print('OK',n)",
+      "tests": [
+        {
+          "input": "0\n",
+          "output": "OK 0"
+        },
+        {
+          "input": "x\n",
+          "output": "FORMAT"
+        },
+        {
+          "input": "-3\n",
+          "output": "OK -3"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "O‘rta"
     }
   ],
   "schemaVersion": 3,
@@ -38438,6 +43450,21 @@
         57,
         58,
         59
+      ]
+    },
+    {
+      "id": 7,
+      "order": 6,
+      "title": "Istisnolar (xatolar)",
+      "source": "Mirae Python Academy 7.1–7.7 @ ae73a9b25382e9ebd8e4737df4cc6ec111ab3fc1",
+      "topicIds": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
       ]
     }
   ]
