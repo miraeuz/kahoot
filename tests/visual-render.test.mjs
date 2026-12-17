@@ -16,7 +16,7 @@ const q={id:'Q1',topic:1,kind:'output',prompt:'Natija?',code:'print("A")',option
 const p={id:'P01',topic:1,title:'Test',description:'Masala',example:{input:'a',output:'a'},testCount:2,points:1000,difficulty:'Oson'};
 function setScreen(app,role,phase,extra={}){const room=phase?{pin:'123456',title:'Python',phase,index:0,total:2,started:Date.now(),deadline:Date.now()+30000,question:q,leaderboard:ranking,count:1,answered:1,spun:0,topics,problems:[p],recent:[],distribution:[],wheelValues:[0,10,20,30],...extra}:null;app.state={...app.state,token:role==='guest'?'':'token',snap:{role,room,me:role==='player'?me:null,now:Date.now()},hostPage:'live',connected:true};}
 test('visual render smoke: all existing game screens render without exceptions',()=>{const {app}=harness();for(const [role,phase,expected] of [['guest',null,'quizart'],['host','lobby','pinpanel'],['player','countdown','countnumber'],['player','question','codeframe'],['host','question','rankmeter'],['player','reveal','answerverdict'],['player','wheel','wheelwrap'],['host','contest','hostcontest'],['player','contest','editorbox'],['player','final','finaltrophy']]){setScreen(app,role,phase);if(phase==='reveal')app.state.snap.room.question={...q,answer:'A',why:'Izoh'};assert.ok(classes(app.render()).includes(expected),role+' '+phase+' '+expected)}});
-test('host dashboard pages and question settings render',()=>{const {app}=harness();setScreen(app,'host',null);app.state.dashboardData={catalog:{sections:[{id:2,title:'Python',topicIds:[1],questionCount:36}],topics,questionCount:36,problemCount:20},history:[]};for(const [page,expected] of [['overview','dashmetrics'],['library','topiccard'],['create','rulesstack'],['history','historypanel']]){app.state.hostPage=page;assert.ok(classes(app.render()).includes(expected),page)}});
+test('host dashboard pages and question settings render',()=>{const {app}=harness();setScreen(app,'host',null);app.state.dashboardData={catalog:{sections:[{id:2,title:'Python',topicIds:[1],questionCount:36}],topics,questionCount:36,problemCount:20},history:[]};for(const [page,expected] of [['overview','dashmetrics'],['library','topiccard'],['create','rulesstack'],['history','historypanel'],['avatars','rc2-admin-avatar-grid']]){app.state.hostPage=page;assert.ok(classes(app.render()).includes(expected),page)}});
 test('highlighted source preserves exact text, escapes markup via React children',()=>{const {preview}=harness();const code='print("<script>") # comment\nprint(123)';const view=preview(code);let pre;walk(view,x=>{if(x.tag==='pre')pre=x});assert.equal(strings(pre),code);assert.ok(classes(view).includes('tok-string'));walk(view,x=>assert.equal(x.props.dangerouslySetInnerHTML,undefined))});
 
 test('restoring session renders recovery screen instead of join form',()=>{const {app}=harness();app.state.token='saved';app.state.snap=null;assert.ok(classes(app.render()).includes('restorepanel'));assert.ok(!classes(app.render()).includes('entry'))});
@@ -28,7 +28,7 @@ test('submitted server answer wins over stale local option selection',()=>{const
 
 test('lobby renders separate accessible participant name and decorative initials',()=>{const {app}=harness();setScreen(app,'host','lobby');let participant;walk(app.render(),x=>{if(x.props.className==='personname')participant=x});assert.ok(participant);assert.equal(strings(participant),'Ali')});
 
-test('Universe join modal selects one of 51 avatars, remembers choice and closes',()=>{
+test('Universe join modal selects one of 202 avatars, remembers choice and closes',()=>{
  const {app}=harness();const find=(n,pred)=>{let match;walk(n,x=>{if(!match&&pred(x))match=x});return match};const count=(n,pred)=>{let k=0;walk(n,x=>{if(pred(x))k++});return k};
  let tree=app.render();assert.equal(find(tree,x=>x.props.role==='dialog'),undefined);
  const join=find(tree,x=>x.tag==='button'&&strings(x)==='O‘yinga kirish');assert.ok(join);join.props.onClick();
@@ -44,4 +44,13 @@ test('Universe avatar appears in lobby and podium and old players retain initial
  const member={...ranking[0],avatar:'heroes-35'};app.state.snap.room.leaderboard=[member];app.state.snap.me={...me,avatar:'heroes-35'};
  let sprite;walk(app.render(),x=>{if(x.props.className==='avatar-art')sprite=x});assert.ok(sprite);assert.equal(sprite.props.style.backgroundImage,'url(/avatars/heroes.webp)');
  setScreen(app,'player','final',{leaderboard:[member]});assert.ok(classes(app.render()).includes('avatar-art'));
+});
+
+test('expanded avatar tabs, search, pagination and optional avatars',()=>{
+ const {app}=harness();const find=(n,pred)=>{let match;walk(n,x=>{if(!match&&pred(x))match=x});return match};const count=n=>{let k=0;walk(n,x=>{if(x.tag==='button'&&x.props.className?.startsWith('avatar-choice'))k++});return k};
+ find(app.render(),x=>x.tag==='button'&&strings(x)==='O‘yinga kirish').props.onClick();
+ for(const [label,n] of [['Naruto · 35',35],['DC · 35',35],['Black Clover · 9',9],['My Hero Academia · 20',20],['Jujutsu Kaisen · 16',16],['Kawaii · 16',16],['Hijab · 8',8],['Muslim boys · 12',12]]){find(app.render(),x=>x.tag==='button'&&strings(x)===label).props.onClick();assert.equal(count(app.render()),n,label)}
+ find(app.render(),x=>x.tag==='button'&&strings(x)==='Barchasi · 202').props.onClick();assert.equal(count(app.render()),60);find(app.render(),x=>x.tag==='button'&&strings(x)==='Yana 60 ta ko‘rsatish').props.onClick();assert.equal(count(app.render()),120);
+ find(app.render(),x=>x.tag==='input'&&x.props.type==='search').props.onChange({target:{value:'Noutbuk'}});assert.equal(count(app.render()),1);find(app.render(),x=>x.props['aria-label']==='Noutbuk').props.onClick();assert.equal(app.state.avatarId,'hijab-08');
+ find(app.render(),x=>x.tag==='button'&&strings(x)==='Tanlamaslik').props.onClick();assert.equal(app.state.avatarId,'');
 });

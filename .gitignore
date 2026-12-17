@@ -3,3 +3,5 @@ state.json.tmp
 .env
 node_modules/
 __pycache__/
+
+public/vendor/three/
