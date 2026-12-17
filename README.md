@@ -114,3 +114,7 @@ Adds the eight Academy section 4 topics, 256 generated quiz variants and 24 orig
 ## V4 RC3 — Funksiyalar
 
 Adds 11 topics from Academy section 5, 352 generated quiz variants and 33 coding tasks (99 cases), total 1,504 questions and 97 problems. Judge supports bounded user functions, positional and keyword/default arguments, *args/**kwargs, lexical frames, global/nonlocal, lambda, recursion (32 active function calls), lazy yield generators and single-clause generator expressions, and user-function decorators. The subset is intentionally not full Python; annotations, arbitrary imports, classes, yield from, send, and arbitrary execution are unsupported. Existing execution limits remain. Each new reference solution and quiz fixture is checked in CI. Existing UI and curriculum retained.
+
+## V4 RC4 — Maʼlumotlar tuzilmalari
+
+Adds all 14 Academy section 6 topics, 448 generated quiz variants and 42 coding tasks (126 cases), totaling 1,952 questions, 139 coding tasks and 59 topics. Collection support uses explicit AST handlers and allowlisted native collection operations: list/tuple/set/dict, indexing, comprehensions, Counter/defaultdict, typed array, deque, map/filter, sorted(key), unpacking. Only named safe imports from collections and array are available; no general imports or arbitrary execution. Existing budgets and process limits remain. All question outputs and problem reference solutions require CI verification. Some full Python semantics are intentionally unsupported. Previous dashboard and curriculum preserved.

@@ -2,6 +2,11 @@
 Never compiles or executes submitted Python; evaluates explicitly allowed AST nodes.
 """
 import ast,json,sys,operator as op,math,io,tokenize,inspect
+from collections import Counter,defaultdict,deque
+from array import array
+COLLECTIONS=(list,tuple,dict,set,Counter,defaultdict,deque,array)
+FACTORIES={'collections':{'Counter':Counter,'defaultdict':defaultdict,'deque':deque},'array':{'array':array}}
+COL_METHODS={list:set('append extend insert remove pop clear index count sort reverse copy'.split()),tuple:{'count','index'},dict:set('get keys values items update pop popitem clear copy setdefault'.split()),set:set('add remove discard pop clear copy union intersection difference symmetric_difference issubset issuperset isdisjoint update'.split()),Counter:set('get keys values items update most_common elements total'.split()),defaultdict:set('get keys values items update pop clear setdefault'.split()),deque:set('append appendleft pop popleft clear extend extendleft rotate reverse count index'.split()),array:set('append extend insert remove pop count index reverse tolist'.split())}
 B={ast.Add:op.add,ast.Sub:op.sub,ast.Mult:op.mul,ast.Div:op.truediv,ast.FloorDiv:op.floordiv,ast.Mod:op.mod,ast.Pow:op.pow,ast.BitAnd:op.and_,ast.BitOr:op.or_,ast.BitXor:op.xor,ast.LShift:op.lshift,ast.RShift:op.rshift}
 C={ast.Eq:op.eq,ast.NotEq:op.ne,ast.Lt:op.lt,ast.LtE:op.le,ast.Gt:op.gt,ast.GtE:op.ge,ast.In:lambda a,b:a in b,ast.NotIn:lambda a,b:a not in b,ast.Is:op.is_,ast.IsNot:op.is_not}
 BUILT={f.__name__:f for f in (int,float,str,bool,abs,len,min,max,round,pow,divmod,ord,chr,type,sum,complex)}
@@ -31,7 +36,7 @@ class Runner:
  def __init__(self,inp): self.root=Frame();self.frame=self.root;self.call_depth=0;self.lines=iter(inp.splitlines());self.out='';self.steps=0;self.loop_depth=0
  def guard(self,v):
   if type(v) is int and v.bit_length()>4096:raise Invalid('Son juda katta')
-  if isinstance(v,(str,list,tuple,dict)) and len(v)>8192:raise Invalid('Qiymat juda katta')
+  if isinstance(v,(str,)+COLLECTIONS) and len(v)>8192:raise Invalid('Qiymat juda katta')
   return v
  def calc(self,o,a,b):
   if isinstance(o,(ast.LShift,ast.RShift)) and (type(a) is not int or type(b) is not int or b<0 or b>4096 or (isinstance(o,ast.LShift) and a.bit_length()+b>4096)):raise Invalid('Bit siljitish chegarasi')
@@ -45,7 +50,7 @@ class Runner:
   if self.steps>12000:raise Invalid('Amallar chegarasi')
  def iterable(self,v):
   if type(v) is UserGenerator:return v
-  if type(v) not in (str,list,tuple,range,dict):raise Invalid('Iterable qo‘llanmaydi')
+  if type(v) not in (str,range)+COLLECTIONS:raise Invalid('Iterable qo‘llanmaydi')
   if len(v)>1000:raise Invalid('Iterable chegarasi')
   return v
  def sequence(self,v):
@@ -71,7 +76,8 @@ class Runner:
    if name in f.values:return f.values[name]
    if name in f.local:raise Invalid('Mahalliy nomga qiymat berilmagan: '+name)
    f=f.parent
-  if name in ('int','float','str','bool','complex'):return BUILT[name]
+  if name in ('int','float','str','bool','complex','abs'):return BUILT[name]
+  if name in ('list','tuple','dict','set'):return {'list':list,'tuple':tuple,'dict':dict,'set':set}[name]
   raise Invalid('Noma’lum nom: '+name)
  def defined(self,name):
   try:return self.lookup(name)
@@ -128,9 +134,39 @@ class Runner:
   if isinstance(n,ast.Lambda):return self.function(n)
   if isinstance(n,ast.GeneratorExp):return self.genexpr(n)
   if isinstance(n,ast.Dict):
-   if any(k is None for k in n.keys):raise Invalid('Lug‘at yoyish qo‘llanmaydi')
-   return self.guard({e(k):e(v) for k,v in zip(n.keys,n.values)})
-  if isinstance(n,(ast.List,ast.Tuple)):return self.guard((list if isinstance(n,ast.List) else tuple)(e(x) for x in n.elts))
+   d={}
+   for k,v in zip(n.keys,n.values):
+    if k is None:
+     src=e(v)
+     if type(src) not in (dict,Counter,defaultdict):raise Invalid('** uchun lug‘at kerak')
+     d.update(src)
+    else:d[e(k)]=e(v)
+    self.guard(d)
+   return d
+  if isinstance(n,ast.Set):return self.guard(set(e(x) for x in n.elts))
+  if isinstance(n,(ast.ListComp,ast.SetComp,ast.DictComp)):
+   old=self.frame;self.frame=Frame(old);result={} if isinstance(n,ast.DictComp) else set() if isinstance(n,ast.SetComp) else []
+   def visit(i):
+    self.tick()
+    if i==len(n.generators):
+     if isinstance(n,ast.DictComp):result[e(n.key)]=e(n.value)
+     elif isinstance(n,ast.SetComp):result.add(e(n.elt))
+     else:result.append(e(n.elt))
+     self.guard(result);return
+    g=n.generators[i]
+    if g.is_async:raise Invalid('Async qo‘llanmaydi')
+    for value in self.iterable(e(g.iter)):
+     self.tick();self.assign(g.target,value)
+     if all(e(c) for c in g.ifs):visit(i+1)
+   try:visit(0);return result
+   finally:self.frame=old
+  if isinstance(n,(ast.List,ast.Tuple)):
+   items=[]
+   for x in n.elts:
+    if isinstance(x,ast.Starred):items.extend(self.sequence(e(x.value)))
+    else:items.append(e(x))
+    self.guard(items)
+   return items if isinstance(n,ast.List) else tuple(items)
   if isinstance(n,ast.BinOp):return self.calc(n.op,e(n.left),e(n.right))
   if isinstance(n,ast.UnaryOp):return {ast.UAdd:op.pos,ast.USub:op.neg,ast.Not:op.not_,ast.Invert:op.invert}[type(n.op)](e(n.operand))
   if isinstance(n,ast.IfExp):return e(n.body) if e(n.test) else e(n.orelse)
@@ -150,7 +186,7 @@ class Runner:
   if isinstance(n,ast.Slice):return slice(*(e(x) if x is not None else None for x in (n.lower,n.upper,n.step)))
   if isinstance(n,ast.Subscript):
    a=e(n.value)
-   if type(a) not in (str,list,tuple,dict,range):raise Invalid('Indeks faqat satr yoki ketma-ketlik uchun')
+   if type(a) not in (str,list,tuple,dict,range,Counter,defaultdict,deque,array):raise Invalid('Indeks faqat satr yoki ketma-ketlik uchun')
    return self.guard(a[e(n.slice)])
   if isinstance(n,ast.JoinedStr):return self.guard(''.join(str(e(x)) for x in n.values))
   if isinstance(n,ast.FormattedValue):
@@ -172,7 +208,7 @@ class Runner:
     if len(args)>1000:raise Invalid('Argumentlar chegarasi')
    for k in n.keywords:
     vals=e(k.value)
-    pairs=vals.items() if k.arg is None and type(vals) is dict else [(k.arg,vals)]
+    pairs=vals.items() if k.arg is None and type(vals) in (dict,Counter,defaultdict) else [(k.arg,vals)]
     for key,value in pairs:
      if type(key) is not str or key in kw:raise Invalid('Kalitli argument xatosi')
      kw[key]=value
@@ -182,6 +218,29 @@ class Runner:
     name=n.func.id
     fn=self.defined(name)
     if type(fn) is UserFunction:return self.invoke(fn,args,kw)
+    if fn in (Counter,defaultdict,deque,array) and any(fn is v for m in FACTORIES.values() for v in m.values()):
+     if fn is array:
+      if kw or not 1<=len(args)<=2 or args[0] not in ('b','B','h','H','i','I','l','L','q','Q','f','d'):raise Invalid('array tur kodi')
+      return self.guard(array(args[0],self.sequence(args[1]) if len(args)==2 else []))
+     if fn is defaultdict:
+      if kw or not 1<=len(args)<=2 or args[0] not in (int,list,set,dict,None):raise Invalid('defaultdict factory')
+      return self.guard(defaultdict(args[0],self.sequence(args[1]) if len(args)==2 else {}))
+     if kw or len(args)>1:raise Invalid('Collection argumentlari')
+     return self.guard(fn(self.sequence(args[0]) if args else []))
+    if name in ('map','filter'):
+     if kw or len(args)!=2:raise Invalid('map/filter argumentlari')
+     f,source=args;source=self.iterable(source)
+     def apply(v):
+      if type(f) is UserFunction:return self.invoke(f,[v],{})
+      if f in (int,float,str,bool,abs):return self.guard(f(v))
+      if f is None and name=='filter':return v
+      raise Invalid('map/filter funksiyasi')
+     def generate():
+      for v in source:
+       self.tick();result=apply(v)
+       if name=='map':yield result
+       elif result:yield v
+     return UserGenerator(self,generate(),self.frame)
     if name=='next':
      if kw or not 1<=len(args)<=2 or type(args[0]) is not UserGenerator:raise Invalid('next argumentlari')
      try:return next(args[0])
@@ -209,26 +268,62 @@ class Runner:
      if kw or len(args)>4:raise Invalid('zip argumentlari')
      return self.guard(list(zip(*(self.sequence(a) for a in args))))
     if name=='sorted':
-     if len(args)!=1 or set(kw)-{'reverse'} or ('reverse' in kw and type(kw['reverse']) is not bool):raise Invalid('sorted argumentlari')
-     return self.guard(sorted(self.sequence(args[0]),**kw))
-    if name in ('list','tuple'):
-     if kw or len(args)>1:raise Invalid('Iterable argumentlari')
-     return self.guard((list if name=='list' else tuple)(self.sequence(args[0]) if args else ()))
+     if len(args)!=1 or set(kw)-{'reverse','key'} or ('reverse' in kw and type(kw['reverse']) is not bool):raise Invalid('sorted argumentlari')
+     return self.guard(sorted(self.sequence(args[0]),**self.sort_kw(kw)))
+    if name in ('list','tuple','set','dict'):
+     if len(args)>1 or (kw and name!='dict'):raise Invalid('Iterable argumentlari')
+     typ={'list':list,'tuple':tuple,'set':set,'dict':dict}[name]
+     return self.guard(typ(self.sequence(args[0]) if args else (),**kw))
     if name in ('sum','min','max') and args and type(args[0]) is UserGenerator:args[0]=self.sequence(args[0])
     if name in BUILT:return self.guard(BUILT[name](*args,**kw))
    if isinstance(n.func,ast.Attribute):
     attr=n.func.attr
     if isinstance(n.func.value,ast.Name) and n.func.value.id=='math' and self.defined('math')=='math' and attr in MATH and callable(MATH[attr]):return self.guard(MATH[attr](*args,**kw))
     v=e(n.func.value)
+    if type(v) in COL_METHODS and attr in COL_METHODS[type(v)]:
+     if attr in ('extend','extendleft','update','union','intersection','difference','symmetric_difference') and args:args=[self.sequence(x) for x in args]
+     if attr=='sort':kw=self.sort_kw(kw)
+     if attr=='rotate' and args and (type(args[0]) is not int or abs(args[0])>100000):raise Invalid('rotate chegarasi')
+     if attr=='elements':
+      if args or kw or sum(max(0,x) for x in v.values())>1000:raise Invalid('Counter elements chegarasi')
+      return list(v.elements())
+     result=getattr(v,attr)(*args,**kw)
+     self.guard(v)
+     if attr in ('keys','values','items'):return self.guard(list(result))
+     return self.guard(result)
     if type(v) is str and attr in METHODS:
      if attr=='replace' and len(args)>=2 and len(v)*max(1,len(args[1]))>200000:raise Invalid('Almashtirish chegarasi')
      return self.guard(getattr(v,attr)(*args,**kw))
    raise Invalid('Funksiya ruxsat etilmagan')
   raise Invalid('Qo‘llanmaydigan ifoda: '+type(n).__name__)
+ def sort_kw(self,kw):
+  if set(kw)-{'key','reverse'} or ('reverse' in kw and type(kw['reverse']) is not bool):raise Invalid('sort argumentlari')
+  result=dict(kw);key=result.get('key')
+  if key is not None:
+   if type(key) is UserFunction:result['key']=lambda x:self.invoke(key,[x],{})
+   elif key not in (int,float,str,bool,abs):raise Invalid('sort key funksiyasi')
+  return result
  def assign(self,t,v):
   if isinstance(t,ast.Name) and not t.id.startswith('_'):self.target_frame(t.id).values[t.id]=self.guard(v)
-  elif isinstance(t,(ast.Tuple,ast.List)) and len(t.elts)==len(v):
-   for a,b in zip(t.elts,v):self.assign(a,b)
+  elif isinstance(t,(ast.Tuple,ast.List)):
+   values=list(self.sequence(v));stars=[i for i,x in enumerate(t.elts) if isinstance(x,ast.Starred)]
+   if not stars:
+    if len(t.elts)!=len(values):raise Invalid('Unpacking uzunligi')
+    for a,b in zip(t.elts,values):self.assign(a,b)
+   elif len(stars)==1 and len(values)>=len(t.elts)-1:
+    k=stars[0];tail=len(t.elts)-k-1
+    for a,b in zip(t.elts[:k],values[:k]):self.assign(a,b)
+    self.assign(t.elts[k].value,values[k:len(values)-tail])
+    if tail:
+     for a,b in zip(t.elts[k+1:],values[-tail:]):self.assign(a,b)
+   else:raise Invalid('Unpacking shakli')
+  elif isinstance(t,ast.Subscript):
+   obj=self.expr(t.value);key=self.expr(t.slice)
+   if type(obj) not in (list,dict,Counter,defaultdict,array,deque):raise Invalid('O‘zgarmas qiymat')
+   if isinstance(key,slice):
+    if type(obj) is not list:raise Invalid('Slice assignment faqat list')
+    v=list(self.sequence(v))
+   obj[key]=v;self.guard(obj)
   else:raise Invalid('Qiymat berish shakli qo‘llanmaydi')
  def match(self,p,v):
   self.tick()
@@ -245,7 +340,7 @@ class Runner:
    if isinstance(n,ast.Assign):
     v=self.expr(n.value)
     for t in n.targets:self.assign(t,v)
-   elif isinstance(n,ast.AugAssign) and isinstance(n.target,ast.Name):self.assign(n.target,self.calc(n.op,self.expr(n.target),self.expr(n.value)))
+   elif isinstance(n,ast.AugAssign) and isinstance(n.target,(ast.Name,ast.Subscript)):self.assign(n.target,self.calc(n.op,self.expr(n.target),self.expr(n.value)))
    elif isinstance(n,ast.Expr) and isinstance(n.value,ast.Yield):yield self.expr(n.value.value) if n.value.value else None
    elif isinstance(n,ast.Expr):self.expr(n.value)
    elif isinstance(n,ast.FunctionDef):
@@ -257,6 +352,10 @@ class Runner:
     raise Returned(self.expr(n.value) if n.value else None)
    elif isinstance(n,(ast.Global,ast.Nonlocal)):pass
    elif isinstance(n,ast.Import) and len(n.names)==1 and n.names[0].name=='math' and n.names[0].asname is None:self.target_frame('math').values['math']='math'
+   elif isinstance(n,ast.ImportFrom) and n.level==0 and n.module in FACTORIES:
+    for x in n.names:
+     if x.name not in FACTORIES[n.module]:raise Invalid('Import ruxsat etilmagan')
+     self.assign(ast.Name(id=x.asname or x.name),FACTORIES[n.module][x.name])
    elif isinstance(n,ast.Pass):pass
    elif isinstance(n,ast.If):yield from self.flow(n.body if self.expr(n.test) else n.orelse)
    elif isinstance(n,ast.Match):

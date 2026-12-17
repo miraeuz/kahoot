@@ -48,6 +48,7 @@ jobs:
           python tests/test_operator_bank.py
           python tests/test_control_flow_bank.py
           python tests/test_functions_bank.py
+          python tests/test_data_structures_bank.py
       - name: Install browser audit tools
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
