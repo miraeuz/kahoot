@@ -164,3 +164,7 @@ Host-led classroom game inspired by Baamboozle: 2–8 teams, 8/16/24/32 numbered
 ## V4.2 — Reference design phase 1 (landing)
 
 Rebuilds the landing page around the published Universe reference: lowercase mirae arena headline, separate rotating Three.js wordmark, orbital decorations, real character assets, primary join/admin actions, feature strip, avatar showcase and functional in-page navigation. Uses original CSS artwork, not a flattened screenshot; Uzbek UI and six-digit PIN semantics remain. Student registration and Host Studio reference redesign are subsequent phases.
+
+## Reference design phase 2 — Student registration
+
+Large right-side desktop registration overlay with the original landing visible alongside it; stacked mobile dialog, progress indicator, two-column student name and room PIN, searchable ten-collection avatar chooser, and explicit back/submit actions. Existing six-digit PIN and optional avatar rules are unchanged. Native form validation, focus trap, inert background, Escape and remembered avatar selection are retained. No account is created before joining a room.
