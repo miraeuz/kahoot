@@ -86,8 +86,8 @@ class App extends React.Component {
  function changeAvatarEdit(key,value){set('avatarEdit',prev=>({...prev,[key]:value}))}
  async function imagePixels(file){
  if(!file||!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>5*1024*1024)throw Error('PNG, JPG yoki WebP (5 MB gacha) tanlang.');
- const url=URL.createObjectURL(file);
- try{const im=new Image();await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=()=>reject(Error('Rasm ochilmadi'));im.src=url});if(!im.naturalWidth||!im.naturalHeight||im.naturalWidth*im.naturalHeight>24000000)throw Error('Rasm juda katta');const canvas=document.createElement('canvas');canvas.width=canvas.height=96;const ctx=canvas.getContext('2d');ctx.fillStyle='#f7f3ff';ctx.fillRect(0,0,96,96);const scale=Math.min(96/im.naturalWidth,96/im.naturalHeight),w=im.naturalWidth*scale,h=im.naturalHeight*scale;ctx.drawImage(im,(96-w)/2,(96-h)/2,w,h);const rgba=ctx.getImageData(0,0,96,96).data;let raw='';for(let i=0;i<rgba.length;i+=4)raw+=String.fromCharCode(rgba[i],rgba[i+1],rgba[i+2]);return btoa(raw)}finally{URL.revokeObjectURL(url)}
+ const im=await createImageBitmap(file);
+ try{if(!im.width||!im.height||im.width*im.height>24000000)throw Error('Rasm juda katta');const canvas=document.createElement('canvas');canvas.width=canvas.height=96;const ctx=canvas.getContext('2d');ctx.fillStyle='#f7f3ff';ctx.fillRect(0,0,96,96);const scale=Math.min(96/im.width,96/im.height),w=im.width*scale,h=im.height*scale;ctx.drawImage(im,(96-w)/2,(96-h)/2,w,h);const rgba=ctx.getImageData(0,0,96,96).data;let raw='';for(let i=0;i<rgba.length;i+=4)raw+=String.fromCharCode(rgba[i],rgba[i+1],rgba[i+2]);return btoa(raw)}finally{im.close()}
  }
  async function saveAvatarEdit(e){
  e.preventDefault();if(component.avatarSaving||!avatarEdit)return;component.avatarSaving=true;set('avatarEditBusy',true);set('avatarEditError','');
