@@ -160,3 +160,7 @@ Curriculum release scope is now complete at sections 2–13: 12 sections, 130 to
 ## V4.2 RC1 — Team Arena
 
 Host-led classroom game inspired by Baamboozle: 2–8 teams, 8/16/24/32 numbered tiles, selected curriculum sections, answer reveal, manual correct/incorrect adjudication, optional power tiles, revision-checked server state, resume and tied winners. Team play is projected from the host computer, not a second student PIN room. Existing multiplayer rooms and judge remain separate. The same existing state file stores the team game; persistence across infrastructure resets depends on the hosting volume. No answer-bank access for guest or student tokens.
+
+## V4.2 — Reference design phase 1 (landing)
+
+Rebuilds the landing page around the published Universe reference: lowercase mirae arena headline, separate rotating Three.js wordmark, orbital decorations, real character assets, primary join/admin actions, feature strip, avatar showcase and functional in-page navigation. Uses original CSS artwork, not a flattened screenshot; Uzbek UI and six-digit PIN semantics remain. Student registration and Host Studio reference redesign are subsequent phases.
