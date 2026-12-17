@@ -175,3 +175,6 @@ Adds locally served, optimized WebP galaxy art (1439×810, 109,554 bytes) to the
 
 ## Phase 04 — Reference Host Studio dashboard
 Real metrics, saved history activity graph (30 stored rooms maximum), curriculum availability, live room controls, search and avatar gallery. No synthetic analytics. Avatar upload and collection editing remain future work.
+
+## Phase 05 — Avatar management
+202 immutable bundled avatars, up to 12 additional collections and 40 custom avatars. Host-only upload, rename and deletion; raster normalized to 96 × 96 PNG; public catalog contains metadata only. State-file storage may reset on Render free instances.
