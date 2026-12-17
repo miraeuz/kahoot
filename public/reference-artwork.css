@@ -1,0 +1,12 @@
+/* Local illustration, distinct from functional components. */
+.reference-hero{background-image:linear-gradient(90deg,#0c1231ed 0%,#0e1433bd 35%,#10153122 72%),url('/artwork/mirae-galaxy.webp');background-size:cover;background-position:center;isolation:isolate}
+.reference-scene{background:radial-gradient(ellipse at 45% 20%,#4c388b26,transparent 65%)}
+.reference-scene .reference-planet,.reference-scene .reference-stars,.reference-scene .reference-horizon{display:none}
+.reference-character.universe-avatar{border-color:#b2abff90;box-shadow:0 .4rem 1.2rem #100c35a1,0 0 1rem #ab7bf866}
+.reference-hero .reference-copy h1{filter:drop-shadow(0 .12rem .65rem #ac87e34d)}
+.reference-hero .reference-actions .portal-join{box-shadow:0 0 1.2rem #e589f978,inset 0 0 .5rem #f1bdff66}
+.registration-header{background-image:linear-gradient(90deg,var(--panel) 18%,color-mix(in srgb,var(--panel) 95%,transparent) 53%,transparent 140%),url('/artwork/mirae-galaxy.webp');background-size:cover;background-position:right 63%}
+.universe-dialog.reference-registration{box-shadow:-.16rem -.13rem .7rem #a775ef66,.15rem .12rem .9rem #5ce3ff50,0 1.5rem 5rem #0007}
+html[data-theme=light] .reference-hero{background-image:linear-gradient(90deg,#121b3aee,#142345b8 42%,#192a4d30 80%),url('/artwork/mirae-galaxy.webp');background-size:cover;background-position:center}
+@media(min-width:75rem) and (min-height:42rem){.registration-open .reference-hero{background-image:linear-gradient(90deg,#0b1032db,#10153174 47%,transparent 85%),url('/artwork/mirae-galaxy.webp');background-position:62% center;background-size:auto 100%}}
+@media(max-width:50rem){.reference-hero,.registration-open .reference-hero,html[data-theme=light] .reference-hero{background-image:linear-gradient(180deg,#0d1330 0%,#101531da 38%,#1015311a 69%),url('/artwork/mirae-galaxy.webp');background-size:auto 100%;background-position:63% center}}
