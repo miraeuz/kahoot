@@ -144,3 +144,7 @@ html[data-theme=light] .studio-view .ambient-field{opacity:.025}
 @media(max-width:65rem){.universe-dashboard .dashmetrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:55rem){.portal-art{height:12rem}}
 @media(max-width:42rem){.student-join-dialog .entry-modal-body{grid-template-columns:minmax(0,1fr)}.avatar-grid{max-height:15rem}.rc2-avatar-tabs button{font-size:.72rem;min-height:2.3rem}.rc2-collection-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.rc2-admin-avatar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.rc2-avatar-card{padding:.45rem}.mirae-word-fallback{font-size:4rem}}
+
+/* Keep mode-card artwork in its own visual lane, including narrow screens. */
+@media(max-width:55rem){.universe-welcome .mode{padding-right:7.5rem}.universe-welcome .modeart{width:6.4rem;right:.5rem}}
+@media(max-width:38rem){.universe-welcome .mode{padding-right:5.5rem}.universe-welcome .modeart{width:4.7rem;right:.4rem}.universe-welcome .modefacts{flex-wrap:wrap}}
