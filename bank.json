@@ -725,6 +725,60 @@
       "title": "NumPy asoslari",
       "source": "12.10",
       "sectionId": 12
+    },
+    {
+      "id": 122,
+      "title": "Django bilan tanishuv: birinchi loyiha",
+      "source": "13.1",
+      "sectionId": 13
+    },
+    {
+      "id": 123,
+      "title": "View'lar: soʻrov va javob",
+      "source": "13.2",
+      "sectionId": 13
+    },
+    {
+      "id": 124,
+      "title": "Modellar va migratsiyalar",
+      "source": "13.3",
+      "sectionId": 13
+    },
+    {
+      "id": 125,
+      "title": "Admin panel va uni sozlash",
+      "source": "13.4",
+      "sectionId": 13
+    },
+    {
+      "id": 126,
+      "title": "ORM: maʼlumotlar bazasi API",
+      "source": "13.5",
+      "sectionId": 13
+    },
+    {
+      "id": 127,
+      "title": "Shablonlar, Bootstrap va umumiy layout",
+      "source": "13.6",
+      "sectionId": 13
+    },
+    {
+      "id": 128,
+      "title": "URL parametrlari, 404 va bosh sahifa",
+      "source": "13.7",
+      "sectionId": 13
+    },
+    {
+      "id": 129,
+      "title": "Django bilan API yaratish",
+      "source": "13.8",
+      "sectionId": 13
+    },
+    {
+      "id": 130,
+      "title": "Deployga tayyorlash va joylash",
+      "source": "13.9",
+      "sectionId": 13
     }
   ],
   "questions": [
@@ -74947,6 +75001,5406 @@
       "options": [],
       "answer": "min",
       "why": "Yetishmayotgan qism: min"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C1-tf",
+      "kind": "tf",
+      "prompt": "Model — maʼlumotlar tuzilmasi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Model: maʼlumotlar tuzilmasi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "Model: maʼlumotlar tuzilmasi",
+        "Model: soʻrovni qayta ishlash",
+        "View: soʻrovni qayta ishlash",
+        "View: maʼlumotlar tuzilmasi"
+      ],
+      "answer": [
+        "Model: maʼlumotlar tuzilmasi",
+        "View: soʻrovni qayta ishlash"
+      ],
+      "why": "Model: maʼlumotlar tuzilmasi; View: soʻrovni qayta ishlash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K1",
+      "seconds": 35,
+      "id": "S13-T1-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('blog.apps.BlogConfig'.split('.')[0])",
+      "options": [],
+      "answer": "blog",
+      "why": "Natija: blog"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K1",
+      "seconds": 35,
+      "id": "S13-T1-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: blog",
+      "code": "print('blog.apps.BlogConfig'.___('.')[0])",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C2-tf",
+      "kind": "tf",
+      "prompt": "View — HTML koʻrinishini yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "View: soʻrovni qayta ishlash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "View: soʻrovni qayta ishlash",
+        "View: HTML koʻrinishini yasash",
+        "Template: HTML koʻrinishini yasash",
+        "Template: soʻrovni qayta ishlash"
+      ],
+      "answer": [
+        "View: soʻrovni qayta ishlash",
+        "Template: HTML koʻrinishini yasash"
+      ],
+      "why": "View: soʻrovni qayta ishlash; Template: HTML koʻrinishini yasash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K2",
+      "seconds": 35,
+      "id": "S13-T1-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('django' in ['django.contrib.admin','blog'])",
+      "options": [],
+      "answer": "False",
+      "why": "Natija: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K2",
+      "seconds": 35,
+      "id": "S13-T1-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: False",
+      "code": "print('django' ___ ['django.contrib.admin','blog'])",
+      "options": [],
+      "answer": "in",
+      "why": "Yetishmayotgan qism: in"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C3-tf",
+      "kind": "tf",
+      "prompt": "Template — HTML koʻrinishini yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Template: HTML koʻrinishini yasash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "easy",
+      "family": "S13-T1-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "Template: HTML koʻrinishini yasash",
+        "Template: yangi loyiha yaratish",
+        "startproject: yangi loyiha yaratish",
+        "startproject: HTML koʻrinishini yasash"
+      ],
+      "answer": [
+        "Template: HTML koʻrinishini yasash",
+        "startproject: yangi loyiha yaratish"
+      ],
+      "why": "Template: HTML koʻrinishini yasash; startproject: yangi loyiha yaratish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K3",
+      "seconds": 35,
+      "id": "S13-T1-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "a=['admin','auth']\na.append('blog')\nprint(len(a),a[-1])",
+      "options": [],
+      "answer": "3 blog",
+      "why": "Natija: 3 blog"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T1-K3",
+      "seconds": 35,
+      "id": "S13-T1-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 3 blog",
+      "code": "a=['admin','auth']\na.___('blog')\nprint(len(a),a[-1])",
+      "options": [],
+      "answer": "append",
+      "why": "Yetishmayotgan qism: append"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C4-tf",
+      "kind": "tf",
+      "prompt": "startproject — yangi ilova yaratish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "startproject: yangi loyiha yaratish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "startproject: yangi loyiha yaratish",
+        "startproject: yangi ilova yaratish",
+        "startapp: yangi ilova yaratish",
+        "startapp: yangi loyiha yaratish"
+      ],
+      "answer": [
+        "startproject: yangi loyiha yaratish",
+        "startapp: yangi ilova yaratish"
+      ],
+      "why": "startproject: yangi loyiha yaratish; startapp: yangi ilova yaratish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K4",
+      "seconds": 35,
+      "id": "S13-T1-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(int('127.0.0.1:8000'.split(':')[1])+1)",
+      "options": [],
+      "answer": "8001",
+      "why": "Natija: 8001"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K4",
+      "seconds": 35,
+      "id": "S13-T1-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 8001",
+      "code": "print(int('127.0.0.1:8000'.split(':')[1])+___)",
+      "options": [],
+      "answer": "1",
+      "why": "Yetishmayotgan qism: 1"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C5-tf",
+      "kind": "tf",
+      "prompt": "startapp — yangi ilova yaratish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "startapp: yangi ilova yaratish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "startapp: yangi ilova yaratish",
+        "startapp: lokal ishlab chiqish serveri",
+        "runserver: lokal ishlab chiqish serveri",
+        "runserver: yangi ilova yaratish"
+      ],
+      "answer": [
+        "startapp: yangi ilova yaratish",
+        "runserver: lokal ishlab chiqish serveri"
+      ],
+      "why": "startapp: yangi ilova yaratish; runserver: lokal ishlab chiqish serveri"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K5",
+      "seconds": 35,
+      "id": "S13-T1-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('models.py'.endswith('.py'))",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K5",
+      "seconds": 35,
+      "id": "S13-T1-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('models.py'.___('.py'))",
+      "options": [],
+      "answer": "endswith",
+      "why": "Yetishmayotgan qism: endswith"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C6-tf",
+      "kind": "tf",
+      "prompt": "runserver — faol ilovalar roʻyxati. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "runserver: lokal ishlab chiqish serveri."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "medium",
+      "family": "S13-T1-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "runserver: lokal ishlab chiqish serveri",
+        "runserver: faol ilovalar roʻyxati",
+        "INSTALLED_APPS: faol ilovalar roʻyxati",
+        "INSTALLED_APPS: lokal ishlab chiqish serveri"
+      ],
+      "answer": [
+        "runserver: lokal ishlab chiqish serveri",
+        "INSTALLED_APPS: faol ilovalar roʻyxati"
+      ],
+      "why": "runserver: lokal ishlab chiqish serveri; INSTALLED_APPS: faol ilovalar roʻyxati"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K6",
+      "seconds": 35,
+      "id": "S13-T1-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('blog'.title()+'Config')",
+      "options": [],
+      "answer": "BlogConfig",
+      "why": "Natija: BlogConfig"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T1-K6",
+      "seconds": 35,
+      "id": "S13-T1-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: BlogConfig",
+      "code": "print('blog'.___()+'Config')",
+      "options": [],
+      "answer": "title",
+      "why": "Yetishmayotgan qism: title"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "hard",
+      "family": "S13-T1-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C7-tf",
+      "kind": "tf",
+      "prompt": "INSTALLED_APPS — faol ilovalar roʻyxati. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "INSTALLED_APPS: faol ilovalar roʻyxati."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "hard",
+      "family": "S13-T1-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "INSTALLED_APPS: faol ilovalar roʻyxati",
+        "INSTALLED_APPS: URL yoʻnalishlari",
+        "urls.py: URL yoʻnalishlari",
+        "urls.py: faol ilovalar roʻyxati"
+      ],
+      "answer": [
+        "INSTALLED_APPS: faol ilovalar roʻyxati",
+        "urls.py: URL yoʻnalishlari"
+      ],
+      "why": "INSTALLED_APPS: faol ilovalar roʻyxati; urls.py: URL yoʻnalishlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T1-K7",
+      "seconds": 35,
+      "id": "S13-T1-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('/'.join(['blog','views.py']))",
+      "options": [],
+      "answer": "blog/views.py",
+      "why": "Natija: blog/views.py"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T1-K7",
+      "seconds": 35,
+      "id": "S13-T1-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: blog/views.py",
+      "code": "print('/'.join(['blog',___]))",
+      "options": [],
+      "answer": "'views.py'",
+      "why": "Yetishmayotgan qism: 'views.py'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "hard",
+      "family": "S13-T1-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C8-tf",
+      "kind": "tf",
+      "prompt": "urls.py — maʼlumotlar tuzilmasi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "urls.py: URL yoʻnalishlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.1",
+      "difficulty": "hard",
+      "family": "S13-T1-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T1-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "urls.py: URL yoʻnalishlari",
+        "urls.py: maʼlumotlar tuzilmasi",
+        "Model: maʼlumotlar tuzilmasi",
+        "Model: URL yoʻnalishlari"
+      ],
+      "answer": [
+        "urls.py: URL yoʻnalishlari",
+        "Model: maʼlumotlar tuzilmasi"
+      ],
+      "why": "urls.py: URL yoʻnalishlari; Model: maʼlumotlar tuzilmasi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T1-K8",
+      "seconds": 35,
+      "id": "S13-T1-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print({'model':'models.py' }.get('view','yoq'))",
+      "options": [],
+      "answer": "yoq",
+      "why": "Natija: yoq"
+    },
+    {
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T1-K8",
+      "seconds": 35,
+      "id": "S13-T1-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: yoq",
+      "code": "print({'model':'models.py' }.___('view','yoq'))",
+      "options": [],
+      "answer": "get",
+      "why": "Yetishmayotgan qism: get"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C1-tf",
+      "kind": "tf",
+      "prompt": "HttpRequest — HTTP javob obyekti. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "HttpRequest: kiruvchi soʻrov obyekti."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "HttpRequest: kiruvchi soʻrov obyekti",
+        "HttpRequest: HTTP javob obyekti",
+        "HttpResponse: HTTP javob obyekti",
+        "HttpResponse: kiruvchi soʻrov obyekti"
+      ],
+      "answer": [
+        "HttpRequest: kiruvchi soʻrov obyekti",
+        "HttpResponse: HTTP javob obyekti"
+      ],
+      "why": "HttpRequest: kiruvchi soʻrov obyekti; HttpResponse: HTTP javob obyekti"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K1",
+      "seconds": 35,
+      "id": "S13-T2-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print({'sahifa':'2'}.get('sahifa','1')+'0')",
+      "options": [],
+      "answer": "20",
+      "why": "Natija: 20"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K1",
+      "seconds": 35,
+      "id": "S13-T2-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 20",
+      "code": "print({'sahifa':'2'}.___('sahifa','1')+'0')",
+      "options": [],
+      "answer": "get",
+      "why": "Yetishmayotgan qism: get"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C2-tf",
+      "kind": "tf",
+      "prompt": "HttpResponse — HTTP javob obyekti. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "HttpResponse: HTTP javob obyekti."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "HttpResponse: HTTP javob obyekti",
+        "HttpResponse: URL query parametrlari",
+        "request.GET: URL query parametrlari",
+        "request.GET: HTTP javob obyekti"
+      ],
+      "answer": [
+        "HttpResponse: HTTP javob obyekti",
+        "request.GET: URL query parametrlari"
+      ],
+      "why": "HttpResponse: HTTP javob obyekti; request.GET: URL query parametrlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K2",
+      "seconds": 35,
+      "id": "S13-T2-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(int({}.get('sahifa',1))*10)",
+      "options": [],
+      "answer": "10",
+      "why": "Natija: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K2",
+      "seconds": 35,
+      "id": "S13-T2-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 10",
+      "code": "print(int({}.get('sahifa',___))*10)",
+      "options": [],
+      "answer": "1",
+      "why": "Yetishmayotgan qism: 1"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C3-tf",
+      "kind": "tf",
+      "prompt": "request.GET — forma maʼlumotlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "request.GET: URL query parametrlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "easy",
+      "family": "S13-T2-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "request.GET: URL query parametrlari",
+        "request.GET: forma maʼlumotlari",
+        "request.POST: forma maʼlumotlari",
+        "request.POST: URL query parametrlari"
+      ],
+      "answer": [
+        "request.GET: URL query parametrlari",
+        "request.POST: forma maʼlumotlari"
+      ],
+      "why": "request.GET: URL query parametrlari; request.POST: forma maʼlumotlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K3",
+      "seconds": 35,
+      "id": "S13-T2-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('saqlandi' if 'POST'=='POST' else 'forma')",
+      "options": [],
+      "answer": "saqlandi",
+      "why": "Natija: saqlandi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T2-K3",
+      "seconds": 35,
+      "id": "S13-T2-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: saqlandi",
+      "code": "print('saqlandi' if 'POST'==___ else 'forma')",
+      "options": [],
+      "answer": "'POST'",
+      "why": "Yetishmayotgan qism: 'POST'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C4-tf",
+      "kind": "tf",
+      "prompt": "request.POST — forma maʼlumotlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "request.POST: forma maʼlumotlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "request.POST: forma maʼlumotlari",
+        "request.POST: HTTP metodi",
+        "request.method: HTTP metodi",
+        "request.method: forma maʼlumotlari"
+      ],
+      "answer": [
+        "request.POST: forma maʼlumotlari",
+        "request.method: HTTP metodi"
+      ],
+      "why": "request.POST: forma maʼlumotlari; request.method: HTTP metodi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K4",
+      "seconds": 35,
+      "id": "S13-T2-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(405//100)",
+      "options": [],
+      "answer": "4",
+      "why": "Natija: 4"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K4",
+      "seconds": 35,
+      "id": "S13-T2-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 4",
+      "code": "print(405//___)",
+      "options": [],
+      "answer": "100",
+      "why": "Yetishmayotgan qism: 100"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C5-tf",
+      "kind": "tf",
+      "prompt": "request.method — shablon va kontekstdan javob. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "request.method: HTTP metodi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "request.method: HTTP metodi",
+        "request.method: shablon va kontekstdan javob",
+        "render: shablon va kontekstdan javob",
+        "render: HTTP metodi"
+      ],
+      "answer": [
+        "request.method: HTTP metodi",
+        "render: shablon va kontekstdan javob"
+      ],
+      "why": "request.method: HTTP metodi; render: shablon va kontekstdan javob"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K5",
+      "seconds": 35,
+      "id": "S13-T2-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('  madina  '.strip().title())",
+      "options": [],
+      "answer": "Madina",
+      "why": "Natija: Madina"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K5",
+      "seconds": 35,
+      "id": "S13-T2-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: Madina",
+      "code": "print('  madina  '.strip().___())",
+      "options": [],
+      "answer": "title",
+      "why": "Yetishmayotgan qism: title"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C6-tf",
+      "kind": "tf",
+      "prompt": "render — shablon va kontekstdan javob. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "render: shablon va kontekstdan javob."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "medium",
+      "family": "S13-T2-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "render: shablon va kontekstdan javob",
+        "render: boshqa URL ga yoʻnaltirish",
+        "redirect: boshqa URL ga yoʻnaltirish",
+        "redirect: shablon va kontekstdan javob"
+      ],
+      "answer": [
+        "render: shablon va kontekstdan javob",
+        "redirect: boshqa URL ga yoʻnaltirish"
+      ],
+      "why": "render: shablon va kontekstdan javob; redirect: boshqa URL ga yoʻnaltirish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K6",
+      "seconds": 35,
+      "id": "S13-T2-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(max(1,min(10,15)))",
+      "options": [],
+      "answer": "10",
+      "why": "Natija: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T2-K6",
+      "seconds": 35,
+      "id": "S13-T2-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 10",
+      "code": "print(max(1,min(10,___)))",
+      "options": [],
+      "answer": "15",
+      "why": "Yetishmayotgan qism: 15"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "hard",
+      "family": "S13-T2-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C7-tf",
+      "kind": "tf",
+      "prompt": "redirect — HTTP metodi ruxsat etilmagan. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "redirect: boshqa URL ga yoʻnaltirish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "hard",
+      "family": "S13-T2-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "redirect: boshqa URL ga yoʻnaltirish",
+        "redirect: HTTP metodi ruxsat etilmagan",
+        "405: HTTP metodi ruxsat etilmagan",
+        "405: boshqa URL ga yoʻnaltirish"
+      ],
+      "answer": [
+        "redirect: boshqa URL ga yoʻnaltirish",
+        "405: HTTP metodi ruxsat etilmagan"
+      ],
+      "why": "redirect: boshqa URL ga yoʻnaltirish; 405: HTTP metodi ruxsat etilmagan"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T2-K7",
+      "seconds": 35,
+      "id": "S13-T2-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(301 if False else 302)",
+      "options": [],
+      "answer": "302",
+      "why": "Natija: 302"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T2-K7",
+      "seconds": 35,
+      "id": "S13-T2-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 302",
+      "code": "print(301 if ___ else 302)",
+      "options": [],
+      "answer": "False",
+      "why": "Yetishmayotgan qism: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "hard",
+      "family": "S13-T2-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C8-tf",
+      "kind": "tf",
+      "prompt": "405 — HTTP metodi ruxsat etilmagan. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "405: HTTP metodi ruxsat etilmagan."
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.2",
+      "difficulty": "hard",
+      "family": "S13-T2-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T2-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "405: HTTP metodi ruxsat etilmagan",
+        "405: kiruvchi soʻrov obyekti",
+        "HttpRequest: kiruvchi soʻrov obyekti",
+        "HttpRequest: HTTP metodi ruxsat etilmagan"
+      ],
+      "answer": [
+        "405: HTTP metodi ruxsat etilmagan",
+        "HttpRequest: kiruvchi soʻrov obyekti"
+      ],
+      "why": "405: HTTP metodi ruxsat etilmagan; HttpRequest: kiruvchi soʻrov obyekti"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T2-K8",
+      "seconds": 35,
+      "id": "S13-T2-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len([x for x in ['Non','Patir non','Somsa'] if 'non' in x.lower()]))",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T2-K8",
+      "seconds": 35,
+      "id": "S13-T2-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 2",
+      "code": "print(len([x for x in ['Non','Patir non','Somsa'] if 'non' in x.___()]))",
+      "options": [],
+      "answer": "lower",
+      "why": "Yetishmayotgan qism: lower"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C1-tf",
+      "kind": "tf",
+      "prompt": "CharField — uzunligi chegaralangan satr. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "CharField: uzunligi chegaralangan satr."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "CharField: uzunligi chegaralangan satr",
+        "CharField: katta matn maydoni",
+        "TextField: katta matn maydoni",
+        "TextField: uzunligi chegaralangan satr"
+      ],
+      "answer": [
+        "CharField: uzunligi chegaralangan satr",
+        "TextField: katta matn maydoni"
+      ],
+      "why": "CharField: uzunligi chegaralangan satr; TextField: katta matn maydoni"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K1",
+      "seconds": 35,
+      "id": "S13-T3-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('blog'+'_'+ 'Post'.lower())",
+      "options": [],
+      "answer": "blog_post",
+      "why": "Natija: blog_post"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K1",
+      "seconds": 35,
+      "id": "S13-T3-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: blog_post",
+      "code": "print('blog'+'_'+ 'Post'.___())",
+      "options": [],
+      "answer": "lower",
+      "why": "Yetishmayotgan qism: lower"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C2-tf",
+      "kind": "tf",
+      "prompt": "TextField — butun son maydoni. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "TextField: katta matn maydoni."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "TextField: katta matn maydoni",
+        "TextField: butun son maydoni",
+        "IntegerField: butun son maydoni",
+        "IntegerField: katta matn maydoni"
+      ],
+      "answer": [
+        "TextField: katta matn maydoni",
+        "IntegerField: butun son maydoni"
+      ],
+      "why": "TextField: katta matn maydoni; IntegerField: butun son maydoni"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K2",
+      "seconds": 35,
+      "id": "S13-T3-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(sorted(['0001','0003','0002'])[-1])",
+      "options": [],
+      "answer": "0003",
+      "why": "Natija: 0003"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K2",
+      "seconds": 35,
+      "id": "S13-T3-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 0003",
+      "code": "print(___(['0001','0003','0002'])[-1])",
+      "options": [],
+      "answer": "sorted",
+      "why": "Yetishmayotgan qism: sorted"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C3-tf",
+      "kind": "tf",
+      "prompt": "IntegerField — butun son maydoni. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "IntegerField: butun son maydoni."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "easy",
+      "family": "S13-T3-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "IntegerField: butun son maydoni",
+        "IntegerField: mantiqiy maydon",
+        "BooleanField: mantiqiy maydon",
+        "BooleanField: butun son maydoni"
+      ],
+      "answer": [
+        "IntegerField: butun son maydoni",
+        "BooleanField: mantiqiy maydon"
+      ],
+      "why": "IntegerField: butun son maydoni; BooleanField: mantiqiy maydon"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K3",
+      "seconds": 35,
+      "id": "S13-T3-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('0' * (4-len(str(12))) + str(12))",
+      "options": [],
+      "answer": "0012",
+      "why": "Natija: 0012"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T3-K3",
+      "seconds": 35,
+      "id": "S13-T3-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 0012",
+      "code": "print('0' * (4-len(str(12))) + ___(12))",
+      "options": [],
+      "answer": "str",
+      "why": "Yetishmayotgan qism: str"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C4-tf",
+      "kind": "tf",
+      "prompt": "BooleanField — model oʻzgarishidan migratsiya fayli yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "BooleanField: mantiqiy maydon."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "BooleanField: mantiqiy maydon",
+        "BooleanField: model oʻzgarishidan migratsiya fayli yasash",
+        "makemigrations: model oʻzgarishidan migratsiya fayli yasash",
+        "makemigrations: mantiqiy maydon"
+      ],
+      "answer": [
+        "BooleanField: mantiqiy maydon",
+        "makemigrations: model oʻzgarishidan migratsiya fayli yasash"
+      ],
+      "why": "BooleanField: mantiqiy maydon; makemigrations: model oʻzgarishidan migratsiya fayli yasash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K4",
+      "seconds": 35,
+      "id": "S13-T3-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len({'title':'A','price':10}.keys()))",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K4",
+      "seconds": 35,
+      "id": "S13-T3-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 2",
+      "code": "print(len({'title':'A','price':10}.___()))",
+      "options": [],
+      "answer": "keys",
+      "why": "Yetishmayotgan qism: keys"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C5-tf",
+      "kind": "tf",
+      "prompt": "makemigrations — model oʻzgarishidan migratsiya fayli yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "makemigrations: model oʻzgarishidan migratsiya fayli yasash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "makemigrations: model oʻzgarishidan migratsiya fayli yasash",
+        "makemigrations: migratsiyani bazaga qoʻllash",
+        "migrate: migratsiyani bazaga qoʻllash",
+        "migrate: model oʻzgarishidan migratsiya fayli yasash"
+      ],
+      "answer": [
+        "makemigrations: model oʻzgarishidan migratsiya fayli yasash",
+        "migrate: migratsiyani bazaga qoʻllash"
+      ],
+      "why": "makemigrations: model oʻzgarishidan migratsiya fayli yasash; migrate: migratsiyani bazaga qoʻllash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K5",
+      "seconds": 35,
+      "id": "S13-T3-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('NOT NULL' if not False else 'NULL')",
+      "options": [],
+      "answer": "NOT NULL",
+      "why": "Natija: NOT NULL"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K5",
+      "seconds": 35,
+      "id": "S13-T3-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: NOT NULL",
+      "code": "print('NOT NULL' if not ___ else 'NULL')",
+      "options": [],
+      "answer": "False",
+      "why": "Yetishmayotgan qism: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C6-tf",
+      "kind": "tf",
+      "prompt": "migrate — bazada NULL qiymatiga ruxsat. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "migrate: migratsiyani bazaga qoʻllash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "medium",
+      "family": "S13-T3-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "migrate: migratsiyani bazaga qoʻllash",
+        "migrate: bazada NULL qiymatiga ruxsat",
+        "null=True: bazada NULL qiymatiga ruxsat",
+        "null=True: migratsiyani bazaga qoʻllash"
+      ],
+      "answer": [
+        "migrate: migratsiyani bazaga qoʻllash",
+        "null=True: bazada NULL qiymatiga ruxsat"
+      ],
+      "why": "migrate: migratsiyani bazaga qoʻllash; null=True: bazada NULL qiymatiga ruxsat"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K6",
+      "seconds": 35,
+      "id": "S13-T3-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print({'CharField':'varchar'}.get('CharField'))",
+      "options": [],
+      "answer": "varchar",
+      "why": "Natija: varchar"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T3-K6",
+      "seconds": 35,
+      "id": "S13-T3-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: varchar",
+      "code": "print({'CharField':'varchar'}.___('CharField'))",
+      "options": [],
+      "answer": "get",
+      "why": "Yetishmayotgan qism: get"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "hard",
+      "family": "S13-T3-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C7-tf",
+      "kind": "tf",
+      "prompt": "null=True — bazada NULL qiymatiga ruxsat. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "null=True: bazada NULL qiymatiga ruxsat."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "hard",
+      "family": "S13-T3-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "null=True: bazada NULL qiymatiga ruxsat",
+        "null=True: standart qiymat",
+        "default: standart qiymat",
+        "default: bazada NULL qiymatiga ruxsat"
+      ],
+      "answer": [
+        "null=True: bazada NULL qiymatiga ruxsat",
+        "default: standart qiymat"
+      ],
+      "why": "null=True: bazada NULL qiymatiga ruxsat; default: standart qiymat"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T3-K7",
+      "seconds": 35,
+      "id": "S13-T3-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('0002_post.py'.split('_')[0])",
+      "options": [],
+      "answer": "0002",
+      "why": "Natija: 0002"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T3-K7",
+      "seconds": 35,
+      "id": "S13-T3-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 0002",
+      "code": "print('0002_post.py'.split('_')[___])",
+      "options": [],
+      "answer": "0",
+      "why": "Yetishmayotgan qism: 0"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "hard",
+      "family": "S13-T3-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C8-tf",
+      "kind": "tf",
+      "prompt": "default — uzunligi chegaralangan satr. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "default: standart qiymat."
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.3",
+      "difficulty": "hard",
+      "family": "S13-T3-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T3-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "default: standart qiymat",
+        "default: uzunligi chegaralangan satr",
+        "CharField: uzunligi chegaralangan satr",
+        "CharField: standart qiymat"
+      ],
+      "answer": [
+        "default: standart qiymat",
+        "CharField: uzunligi chegaralangan satr"
+      ],
+      "why": "default: standart qiymat; CharField: uzunligi chegaralangan satr"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T3-K8",
+      "seconds": 35,
+      "id": "S13-T3-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print([x for x in ['a','b','c'] if x not in ['a']])",
+      "options": [],
+      "answer": "['b', 'c']",
+      "why": "Natija: ['b', 'c']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T3-K8",
+      "seconds": 35,
+      "id": "S13-T3-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: ['b', 'c']",
+      "code": "print([x for x in ['a','b','c'] if x not in ___])",
+      "options": [],
+      "answer": "['a']",
+      "why": "Yetishmayotgan qism: ['a']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C1-tf",
+      "kind": "tf",
+      "prompt": "createsuperuser — modelni admin panelga qoʻshish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "createsuperuser: administrator hisobini yaratish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "createsuperuser: administrator hisobini yaratish",
+        "createsuperuser: modelni admin panelga qoʻshish",
+        "admin.site.register: modelni admin panelga qoʻshish",
+        "admin.site.register: administrator hisobini yaratish"
+      ],
+      "answer": [
+        "createsuperuser: administrator hisobini yaratish",
+        "admin.site.register: modelni admin panelga qoʻshish"
+      ],
+      "why": "createsuperuser: administrator hisobini yaratish; admin.site.register: modelni admin panelga qoʻshish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K1",
+      "seconds": 35,
+      "id": "S13-T4-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('-korishlar'.startswith('-'))",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K1",
+      "seconds": 35,
+      "id": "S13-T4-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('-korishlar'.startswith(___))",
+      "options": [],
+      "answer": "'-'",
+      "why": "Yetishmayotgan qism: '-'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C2-tf",
+      "kind": "tf",
+      "prompt": "admin.site.register — modelni admin panelga qoʻshish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "admin.site.register: modelni admin panelga qoʻshish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "admin.site.register: modelni admin panelga qoʻshish",
+        "admin.site.register: roʻyxat ustunlari",
+        "list_display: roʻyxat ustunlari",
+        "list_display: modelni admin panelga qoʻshish"
+      ],
+      "answer": [
+        "admin.site.register: modelni admin panelga qoʻshish",
+        "list_display: roʻyxat ustunlari"
+      ],
+      "why": "admin.site.register: modelni admin panelga qoʻshish; list_display: roʻyxat ustunlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K2",
+      "seconds": 35,
+      "id": "S13-T4-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len(('sarlavha','narx')))",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K2",
+      "seconds": 35,
+      "id": "S13-T4-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 2",
+      "code": "print(len(('sarlavha',___)))",
+      "options": [],
+      "answer": "'narx'",
+      "why": "Yetishmayotgan qism: 'narx'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C3-tf",
+      "kind": "tf",
+      "prompt": "list_display — qidirish maydonlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "list_display: roʻyxat ustunlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "easy",
+      "family": "S13-T4-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "list_display: roʻyxat ustunlari",
+        "list_display: qidirish maydonlari",
+        "search_fields: qidirish maydonlari",
+        "search_fields: roʻyxat ustunlari"
+      ],
+      "answer": [
+        "list_display: roʻyxat ustunlari",
+        "search_fields: qidirish maydonlari"
+      ],
+      "why": "list_display: roʻyxat ustunlari; search_fields: qidirish maydonlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K3",
+      "seconds": 35,
+      "id": "S13-T4-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len(('sarlavha',)))",
+      "options": [],
+      "answer": "1",
+      "why": "Natija: 1"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T4-K3",
+      "seconds": 35,
+      "id": "S13-T4-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 1",
+      "code": "print(len(('sarlavha'___)))",
+      "options": [],
+      "answer": ",",
+      "why": "Yetishmayotgan qism: ,"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C4-tf",
+      "kind": "tf",
+      "prompt": "search_fields — qidirish maydonlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "search_fields: qidirish maydonlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "search_fields: qidirish maydonlari",
+        "search_fields: filtrlash maydonlari",
+        "list_filter: filtrlash maydonlari",
+        "list_filter: qidirish maydonlari"
+      ],
+      "answer": [
+        "search_fields: qidirish maydonlari",
+        "list_filter: filtrlash maydonlari"
+      ],
+      "why": "search_fields: qidirish maydonlari; list_filter: filtrlash maydonlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K4",
+      "seconds": 35,
+      "id": "S13-T4-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(list(range(1,26))[10:20][-1])",
+      "options": [],
+      "answer": "20",
+      "why": "Natija: 20"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K4",
+      "seconds": 35,
+      "id": "S13-T4-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 20",
+      "code": "print(list(range(1,26))[10:___][-1])",
+      "options": [],
+      "answer": "20",
+      "why": "Yetishmayotgan qism: 20"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C5-tf",
+      "kind": "tf",
+      "prompt": "list_filter — standart saralash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "list_filter: filtrlash maydonlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "list_filter: filtrlash maydonlari",
+        "list_filter: standart saralash",
+        "ordering: standart saralash",
+        "ordering: filtrlash maydonlari"
+      ],
+      "answer": [
+        "list_filter: filtrlash maydonlari",
+        "ordering: standart saralash"
+      ],
+      "why": "list_filter: filtrlash maydonlari; ordering: standart saralash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K5",
+      "seconds": 35,
+      "id": "S13-T4-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('narx'.startswith('NARX'))",
+      "options": [],
+      "answer": "False",
+      "why": "Natija: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K5",
+      "seconds": 35,
+      "id": "S13-T4-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: False",
+      "code": "print('narx'.___('NARX'))",
+      "options": [],
+      "answer": "startswith",
+      "why": "Yetishmayotgan qism: startswith"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C6-tf",
+      "kind": "tf",
+      "prompt": "ordering — standart saralash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "ordering: standart saralash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "medium",
+      "family": "S13-T4-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "ordering: standart saralash",
+        "ordering: sahifadagi yozuvlar soni",
+        "list_per_page: sahifadagi yozuvlar soni",
+        "list_per_page: standart saralash"
+      ],
+      "answer": [
+        "ordering: standart saralash",
+        "list_per_page: sahifadagi yozuvlar soni"
+      ],
+      "why": "ordering: standart saralash; list_per_page: sahifadagi yozuvlar soni"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K6",
+      "seconds": 35,
+      "id": "S13-T4-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(sorted([3,1,2],reverse=True))",
+      "options": [],
+      "answer": "[3, 2, 1]",
+      "why": "Natija: [3, 2, 1]"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T4-K6",
+      "seconds": 35,
+      "id": "S13-T4-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: [3, 2, 1]",
+      "code": "print(sorted([3,1,2],reverse=___))",
+      "options": [],
+      "answer": "True",
+      "why": "Yetishmayotgan qism: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "hard",
+      "family": "S13-T4-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C7-tf",
+      "kind": "tf",
+      "prompt": "list_per_page — model uchun admin sozlamalari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "list_per_page: sahifadagi yozuvlar soni."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "hard",
+      "family": "S13-T4-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "list_per_page: sahifadagi yozuvlar soni",
+        "list_per_page: model uchun admin sozlamalari",
+        "ModelAdmin: model uchun admin sozlamalari",
+        "ModelAdmin: sahifadagi yozuvlar soni"
+      ],
+      "answer": [
+        "list_per_page: sahifadagi yozuvlar soni",
+        "ModelAdmin: model uchun admin sozlamalari"
+      ],
+      "why": "list_per_page: sahifadagi yozuvlar soni; ModelAdmin: model uchun admin sozlamalari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T4-K7",
+      "seconds": 35,
+      "id": "S13-T4-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print((25+9)//10)",
+      "options": [],
+      "answer": "3",
+      "why": "Natija: 3"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T4-K7",
+      "seconds": 35,
+      "id": "S13-T4-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 3",
+      "code": "print((25+9)//___)",
+      "options": [],
+      "answer": "10",
+      "why": "Yetishmayotgan qism: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "hard",
+      "family": "S13-T4-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C8-tf",
+      "kind": "tf",
+      "prompt": "ModelAdmin — model uchun admin sozlamalari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "ModelAdmin: model uchun admin sozlamalari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.4",
+      "difficulty": "hard",
+      "family": "S13-T4-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T4-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "ModelAdmin: model uchun admin sozlamalari",
+        "ModelAdmin: administrator hisobini yaratish",
+        "createsuperuser: administrator hisobini yaratish",
+        "createsuperuser: model uchun admin sozlamalari"
+      ],
+      "answer": [
+        "ModelAdmin: model uchun admin sozlamalari",
+        "createsuperuser: administrator hisobini yaratish"
+      ],
+      "why": "ModelAdmin: model uchun admin sozlamalari; createsuperuser: administrator hisobini yaratish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T4-K8",
+      "seconds": 35,
+      "id": "S13-T4-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('salom' in 'SALOM DUNYO'.lower())",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T4-K8",
+      "seconds": 35,
+      "id": "S13-T4-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('salom' in 'SALOM DUNYO'.___())",
+      "options": [],
+      "answer": "lower",
+      "why": "Yetishmayotgan qism: lower"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C1-tf",
+      "kind": "tf",
+      "prompt": "objects.all — barcha obyektlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "objects.all: barcha obyektlar."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "objects.all: barcha obyektlar",
+        "objects.all: shartga mos obyektlar",
+        "filter: shartga mos obyektlar",
+        "filter: barcha obyektlar"
+      ],
+      "answer": [
+        "objects.all: barcha obyektlar",
+        "filter: shartga mos obyektlar"
+      ],
+      "why": "objects.all: barcha obyektlar; filter: shartga mos obyektlar"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K1",
+      "seconds": 35,
+      "id": "S13-T5-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('narx__gte'.split('__'))",
+      "options": [],
+      "answer": "['narx', 'gte']",
+      "why": "Natija: ['narx', 'gte']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K1",
+      "seconds": 35,
+      "id": "S13-T5-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: ['narx', 'gte']",
+      "code": "print('narx__gte'.split(___))",
+      "options": [],
+      "answer": "'__'",
+      "why": "Yetishmayotgan qism: '__'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C2-tf",
+      "kind": "tf",
+      "prompt": "filter — shartga mos kelmagan obyektlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "filter: shartga mos obyektlar."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "filter: shartga mos obyektlar",
+        "filter: shartga mos kelmagan obyektlar",
+        "exclude: shartga mos kelmagan obyektlar",
+        "exclude: shartga mos obyektlar"
+      ],
+      "answer": [
+        "filter: shartga mos obyektlar",
+        "exclude: shartga mos kelmagan obyektlar"
+      ],
+      "why": "filter: shartga mos obyektlar; exclude: shartga mos kelmagan obyektlar"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K2",
+      "seconds": 35,
+      "id": "S13-T5-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print([x for x in [20,50,80] if x>=50])",
+      "options": [],
+      "answer": "[50, 80]",
+      "why": "Natija: [50, 80]"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K2",
+      "seconds": 35,
+      "id": "S13-T5-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: [50, 80]",
+      "code": "print([x for x in [20,50,80] if x>=___])",
+      "options": [],
+      "answer": "50",
+      "why": "Yetishmayotgan qism: 50"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C3-tf",
+      "kind": "tf",
+      "prompt": "exclude — shartga mos kelmagan obyektlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "exclude: shartga mos kelmagan obyektlar."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "easy",
+      "family": "S13-T5-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "exclude: shartga mos kelmagan obyektlar",
+        "exclude: yagona mos obyekt",
+        "get: yagona mos obyekt",
+        "get: shartga mos kelmagan obyektlar"
+      ],
+      "answer": [
+        "exclude: shartga mos kelmagan obyektlar",
+        "get: yagona mos obyekt"
+      ],
+      "why": "exclude: shartga mos kelmagan obyektlar; get: yagona mos obyekt"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K3",
+      "seconds": 35,
+      "id": "S13-T5-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('TH'.lower() in 'Python'.lower())",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T5-K3",
+      "seconds": 35,
+      "id": "S13-T5-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('TH'.lower() in 'Python'.___())",
+      "options": [],
+      "answer": "lower",
+      "why": "Yetishmayotgan qism: lower"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C4-tf",
+      "kind": "tf",
+      "prompt": "get — natijalarni saralash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "get: yagona mos obyekt."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "get: yagona mos obyekt",
+        "get: natijalarni saralash",
+        "order_by: natijalarni saralash",
+        "order_by: yagona mos obyekt"
+      ],
+      "answer": [
+        "get: yagona mos obyekt",
+        "order_by: natijalarni saralash"
+      ],
+      "why": "get: yagona mos obyekt; order_by: natijalarni saralash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K4",
+      "seconds": 35,
+      "id": "S13-T5-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(sum([50,30,80])//3)",
+      "options": [],
+      "answer": "53",
+      "why": "Natija: 53"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K4",
+      "seconds": 35,
+      "id": "S13-T5-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 53",
+      "code": "print(sum([50,30,80])//___)",
+      "options": [],
+      "answer": "3",
+      "why": "Yetishmayotgan qism: 3"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C5-tf",
+      "kind": "tf",
+      "prompt": "order_by — natijalarni saralash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "order_by: natijalarni saralash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "order_by: natijalarni saralash",
+        "order_by: katta yoki teng",
+        "__gte: katta yoki teng",
+        "__gte: natijalarni saralash"
+      ],
+      "answer": [
+        "order_by: natijalarni saralash",
+        "__gte: katta yoki teng"
+      ],
+      "why": "order_by: natijalarni saralash; __gte: katta yoki teng"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K5",
+      "seconds": 35,
+      "id": "S13-T5-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(max([50,30,80]))",
+      "options": [],
+      "answer": "80",
+      "why": "Natija: 80"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K5",
+      "seconds": 35,
+      "id": "S13-T5-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 80",
+      "code": "print(___([50,30,80]))",
+      "options": [],
+      "answer": "max",
+      "why": "Yetishmayotgan qism: max"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C6-tf",
+      "kind": "tf",
+      "prompt": "__gte — harf registriga bogʻliq boʻlmagan qidiruv. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "__gte: katta yoki teng."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "medium",
+      "family": "S13-T5-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "__gte: katta yoki teng",
+        "__gte: harf registriga bogʻliq boʻlmagan qidiruv",
+        "__icontains: harf registriga bogʻliq boʻlmagan qidiruv",
+        "__icontains: katta yoki teng"
+      ],
+      "answer": [
+        "__gte: katta yoki teng",
+        "__icontains: harf registriga bogʻliq boʻlmagan qidiruv"
+      ],
+      "why": "__gte: katta yoki teng; __icontains: harf registriga bogʻliq boʻlmagan qidiruv"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K6",
+      "seconds": 35,
+      "id": "S13-T5-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print([x for x in [1,2,3] if x!=2])",
+      "options": [],
+      "answer": "[1, 3]",
+      "why": "Natija: [1, 3]"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T5-K6",
+      "seconds": 35,
+      "id": "S13-T5-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: [1, 3]",
+      "code": "print([x for x in [1,2,3] if x!=___])",
+      "options": [],
+      "answer": "2",
+      "why": "Yetishmayotgan qism: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "hard",
+      "family": "S13-T5-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C7-tf",
+      "kind": "tf",
+      "prompt": "__icontains — harf registriga bogʻliq boʻlmagan qidiruv. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "__icontains: harf registriga bogʻliq boʻlmagan qidiruv."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "hard",
+      "family": "S13-T5-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "__icontains: harf registriga bogʻliq boʻlmagan qidiruv",
+        "__icontains: soʻrov natijalari ifodasi",
+        "QuerySet: soʻrov natijalari ifodasi",
+        "QuerySet: harf registriga bogʻliq boʻlmagan qidiruv"
+      ],
+      "answer": [
+        "__icontains: harf registriga bogʻliq boʻlmagan qidiruv",
+        "QuerySet: soʻrov natijalari ifodasi"
+      ],
+      "why": "__icontains: harf registriga bogʻliq boʻlmagan qidiruv; QuerySet: soʻrov natijalari ifodasi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T5-K7",
+      "seconds": 35,
+      "id": "S13-T5-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(sorted([3,1,2],reverse=True))",
+      "options": [],
+      "answer": "[3, 2, 1]",
+      "why": "Natija: [3, 2, 1]"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T5-K7",
+      "seconds": 35,
+      "id": "S13-T5-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: [3, 2, 1]",
+      "code": "print(sorted([3,1,2],reverse=___))",
+      "options": [],
+      "answer": "True",
+      "why": "Yetishmayotgan qism: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "hard",
+      "family": "S13-T5-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C8-tf",
+      "kind": "tf",
+      "prompt": "QuerySet — barcha obyektlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "QuerySet: soʻrov natijalari ifodasi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.5",
+      "difficulty": "hard",
+      "family": "S13-T5-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T5-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "QuerySet: soʻrov natijalari ifodasi",
+        "QuerySet: barcha obyektlar",
+        "objects.all: barcha obyektlar",
+        "objects.all: soʻrov natijalari ifodasi"
+      ],
+      "answer": [
+        "QuerySet: soʻrov natijalari ifodasi",
+        "objects.all: barcha obyektlar"
+      ],
+      "why": "QuerySet: soʻrov natijalari ifodasi; objects.all: barcha obyektlar"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T5-K8",
+      "seconds": 35,
+      "id": "S13-T5-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len([x for x in ['A','B','A'] if x=='A']))",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T5-K8",
+      "seconds": 35,
+      "id": "S13-T5-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 2",
+      "code": "print(len([x for x in ['A','B','A'] if x==___]))",
+      "options": [],
+      "answer": "'A'",
+      "why": "Yetishmayotgan qism: 'A'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C1-tf",
+      "kind": "tf",
+      "prompt": "{{ qiymat }} — takrorlash tegi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "{{ qiymat }}: kontekst qiymatini chiqarish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{{ qiymat }}: kontekst qiymatini chiqarish",
+        "{{ qiymat }}: takrorlash tegi",
+        "{% for %}: takrorlash tegi",
+        "{% for %}: kontekst qiymatini chiqarish"
+      ],
+      "answer": [
+        "{{ qiymat }}: kontekst qiymatini chiqarish",
+        "{% for %}: takrorlash tegi"
+      ],
+      "why": "{{ qiymat }}: kontekst qiymatini chiqarish; {% for %}: takrorlash tegi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K1",
+      "seconds": 35,
+      "id": "S13-T6-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('mirae blog'.upper())",
+      "options": [],
+      "answer": "MIRAE BLOG",
+      "why": "Natija: MIRAE BLOG"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K1",
+      "seconds": 35,
+      "id": "S13-T6-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: MIRAE BLOG",
+      "code": "print('mirae blog'.___())",
+      "options": [],
+      "answer": "upper",
+      "why": "Yetishmayotgan qism: upper"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C2-tf",
+      "kind": "tf",
+      "prompt": "{% for %} — takrorlash tegi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "{% for %}: takrorlash tegi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% for %}: takrorlash tegi",
+        "{% for %}: shart tegi",
+        "{% if %}: shart tegi",
+        "{% if %}: takrorlash tegi"
+      ],
+      "answer": [
+        "{% for %}: takrorlash tegi",
+        "{% if %}: shart tegi"
+      ],
+      "why": "{% for %}: takrorlash tegi; {% if %}: shart tegi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K2",
+      "seconds": 35,
+      "id": "S13-T6-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len('mirae blog'))",
+      "options": [],
+      "answer": "10",
+      "why": "Natija: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K2",
+      "seconds": 35,
+      "id": "S13-T6-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 10",
+      "code": "print(___('mirae blog'))",
+      "options": [],
+      "answer": "len",
+      "why": "Yetishmayotgan qism: len"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C3-tf",
+      "kind": "tf",
+      "prompt": "{% if %} — asosiy shablondan meros olish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "{% if %}: shart tegi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "easy",
+      "family": "S13-T6-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% if %}: shart tegi",
+        "{% if %}: asosiy shablondan meros olish",
+        "{% extends %}: asosiy shablondan meros olish",
+        "{% extends %}: shart tegi"
+      ],
+      "answer": [
+        "{% if %}: shart tegi",
+        "{% extends %}: asosiy shablondan meros olish"
+      ],
+      "why": "{% if %}: shart tegi; {% extends %}: asosiy shablondan meros olish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K3",
+      "seconds": 35,
+      "id": "S13-T6-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('' or 'nomaʼlum')",
+      "options": [],
+      "answer": "nomaʼlum",
+      "why": "Natija: nomaʼlum"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T6-K3",
+      "seconds": 35,
+      "id": "S13-T6-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: nomaʼlum",
+      "code": "print('' or ___)",
+      "options": [],
+      "answer": "'nomaʼlum'",
+      "why": "Yetishmayotgan qism: 'nomaʼlum'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C4-tf",
+      "kind": "tf",
+      "prompt": "{% extends %} — asosiy shablondan meros olish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "{% extends %}: asosiy shablondan meros olish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% extends %}: asosiy shablondan meros olish",
+        "{% extends %}: almashtiriladigan shablon boʻlagi",
+        "{% block %}: almashtiriladigan shablon boʻlagi",
+        "{% block %}: asosiy shablondan meros olish"
+      ],
+      "answer": [
+        "{% extends %}: asosiy shablondan meros olish",
+        "{% block %}: almashtiriladigan shablon boʻlagi"
+      ],
+      "why": "{% extends %}: asosiy shablondan meros olish; {% block %}: almashtiriladigan shablon boʻlagi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K4",
+      "seconds": 35,
+      "id": "S13-T6-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(0 or 'yoʻq')",
+      "options": [],
+      "answer": "yoʻq",
+      "why": "Natija: yoʻq"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K4",
+      "seconds": 35,
+      "id": "S13-T6-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: yoʻq",
+      "code": "print(0 or ___)",
+      "options": [],
+      "answer": "'yoʻq'",
+      "why": "Yetishmayotgan qism: 'yoʻq'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C5-tf",
+      "kind": "tf",
+      "prompt": "{% block %} — boshqa shablonni qoʻshish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "{% block %}: almashtiriladigan shablon boʻlagi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% block %}: almashtiriladigan shablon boʻlagi",
+        "{% block %}: boshqa shablonni qoʻshish",
+        "{% include %}: boshqa shablonni qoʻshish",
+        "{% include %}: almashtiriladigan shablon boʻlagi"
+      ],
+      "answer": [
+        "{% block %}: almashtiriladigan shablon boʻlagi",
+        "{% include %}: boshqa shablonni qoʻshish"
+      ],
+      "why": "{% block %}: almashtiriladigan shablon boʻlagi; {% include %}: boshqa shablonni qoʻshish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K5",
+      "seconds": 35,
+      "id": "S13-T6-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(' '.join('Django tez va qulay'.split()[:3])+' …')",
+      "options": [],
+      "answer": "Django tez va …",
+      "why": "Natija: Django tez va …"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K5",
+      "seconds": 35,
+      "id": "S13-T6-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: Django tez va …",
+      "code": "print(' '.join('Django tez va qulay'.split()[:___])+' …')",
+      "options": [],
+      "answer": "3",
+      "why": "Yetishmayotgan qism: 3"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C6-tf",
+      "kind": "tf",
+      "prompt": "{% include %} — boshqa shablonni qoʻshish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "{% include %}: boshqa shablonni qoʻshish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "medium",
+      "family": "S13-T6-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% include %}: boshqa shablonni qoʻshish",
+        "{% include %}: statik fayl manzilini yasash",
+        "static: statik fayl manzilini yasash",
+        "static: boshqa shablonni qoʻshish"
+      ],
+      "answer": [
+        "{% include %}: boshqa shablonni qoʻshish",
+        "static: statik fayl manzilini yasash"
+      ],
+      "why": "{% include %}: boshqa shablonni qoʻshish; static: statik fayl manzilini yasash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K6",
+      "seconds": 35,
+      "id": "S13-T6-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('<b>'.replace('<','&lt;').replace('>','&gt;'))",
+      "options": [],
+      "answer": "&lt;b&gt;",
+      "why": "Natija: &lt;b&gt;"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T6-K6",
+      "seconds": 35,
+      "id": "S13-T6-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: &lt;b&gt;",
+      "code": "print('<b>'.replace('<',___).replace('>','&gt;'))",
+      "options": [],
+      "answer": "'&lt;'",
+      "why": "Yetishmayotgan qism: '&lt;'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "hard",
+      "family": "S13-T6-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C7-tf",
+      "kind": "tf",
+      "prompt": "static — tayyor responsiv CSS komponentlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "static: statik fayl manzilini yasash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "hard",
+      "family": "S13-T6-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "static: statik fayl manzilini yasash",
+        "static: tayyor responsiv CSS komponentlari",
+        "Bootstrap: tayyor responsiv CSS komponentlari",
+        "Bootstrap: statik fayl manzilini yasash"
+      ],
+      "answer": [
+        "static: statik fayl manzilini yasash",
+        "Bootstrap: tayyor responsiv CSS komponentlari"
+      ],
+      "why": "static: statik fayl manzilini yasash; Bootstrap: tayyor responsiv CSS komponentlari"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T6-K7",
+      "seconds": 35,
+      "id": "S13-T6-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('Salom {{ ism }}'.replace('{{ ism }}','Ali'))",
+      "options": [],
+      "answer": "Salom Ali",
+      "why": "Natija: Salom Ali"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T6-K7",
+      "seconds": 35,
+      "id": "S13-T6-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: Salom Ali",
+      "code": "print('Salom {{ ism }}'.replace('{{ ism }}',___))",
+      "options": [],
+      "answer": "'Ali'",
+      "why": "Yetishmayotgan qism: 'Ali'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "hard",
+      "family": "S13-T6-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C8-tf",
+      "kind": "tf",
+      "prompt": "Bootstrap — tayyor responsiv CSS komponentlari. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "Bootstrap: tayyor responsiv CSS komponentlari."
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.6",
+      "difficulty": "hard",
+      "family": "S13-T6-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T6-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "Bootstrap: tayyor responsiv CSS komponentlari",
+        "Bootstrap: kontekst qiymatini chiqarish",
+        "{{ qiymat }}: kontekst qiymatini chiqarish",
+        "{{ qiymat }}: tayyor responsiv CSS komponentlari"
+      ],
+      "answer": [
+        "Bootstrap: tayyor responsiv CSS komponentlari",
+        "{{ qiymat }}: kontekst qiymatini chiqarish"
+      ],
+      "why": "Bootstrap: tayyor responsiv CSS komponentlari; {{ qiymat }}: kontekst qiymatini chiqarish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T6-K8",
+      "seconds": 35,
+      "id": "S13-T6-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('/static/'+'css/main.css')",
+      "options": [],
+      "answer": "/static/css/main.css",
+      "why": "Natija: /static/css/main.css"
+    },
+    {
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T6-K8",
+      "seconds": 35,
+      "id": "S13-T6-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: /static/css/main.css",
+      "code": "print('/static/'+___)",
+      "options": [],
+      "answer": "'css/main.css'",
+      "why": "Yetishmayotgan qism: 'css/main.css'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C1-tf",
+      "kind": "tf",
+      "prompt": "path — URL yoʻnalishini eʼlon qilish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "path: URL yoʻnalishini eʼlon qilish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "path: URL yoʻnalishini eʼlon qilish",
+        "path: musbat yoki nol butun son shaklidagi parametr",
+        "int converter: musbat yoki nol butun son shaklidagi parametr",
+        "int converter: URL yoʻnalishini eʼlon qilish"
+      ],
+      "answer": [
+        "path: URL yoʻnalishini eʼlon qilish",
+        "int converter: musbat yoki nol butun son shaklidagi parametr"
+      ],
+      "why": "path: URL yoʻnalishini eʼlon qilish; int converter: musbat yoki nol butun son shaklidagi parametr"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K1",
+      "seconds": 35,
+      "id": "S13-T7-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('post/42/'.split('/')[1])",
+      "options": [],
+      "answer": "42",
+      "why": "Natija: 42"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K1",
+      "seconds": 35,
+      "id": "S13-T7-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 42",
+      "code": "print('post/42/'.split('/')[___])",
+      "options": [],
+      "answer": "1",
+      "why": "Yetishmayotgan qism: 1"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C2-tf",
+      "kind": "tf",
+      "prompt": "int converter — harf raqam chiziq va pastki chiziqli parametr. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "int converter: musbat yoki nol butun son shaklidagi parametr."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "int converter: musbat yoki nol butun son shaklidagi parametr",
+        "int converter: harf raqam chiziq va pastki chiziqli parametr",
+        "slug converter: harf raqam chiziq va pastki chiziqli parametr",
+        "slug converter: musbat yoki nol butun son shaklidagi parametr"
+      ],
+      "answer": [
+        "int converter: musbat yoki nol butun son shaklidagi parametr",
+        "slug converter: harf raqam chiziq va pastki chiziqli parametr"
+      ],
+      "why": "int converter: musbat yoki nol butun son shaklidagi parametr; slug converter: harf raqam chiziq va pastki chiziqli parametr"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K2",
+      "seconds": 35,
+      "id": "S13-T7-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('abc'.isdigit())",
+      "options": [],
+      "answer": "False",
+      "why": "Natija: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K2",
+      "seconds": 35,
+      "id": "S13-T7-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: False",
+      "code": "print('abc'.___())",
+      "options": [],
+      "answer": "isdigit",
+      "why": "Yetishmayotgan qism: isdigit"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C3-tf",
+      "kind": "tf",
+      "prompt": "slug converter — harf raqam chiziq va pastki chiziqli parametr. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "slug converter: harf raqam chiziq va pastki chiziqli parametr."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "easy",
+      "family": "S13-T7-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "slug converter: harf raqam chiziq va pastki chiziqli parametr",
+        "slug converter: obyektni olish yoki 404",
+        "get_object_or_404: obyektni olish yoki 404",
+        "get_object_or_404: harf raqam chiziq va pastki chiziqli parametr"
+      ],
+      "answer": [
+        "slug converter: harf raqam chiziq va pastki chiziqli parametr",
+        "get_object_or_404: obyektni olish yoki 404"
+      ],
+      "why": "slug converter: harf raqam chiziq va pastki chiziqli parametr; get_object_or_404: obyektni olish yoki 404"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K3",
+      "seconds": 35,
+      "id": "S13-T7-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('42'.isdigit())",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T7-K3",
+      "seconds": 35,
+      "id": "S13-T7-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('42'.___())",
+      "options": [],
+      "answer": "isdigit",
+      "why": "Yetishmayotgan qism: isdigit"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C4-tf",
+      "kind": "tf",
+      "prompt": "get_object_or_404 — nomlangan URL ni yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "get_object_or_404: obyektni olish yoki 404."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "get_object_or_404: obyektni olish yoki 404",
+        "get_object_or_404: nomlangan URL ni yasash",
+        "reverse: nomlangan URL ni yasash",
+        "reverse: obyektni olish yoki 404"
+      ],
+      "answer": [
+        "get_object_or_404: obyektni olish yoki 404",
+        "reverse: nomlangan URL ni yasash"
+      ],
+      "why": "get_object_or_404: obyektni olish yoki 404; reverse: nomlangan URL ni yasash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K4",
+      "seconds": 35,
+      "id": "S13-T7-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('/post/<int:pk>/'.replace('<int:pk>',str(5)))",
+      "options": [],
+      "answer": "/post/5/",
+      "why": "Natija: /post/5/"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K4",
+      "seconds": 35,
+      "id": "S13-T7-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: /post/5/",
+      "code": "print('/post/<int:pk>/'.replace('<int:pk>',___(5)))",
+      "options": [],
+      "answer": "str",
+      "why": "Yetishmayotgan qism: str"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C5-tf",
+      "kind": "tf",
+      "prompt": "reverse — nomlangan URL ni yasash. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "reverse: nomlangan URL ni yasash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "reverse: nomlangan URL ni yasash",
+        "reverse: shablonda nomlangan URL yasash",
+        "{% url %}: shablonda nomlangan URL yasash",
+        "{% url %}: nomlangan URL ni yasash"
+      ],
+      "answer": [
+        "reverse: nomlangan URL ni yasash",
+        "{% url %}: shablonda nomlangan URL yasash"
+      ],
+      "why": "reverse: nomlangan URL ni yasash; {% url %}: shablonda nomlangan URL yasash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K5",
+      "seconds": 35,
+      "id": "S13-T7-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('Salom Dunyo'.lower().replace(' ','-'))",
+      "options": [],
+      "answer": "salom-dunyo",
+      "why": "Natija: salom-dunyo"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K5",
+      "seconds": 35,
+      "id": "S13-T7-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: salom-dunyo",
+      "code": "print('Salom Dunyo'.lower().replace(' ',___))",
+      "options": [],
+      "answer": "'-'",
+      "why": "Yetishmayotgan qism: '-'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C6-tf",
+      "kind": "tf",
+      "prompt": "{% url %} — resurs topilmadi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "{% url %}: shablonda nomlangan URL yasash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "medium",
+      "family": "S13-T7-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "{% url %}: shablonda nomlangan URL yasash",
+        "{% url %}: resurs topilmadi",
+        "404: resurs topilmadi",
+        "404: shablonda nomlangan URL yasash"
+      ],
+      "answer": [
+        "{% url %}: shablonda nomlangan URL yasash",
+        "404: resurs topilmadi"
+      ],
+      "why": "{% url %}: shablonda nomlangan URL yasash; 404: resurs topilmadi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K6",
+      "seconds": 35,
+      "id": "S13-T7-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('/blog/post/5/'.strip('/').split('/'))",
+      "options": [],
+      "answer": "['blog', 'post', '5']",
+      "why": "Natija: ['blog', 'post', '5']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T7-K6",
+      "seconds": 35,
+      "id": "S13-T7-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: ['blog', 'post', '5']",
+      "code": "print('/blog/post/5/'.strip('/').___('/'))",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "hard",
+      "family": "S13-T7-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C7-tf",
+      "kind": "tf",
+      "prompt": "404 — resurs topilmadi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "404: resurs topilmadi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "hard",
+      "family": "S13-T7-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "404: resurs topilmadi",
+        "404: boshqa URLconf ni ulash",
+        "include: boshqa URLconf ni ulash",
+        "include: resurs topilmadi"
+      ],
+      "answer": [
+        "404: resurs topilmadi",
+        "include: boshqa URLconf ni ulash"
+      ],
+      "why": "404: resurs topilmadi; include: boshqa URLconf ni ulash"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T7-K7",
+      "seconds": 35,
+      "id": "S13-T7-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(200 if 7 in [1,2,3] else 404)",
+      "options": [],
+      "answer": "404",
+      "why": "Natija: 404"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T7-K7",
+      "seconds": 35,
+      "id": "S13-T7-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 404",
+      "code": "print(200 if 7 in [1,2,3] else ___)",
+      "options": [],
+      "answer": "404",
+      "why": "Yetishmayotgan qism: 404"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "hard",
+      "family": "S13-T7-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C8-tf",
+      "kind": "tf",
+      "prompt": "include — URL yoʻnalishini eʼlon qilish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "include: boshqa URLconf ni ulash."
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.7",
+      "difficulty": "hard",
+      "family": "S13-T7-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T7-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "include: boshqa URLconf ni ulash",
+        "include: URL yoʻnalishini eʼlon qilish",
+        "path: URL yoʻnalishini eʼlon qilish",
+        "path: boshqa URLconf ni ulash"
+      ],
+      "answer": [
+        "include: boshqa URLconf ni ulash",
+        "path: URL yoʻnalishini eʼlon qilish"
+      ],
+      "why": "include: boshqa URLconf ni ulash; path: URL yoʻnalishini eʼlon qilish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T7-K8",
+      "seconds": 35,
+      "id": "S13-T7-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('/'+ '/'.join(['blog','post','5'])+'/')",
+      "options": [],
+      "answer": "/blog/post/5/",
+      "why": "Natija: /blog/post/5/"
+    },
+    {
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T7-K8",
+      "seconds": 35,
+      "id": "S13-T7-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: /blog/post/5/",
+      "code": "print('/'+ '/'.join(['blog','post',___])+'/')",
+      "options": [],
+      "answer": "'5'",
+      "why": "Yetishmayotgan qism: '5'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C1-tf",
+      "kind": "tf",
+      "prompt": "JsonResponse — resursni oʻqish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "JsonResponse: JSON shaklidagi HTTP javob."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "JsonResponse: JSON shaklidagi HTTP javob",
+        "JsonResponse: resursni oʻqish",
+        "GET: resursni oʻqish",
+        "GET: JSON shaklidagi HTTP javob"
+      ],
+      "answer": [
+        "JsonResponse: JSON shaklidagi HTTP javob",
+        "GET: resursni oʻqish"
+      ],
+      "why": "JsonResponse: JSON shaklidagi HTTP javob; GET: resursni oʻqish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K1",
+      "seconds": 35,
+      "id": "S13-T8-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print({'narx':30000}['narx']*2)",
+      "options": [],
+      "answer": "60000",
+      "why": "Natija: 60000"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K1",
+      "seconds": 35,
+      "id": "S13-T8-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 60000",
+      "code": "print({'narx':30000}['___']*2)",
+      "options": [],
+      "answer": "narx",
+      "why": "Yetishmayotgan qism: narx"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C2-tf",
+      "kind": "tf",
+      "prompt": "GET — resursni oʻqish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "GET: resursni oʻqish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "GET: resursni oʻqish",
+        "GET: yangi resurs yaratish soʻrovi",
+        "POST: yangi resurs yaratish soʻrovi",
+        "POST: resursni oʻqish"
+      ],
+      "answer": [
+        "GET: resursni oʻqish",
+        "POST: yangi resurs yaratish soʻrovi"
+      ],
+      "why": "GET: resursni oʻqish; POST: yangi resurs yaratish soʻrovi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K2",
+      "seconds": 35,
+      "id": "S13-T8-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print((25+9)//10)",
+      "options": [],
+      "answer": "3",
+      "why": "Natija: 3"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K2",
+      "seconds": 35,
+      "id": "S13-T8-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 3",
+      "code": "print((25+9)//___)",
+      "options": [],
+      "answer": "10",
+      "why": "Yetishmayotgan qism: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C3-tf",
+      "kind": "tf",
+      "prompt": "POST — resursni oʻchirish soʻrovi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "POST: yangi resurs yaratish soʻrovi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "easy",
+      "family": "S13-T8-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "POST: yangi resurs yaratish soʻrovi",
+        "POST: resursni oʻchirish soʻrovi",
+        "DELETE: resursni oʻchirish soʻrovi",
+        "DELETE: yangi resurs yaratish soʻrovi"
+      ],
+      "answer": [
+        "POST: yangi resurs yaratish soʻrovi",
+        "DELETE: resursni oʻchirish soʻrovi"
+      ],
+      "why": "POST: yangi resurs yaratish soʻrovi; DELETE: resursni oʻchirish soʻrovi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K3",
+      "seconds": 35,
+      "id": "S13-T8-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print([1,2,3,4,5][2:4])",
+      "options": [],
+      "answer": "[3, 4]",
+      "why": "Natija: [3, 4]"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T8-K3",
+      "seconds": 35,
+      "id": "S13-T8-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: [3, 4]",
+      "code": "print([1,2,3,4,5][2:___])",
+      "options": [],
+      "answer": "4",
+      "why": "Yetishmayotgan qism: 4"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C4-tf",
+      "kind": "tf",
+      "prompt": "DELETE — resursni oʻchirish soʻrovi. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "DELETE: resursni oʻchirish soʻrovi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "DELETE: resursni oʻchirish soʻrovi",
+        "DELETE: resurs yaratildi",
+        "201: resurs yaratildi",
+        "201: resursni oʻchirish soʻrovi"
+      ],
+      "answer": [
+        "DELETE: resursni oʻchirish soʻrovi",
+        "201: resurs yaratildi"
+      ],
+      "why": "DELETE: resursni oʻchirish soʻrovi; 201: resurs yaratildi"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K4",
+      "seconds": 35,
+      "id": "S13-T8-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(201 if 'nom' in {'nom':'Kitob'} else 400)",
+      "options": [],
+      "answer": "201",
+      "why": "Natija: 201"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K4",
+      "seconds": 35,
+      "id": "S13-T8-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 201",
+      "code": "print(201 if 'nom' in {'nom':'Kitob'} else ___)",
+      "options": [],
+      "answer": "400",
+      "why": "Yetishmayotgan qism: 400"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C5-tf",
+      "kind": "tf",
+      "prompt": "201 — javob tanasisiz muvaffaqiyat. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "201: resurs yaratildi."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "201: resurs yaratildi",
+        "201: javob tanasisiz muvaffaqiyat",
+        "204: javob tanasisiz muvaffaqiyat",
+        "204: resurs yaratildi"
+      ],
+      "answer": [
+        "201: resurs yaratildi",
+        "204: javob tanasisiz muvaffaqiyat"
+      ],
+      "why": "201: resurs yaratildi; 204: javob tanasisiz muvaffaqiyat"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K5",
+      "seconds": 35,
+      "id": "S13-T8-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(204 if 2 in [1,2,3] else 404)",
+      "options": [],
+      "answer": "204",
+      "why": "Natija: 204"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K5",
+      "seconds": 35,
+      "id": "S13-T8-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 204",
+      "code": "print(204 if ___ in [1,2,3] else 404)",
+      "options": [],
+      "answer": "2",
+      "why": "Yetishmayotgan qism: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C6-tf",
+      "kind": "tf",
+      "prompt": "204 — javob tanasisiz muvaffaqiyat. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "204: javob tanasisiz muvaffaqiyat."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "medium",
+      "family": "S13-T8-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "204: javob tanasisiz muvaffaqiyat",
+        "204: notoʻgʻri soʻrov",
+        "400: notoʻgʻri soʻrov",
+        "400: javob tanasisiz muvaffaqiyat"
+      ],
+      "answer": [
+        "204: javob tanasisiz muvaffaqiyat",
+        "400: notoʻgʻri soʻrov"
+      ],
+      "why": "204: javob tanasisiz muvaffaqiyat; 400: notoʻgʻri soʻrov"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K6",
+      "seconds": 35,
+      "id": "S13-T8-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print([k for k in ['nom','narx'] if k not in {'nom':'Kitob'}])",
+      "options": [],
+      "answer": "['narx']",
+      "why": "Natija: ['narx']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T8-K6",
+      "seconds": 35,
+      "id": "S13-T8-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: ['narx']",
+      "code": "print([k for k in ['nom','narx'] if k not in ___])",
+      "options": [],
+      "answer": "{'nom':'Kitob'}",
+      "why": "Yetishmayotgan qism: {'nom':'Kitob'}"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "hard",
+      "family": "S13-T8-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C7-tf",
+      "kind": "tf",
+      "prompt": "400 — natijalarni sahifalarga boʻlish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "400: notoʻgʻri soʻrov."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "hard",
+      "family": "S13-T8-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "400: notoʻgʻri soʻrov",
+        "400: natijalarni sahifalarga boʻlish",
+        "pagination: natijalarni sahifalarga boʻlish",
+        "pagination: notoʻgʻri soʻrov"
+      ],
+      "answer": [
+        "400: notoʻgʻri soʻrov",
+        "pagination: natijalarni sahifalarga boʻlish"
+      ],
+      "why": "400: notoʻgʻri soʻrov; pagination: natijalarni sahifalarga boʻlish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T8-K7",
+      "seconds": 35,
+      "id": "S13-T8-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len({'count':5,'results':[1,2]}['results']))",
+      "options": [],
+      "answer": "2",
+      "why": "Natija: 2"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T8-K7",
+      "seconds": 35,
+      "id": "S13-T8-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 2",
+      "code": "print(len({'count':5,'results':[1,2]}['___']))",
+      "options": [],
+      "answer": "results",
+      "why": "Yetishmayotgan qism: results"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "hard",
+      "family": "S13-T8-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C8-tf",
+      "kind": "tf",
+      "prompt": "pagination — natijalarni sahifalarga boʻlish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "pagination: natijalarni sahifalarga boʻlish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.8",
+      "difficulty": "hard",
+      "family": "S13-T8-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T8-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "pagination: natijalarni sahifalarga boʻlish",
+        "pagination: JSON shaklidagi HTTP javob",
+        "JsonResponse: JSON shaklidagi HTTP javob",
+        "JsonResponse: natijalarni sahifalarga boʻlish"
+      ],
+      "answer": [
+        "pagination: natijalarni sahifalarga boʻlish",
+        "JsonResponse: JSON shaklidagi HTTP javob"
+      ],
+      "why": "pagination: natijalarni sahifalarga boʻlish; JsonResponse: JSON shaklidagi HTTP javob"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T8-K8",
+      "seconds": 35,
+      "id": "S13-T8-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(min(25,3*10))",
+      "options": [],
+      "answer": "25",
+      "why": "Natija: 25"
+    },
+    {
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T8-K8",
+      "seconds": 35,
+      "id": "S13-T8-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 25",
+      "code": "print(min(25,3*___))",
+      "options": [],
+      "answer": "10",
+      "why": "Yetishmayotgan qism: 10"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C1-tf",
+      "kind": "tf",
+      "prompt": "DEBUG=False — production xato tafsilotlarini yashirish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "DEBUG=False: production xato tafsilotlarini yashirish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C1",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C1-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "DEBUG=False: production xato tafsilotlarini yashirish",
+        "DEBUG=False: maxfiy kriptografik kalit",
+        "SECRET_KEY: maxfiy kriptografik kalit",
+        "SECRET_KEY: production xato tafsilotlarini yashirish"
+      ],
+      "answer": [
+        "DEBUG=False: production xato tafsilotlarini yashirish",
+        "SECRET_KEY: maxfiy kriptografik kalit"
+      ],
+      "why": "DEBUG=False: production xato tafsilotlarini yashirish; SECRET_KEY: maxfiy kriptografik kalit"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K1",
+      "seconds": 35,
+      "id": "S13-T9-K1-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(bool('False'))",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K1",
+      "seconds": 35,
+      "id": "S13-T9-K1-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print(bool(___))",
+      "options": [],
+      "answer": "'False'",
+      "why": "Yetishmayotgan qism: 'False'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C2-tf",
+      "kind": "tf",
+      "prompt": "SECRET_KEY — ruxsat etilgan hostlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "SECRET_KEY: maxfiy kriptografik kalit."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C2",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C2-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "SECRET_KEY: maxfiy kriptografik kalit",
+        "SECRET_KEY: ruxsat etilgan hostlar",
+        "ALLOWED_HOSTS: ruxsat etilgan hostlar",
+        "ALLOWED_HOSTS: maxfiy kriptografik kalit"
+      ],
+      "answer": [
+        "SECRET_KEY: maxfiy kriptografik kalit",
+        "ALLOWED_HOSTS: ruxsat etilgan hostlar"
+      ],
+      "why": "SECRET_KEY: maxfiy kriptografik kalit; ALLOWED_HOSTS: ruxsat etilgan hostlar"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K2",
+      "seconds": 35,
+      "id": "S13-T9-K2-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('False'=='1')",
+      "options": [],
+      "answer": "False",
+      "why": "Natija: False"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K2",
+      "seconds": 35,
+      "id": "S13-T9-K2-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: False",
+      "code": "print('False'==___)",
+      "options": [],
+      "answer": "'1'",
+      "why": "Yetishmayotgan qism: '1'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C3-tf",
+      "kind": "tf",
+      "prompt": "ALLOWED_HOSTS — ruxsat etilgan hostlar. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "ALLOWED_HOSTS: ruxsat etilgan hostlar."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "easy",
+      "family": "S13-T9-C3",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C3-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "ALLOWED_HOSTS: ruxsat etilgan hostlar",
+        "ALLOWED_HOSTS: statik fayllarni yigʻish",
+        "collectstatic: statik fayllarni yigʻish",
+        "collectstatic: ruxsat etilgan hostlar"
+      ],
+      "answer": [
+        "ALLOWED_HOSTS: ruxsat etilgan hostlar",
+        "collectstatic: statik fayllarni yigʻish"
+      ],
+      "why": "ALLOWED_HOSTS: ruxsat etilgan hostlar; collectstatic: statik fayllarni yigʻish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K3",
+      "seconds": 35,
+      "id": "S13-T9-K3-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('mirae.uz,www.mirae.uz'.split(','))",
+      "options": [],
+      "answer": "['mirae.uz', 'www.mirae.uz']",
+      "why": "Natija: ['mirae.uz', 'www.mirae.uz']"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "easy",
+      "family": "S13-T9-K3",
+      "seconds": 35,
+      "id": "S13-T9-K3-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: ['mirae.uz', 'www.mirae.uz']",
+      "code": "print('mirae.uz,www.mirae.uz'.___(','))",
+      "options": [],
+      "answer": "split",
+      "why": "Yetishmayotgan qism: split"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C4-tf",
+      "kind": "tf",
+      "prompt": "collectstatic — WSGI serveri. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "collectstatic: statik fayllarni yigʻish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C4",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C4-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "collectstatic: statik fayllarni yigʻish",
+        "collectstatic: WSGI serveri",
+        "gunicorn: WSGI serveri",
+        "gunicorn: statik fayllarni yigʻish"
+      ],
+      "answer": [
+        "collectstatic: statik fayllarni yigʻish",
+        "gunicorn: WSGI serveri"
+      ],
+      "why": "collectstatic: statik fayllarni yigʻish; gunicorn: WSGI serveri"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K4",
+      "seconds": 35,
+      "id": "S13-T9-K4-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('api.mirae.uz'.endswith('.mirae.uz'))",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K4",
+      "seconds": 35,
+      "id": "S13-T9-K4-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('api.mirae.uz'.endswith(___))",
+      "options": [],
+      "answer": "'.mirae.uz'",
+      "why": "Yetishmayotgan qism: '.mirae.uz'"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C5-tf",
+      "kind": "tf",
+      "prompt": "gunicorn — WSGI serveri. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "gunicorn: WSGI serveri."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C5",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C5-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "gunicorn: WSGI serveri",
+        "gunicorn: production sozlamalarini tekshirish",
+        "check --deploy: production sozlamalarini tekshirish",
+        "check --deploy: WSGI serveri"
+      ],
+      "answer": [
+        "gunicorn: WSGI serveri",
+        "check --deploy: production sozlamalarini tekshirish"
+      ],
+      "why": "gunicorn: WSGI serveri; check --deploy: production sozlamalarini tekshirish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K5",
+      "seconds": 35,
+      "id": "S13-T9-K5-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(2*4+1)",
+      "options": [],
+      "answer": "9",
+      "why": "Natija: 9"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K5",
+      "seconds": 35,
+      "id": "S13-T9-K5-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: 9",
+      "code": "print(2*4+___)",
+      "options": [],
+      "answer": "1",
+      "why": "Yetishmayotgan qism: 1"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C6-tf",
+      "kind": "tf",
+      "prompt": "check --deploy — shifrlangan HTTP transporti. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "check --deploy: production sozlamalarini tekshirish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "medium",
+      "family": "S13-T9-C6",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C6-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "check --deploy: production sozlamalarini tekshirish",
+        "check --deploy: shifrlangan HTTP transporti",
+        "HTTPS: shifrlangan HTTP transporti",
+        "HTTPS: production sozlamalarini tekshirish"
+      ],
+      "answer": [
+        "check --deploy: production sozlamalarini tekshirish",
+        "HTTPS: shifrlangan HTTP transporti"
+      ],
+      "why": "check --deploy: production sozlamalarini tekshirish; HTTPS: shifrlangan HTTP transporti"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K6",
+      "seconds": 35,
+      "id": "S13-T9-K6-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print(len('abcde'*10)>=50)",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "medium",
+      "family": "S13-T9-K6",
+      "seconds": 35,
+      "id": "S13-T9-K6-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print(len('abcde'*10)>=___)",
+      "options": [],
+      "answer": "50",
+      "why": "Yetishmayotgan qism: 50"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "hard",
+      "family": "S13-T9-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C7-tf",
+      "kind": "tf",
+      "prompt": "HTTPS — shifrlangan HTTP transporti. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Rost",
+      "why": "HTTPS: shifrlangan HTTP transporti."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "hard",
+      "family": "S13-T9-C7",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C7-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "HTTPS: shifrlangan HTTP transporti",
+        "HTTPS: sozlamani koddan tashqarida berish",
+        "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish",
+        "Muhit oʻzgaruvchisi: shifrlangan HTTP transporti"
+      ],
+      "answer": [
+        "HTTPS: shifrlangan HTTP transporti",
+        "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish"
+      ],
+      "why": "HTTPS: shifrlangan HTTP transporti; Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T9-K7",
+      "seconds": 35,
+      "id": "S13-T9-K7-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('django-insecure-demo'.startswith('django-insecure-'))",
+      "options": [],
+      "answer": "True",
+      "why": "Natija: True"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T9-K7",
+      "seconds": 35,
+      "id": "S13-T9-K7-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: True",
+      "code": "print('django-insecure-demo'.___('django-insecure-'))",
+      "options": [],
+      "answer": "startswith",
+      "why": "Yetishmayotgan qism: startswith"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "hard",
+      "family": "S13-T9-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C8-tf",
+      "kind": "tf",
+      "prompt": "Muhit oʻzgaruvchisi — production xato tafsilotlarini yashirish. Rostmi?",
+      "options": [
+        "Rost",
+        "Yolg‘on"
+      ],
+      "answer": "Yolg‘on",
+      "why": "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish."
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "origin": "academy-django-adapted",
+      "sourceLesson": "13.9",
+      "difficulty": "hard",
+      "family": "S13-T9-C8",
+      "code": "",
+      "seconds": 30,
+      "id": "S13-T9-C8-multi",
+      "kind": "multi",
+      "prompt": "Toʻgʻri ikkita tushuncha va vazifa juftligini belgilang.",
+      "options": [
+        "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish",
+        "Muhit oʻzgaruvchisi: production xato tafsilotlarini yashirish",
+        "DEBUG=False: production xato tafsilotlarini yashirish",
+        "DEBUG=False: sozlamani koddan tashqarida berish"
+      ],
+      "answer": [
+        "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish",
+        "DEBUG=False: production xato tafsilotlarini yashirish"
+      ],
+      "why": "Muhit oʻzgaruvchisi: sozlamani koddan tashqarida berish; DEBUG=False: production xato tafsilotlarini yashirish"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T9-K8",
+      "seconds": 35,
+      "id": "S13-T9-K8-output",
+      "kind": "output",
+      "prompt": "Kod natijasini aynan yozing (Django tushunchasining xavfsiz Python modeli).",
+      "code": "print('mysite'+'.wsgi:application')",
+      "options": [],
+      "answer": "mysite.wsgi:application",
+      "why": "Natija: mysite.wsgi:application"
+    },
+    {
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "origin": "academy-django-adapted",
+      "difficulty": "hard",
+      "family": "S13-T9-K8",
+      "seconds": 35,
+      "id": "S13-T9-K8-missing",
+      "kind": "missing",
+      "prompt": "Berilgan natija uchun boʻsh joyni toʻldiring: mysite.wsgi:application",
+      "code": "print('mysite'+___)",
+      "options": [],
+      "answer": "'.wsgi:application'",
+      "why": "Yetishmayotgan qism: '.wsgi:application'"
     }
   ],
   "problems": [
@@ -82775,6 +88229,681 @@
       ],
       "points": 1500,
       "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-01",
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "title": "MVT qismi",
+      "description": "Fayl yoʻli beriladi. Oxirgi nom models.py bo'lsa Model, views.py bo'lsa View, urls.py bo'lsa URL, .html bilan tugasa Template, aks holda boshqa chiqaring.",
+      "solution": "s=input().split('/')[-1]\nprint('Template' if s.endswith('.html') else {'models.py':'Model','views.py':'View','urls.py':'URL'}.get(s,'boshqa'))",
+      "tests": [
+        {
+          "input": "blog/views.py\n",
+          "output": "View"
+        },
+        {
+          "input": "pages/index.html\n",
+          "output": "Template"
+        },
+        {
+          "input": "settings.py\n",
+          "output": "boshqa"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-02",
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "title": "INSTALLED_APPS",
+      "description": "Birinchi qatorda bo'sh joy bilan ajratilgan ilovalar, ikkinchi qatorda yangi ilova. Ro'yxatda yo'q bo'lsa oxiriga qo'shing va bo'sh joy bilan chiqaring.",
+      "solution": "a=input().split()\ns=input()\nif s not in a:a.append(s)\nprint(' '.join(a))",
+      "tests": [
+        {
+          "input": "admin auth\nblog\n",
+          "output": "admin auth blog"
+        },
+        {
+          "input": "blog\nblog\n",
+          "output": "blog"
+        },
+        {
+          "input": "\nnews\n",
+          "output": "news"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-03",
+      "sectionId": 13,
+      "topic": 122,
+      "sourceLesson": "13.1",
+      "title": "AppConfig nomi",
+      "description": "Kichik lotin harflari va pastki chiziqdan iborat ilova nomi beriladi. blog -> blog.apps.BlogConfig, online_dars -> online_dars.apps.OnlineDarsConfig formatini chiqaring.",
+      "solution": "s=input()\nprint(s+'.apps.'+''.join([x.title() for x in s.split('_')])+'Config')",
+      "tests": [
+        {
+          "input": "blog\n",
+          "output": "blog.apps.BlogConfig"
+        },
+        {
+          "input": "online_dars\n",
+          "output": "online_dars.apps.OnlineDarsConfig"
+        },
+        {
+          "input": "a_b_c\n",
+          "output": "a_b_c.apps.ABCConfig"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-04",
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "title": "Salomlashish view",
+      "description": "Ism satri beriladi; bo'sh joylarni tozalang va title() usulida yozing. Bo'sh bo'lsa Mehmon. Salom, ISM! chiqaring.",
+      "solution": "s=input().strip().title() or 'Mehmon'\nprint('Salom, '+s+'!')",
+      "tests": [
+        {
+          "input": "  madina \n",
+          "output": "Salom, Madina!"
+        },
+        {
+          "input": "\n",
+          "output": "Salom, Mehmon!"
+        },
+        {
+          "input": "ALI VALI\n",
+          "output": "Salom, Ali Vali!"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-05",
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "title": "Sahifa raqami",
+      "description": "Birinchi qator jami sahifalar (>=1), ikkinchi qator sahifa parametri. Butun son bo'lmasa 1, aks holda 1..jami oralig'iga siqing.",
+      "solution": "n=int(input())\ns=input()\ntry:a=int(s)\nexcept ValueError:a=1\nprint(max(1,min(a,n)))",
+      "tests": [
+        {
+          "input": "10\n3\n",
+          "output": "3"
+        },
+        {
+          "input": "10\nabc\n",
+          "output": "1"
+        },
+        {
+          "input": "5\n20\n",
+          "output": "5"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-06",
+      "sectionId": 13,
+      "topic": 123,
+      "sourceLesson": "13.2",
+      "title": "Metod tekshiruvi",
+      "description": "Birinchi qatorda ruxsat berilgan metodlar, ikkinchi qatorda so'rov metodi. Ruxsat bo'lsa 200, aks holda 405 chiqaring.",
+      "solution": "a=input().split()\nprint(200 if input() in a else 405)",
+      "tests": [
+        {
+          "input": "GET POST\nGET\n",
+          "output": "200"
+        },
+        {
+          "input": "GET\nPOST\n",
+          "output": "405"
+        },
+        {
+          "input": "PUT DELETE\nDELETE\n",
+          "output": "200"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-07",
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "title": "Jadval nomi",
+      "description": "Ilova va model nomlari bitta qatorda beriladi. Django standart jadval nomini ilova_model shaklida kichik harflarda chiqaring.",
+      "solution": "a,b=input().split()\nprint(a.lower()+'_'+b.lower())",
+      "tests": [
+        {
+          "input": "blog Post\n",
+          "output": "blog_post"
+        },
+        {
+          "input": "dokon MahsulotTuri\n",
+          "output": "dokon_mahsulotturi"
+        },
+        {
+          "input": "Kurs Topic\n",
+          "output": "kurs_topic"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-08",
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "title": "Migratsiya raqami",
+      "description": "Birinchi qatorda mavjud migratsiya raqamlari (bo'sh bo'lishi mumkin), ikkinchi qatorda model va maydon. Mavjud bo'lmasa 0001_initial.py, aks holda eng katta raqam + 1 va model_maydon (kichik harf) bilan 4 xonali nom chiqaring.",
+      "solution": "a=list(map(int,input().split()))\nm,f=input().split()\nif not a:print('0001_initial.py')\nelse:\n s=str(max(a)+1)\n print('0'*max(0,4-len(s))+s+'_'+m.lower()+'_'+f.lower()+'.py')",
+      "tests": [
+        {
+          "input": "1 2\nPost Rasm\n",
+          "output": "0003_post_rasm.py"
+        },
+        {
+          "input": "\nPost X\n",
+          "output": "0001_initial.py"
+        },
+        {
+          "input": "9\nBook Price\n",
+          "output": "0010_book_price.py"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-09",
+      "sectionId": 13,
+      "topic": 124,
+      "sourceLesson": "13.3",
+      "title": "Yangi maydonlar",
+      "description": "Birinchi qator eski maydonlar, ikkinchi qator yangi maydonlar, bo'sh joy bilan ajratilgan. Faqat yangi qo'shilganlarni yangi ro'yxat tartibida chiqaring; hech biri bo'lmasa 0.",
+      "solution": "a=input().split()\nb=input().split()\nr=[x for x in b if x not in a]\nprint(' '.join(r) if r else '0')",
+      "tests": [
+        {
+          "input": "id title\nid title body\n",
+          "output": "body"
+        },
+        {
+          "input": "a b\nb a\n",
+          "output": "0"
+        },
+        {
+          "input": "id\nid z a\n",
+          "output": "z a"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-10",
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "title": "Admin qidiruvi",
+      "description": "Birinchi qator n, ikkinchi qator qidiruv matni, keyin n ta sarlavha. Harf registridan qatʼi nazar qidiruv matni uchragan sarlavhalarni alohida qatorlarda chiqaring; topilmasa 0.",
+      "solution": "n=int(input())\ns=input().lower()\na=[]\nfor i in range(n):\n t=input()\n if s in t.lower():a.append(t)\nprint('\\n'.join(a) if a else '0')",
+      "tests": [
+        {
+          "input": "3\npython\nPython asoslari\nDjango\nPYTHON test\n",
+          "output": "Python asoslari\nPYTHON test"
+        },
+        {
+          "input": "1\nx\nabc\n",
+          "output": "0"
+        },
+        {
+          "input": "1\nali\nVali\n",
+          "output": "Vali"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-11",
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "title": "Admin tartiblash",
+      "description": "Birinchi qatorda ASC yoki DESC, ikkinchi qatorda butun sonlar. Mos tartibda sonlarni bo'sh joy bilan chiqaring.",
+      "solution": "d=input()\na=list(map(int,input().split()))\na=sorted(a,reverse=d=='DESC')\nprint(' '.join([str(x) for x in a]))",
+      "tests": [
+        {
+          "input": "ASC\n3 1 2\n",
+          "output": "1 2 3"
+        },
+        {
+          "input": "DESC\n3 1 2\n",
+          "output": "3 2 1"
+        },
+        {
+          "input": "ASC\n4 4 -1\n",
+          "output": "-1 4 4"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-12",
+      "sectionId": 13,
+      "topic": 125,
+      "sourceLesson": "13.4",
+      "title": "Admin sahifasi",
+      "description": "Birinchi qator sahifa raqami p>=1 va hajmi k>=1, ikkinchi qator yozuv IDlari. Sahifadagi IDlarni bo'sh joy bilan chiqaring; bo'sh bo'lsa 0.",
+      "solution": "p,k=map(int,input().split())\na=input().split()[(p-1)*k:p*k]\nprint(' '.join(a) if a else '0')",
+      "tests": [
+        {
+          "input": "2 3\n1 2 3 4 5\n",
+          "output": "4 5"
+        },
+        {
+          "input": "3 2\n1 2\n",
+          "output": "0"
+        },
+        {
+          "input": "1 1\n7 8\n",
+          "output": "7"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-13",
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "title": "filter gte",
+      "description": "Birinchi qator narx chegarasi, ikkinchi qator narxlar. Chegaraga teng yoki katta narxlarni asl tartibda chiqaring; yo'q bo'lsa 0.",
+      "solution": "n=int(input())\na=list(map(int,input().split()))\nr=[str(x) for x in a if x>=n]\nprint(' '.join(r) if r else '0')",
+      "tests": [
+        {
+          "input": "50\n20 50 80\n",
+          "output": "50 80"
+        },
+        {
+          "input": "10\n1 2\n",
+          "output": "0"
+        },
+        {
+          "input": "0\n0 1 -1\n",
+          "output": "0 1"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-14",
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "title": "Yagona obyekt",
+      "description": "Birinchi qator qidiriladigan ID, ikkinchi qator IDlar ro'yxati. Bir marta uchrasa OK, yo'q bo'lsa DoesNotExist, ko'p bo'lsa MultipleObjectsReturned chiqaring.",
+      "solution": "x=input()\nn=input().split().count(x)\nprint('OK' if n==1 else 'DoesNotExist' if n==0 else 'MultipleObjectsReturned')",
+      "tests": [
+        {
+          "input": "2\n1 2 3\n",
+          "output": "OK"
+        },
+        {
+          "input": "9\n1 2\n",
+          "output": "DoesNotExist"
+        },
+        {
+          "input": "1\n1 1\n",
+          "output": "MultipleObjectsReturned"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-15",
+      "sectionId": 13,
+      "topic": 126,
+      "sourceLesson": "13.5",
+      "title": "Agregatlar",
+      "description": "Bo'sh bo'lmagan butun sonlar ro'yxati beriladi. Soni, yig'indisi, minimumi va maksimumini bo'sh joy bilan chiqaring.",
+      "solution": "a=list(map(int,input().split()))\nprint(len(a),sum(a),min(a),max(a))",
+      "tests": [
+        {
+          "input": "50 30 80\n",
+          "output": "3 160 30 80"
+        },
+        {
+          "input": "7\n",
+          "output": "1 7 7 7"
+        },
+        {
+          "input": "-2 0 4\n",
+          "output": "3 2 -2 4"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-16",
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "title": "Mini shablon",
+      "description": "Birinchi qator {{ ism }} belgisi bo'lishi mumkin bo'lgan shablon, ikkinchi qator ism. Barcha {{ ism }} belgilarini ism bilan almashtiring. Bu faqat matn modeli, HTML render qilinmaydi.",
+      "solution": "s=input()\nn=input()\nprint(s.replace('{{ ism }}',n))",
+      "tests": [
+        {
+          "input": "Salom {{ ism }}!\nAli\n",
+          "output": "Salom Ali!"
+        },
+        {
+          "input": "{{ ism }} / {{ ism }}\nA\n",
+          "output": "A / A"
+        },
+        {
+          "input": "Salom\nAli\n",
+          "output": "Salom"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-17",
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "title": "Matnni qisqartirish",
+      "description": "Birinchi qator maksimal so'z soni n>=1, ikkinchi qator matn. So'zlar soni n dan ko'p bo'lsa dastlabki n so'z va bo'sh joy bilan … qo'shing, aks holda so'zlarni bitta bo'sh joy bilan birlashtiring.",
+      "solution": "n=int(input())\na=input().split()\nprint(' '.join(a[:n])+(' …' if len(a)>n else ''))",
+      "tests": [
+        {
+          "input": "3\nDjango tez va qulay\n",
+          "output": "Django tez va …"
+        },
+        {
+          "input": "5\nSalom dunyo\n",
+          "output": "Salom dunyo"
+        },
+        {
+          "input": "1\nA B\n",
+          "output": "A …"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-18",
+      "sectionId": 13,
+      "topic": 127,
+      "sourceLesson": "13.6",
+      "title": "HTML escaping",
+      "description": "Berilgan matnda &, <, > belgilarini mos ravishda &amp;, &lt;, &gt; bilan almashtiring. Ampersandni birinchi almashtiring.",
+      "solution": "s=input()\nprint(s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;'))",
+      "tests": [
+        {
+          "input": "<b>&</b>\n",
+          "output": "&lt;b&gt;&amp;&lt;/b&gt;"
+        },
+        {
+          "input": "A B\n",
+          "output": "A B"
+        },
+        {
+          "input": "&lt;\n",
+          "output": "&amp;lt;"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-19",
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "title": "URL reverse modeli",
+      "description": "Birinchi qator /post/<int:pk>/ kabi shablon, ikkinchi qator ID. <int:pk> o'rniga ID ni qo'ying.",
+      "solution": "s=input()\nn=input()\nprint(s.replace('<int:pk>',n))",
+      "tests": [
+        {
+          "input": "/post/<int:pk>/\n42\n",
+          "output": "/post/42/"
+        },
+        {
+          "input": "/book/<int:pk>/edit/\n5\n",
+          "output": "/book/5/edit/"
+        },
+        {
+          "input": "/home/\n1\n",
+          "output": "/home/"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-20",
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "title": "Obyekt yoki 404",
+      "description": "Birinchi qator ID, ikkinchi qator mavjud IDlar. ID mavjud bo'lsa 200, aks holda 404 chiqaring.",
+      "solution": "x=input()\nprint(200 if x in input().split() else 404)",
+      "tests": [
+        {
+          "input": "5\n1 5 8\n",
+          "output": "200"
+        },
+        {
+          "input": "2\n1 3\n",
+          "output": "404"
+        },
+        {
+          "input": "0\n0\n",
+          "output": "200"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-21",
+      "sectionId": 13,
+      "topic": 128,
+      "sourceLesson": "13.7",
+      "title": "Breadcrumbs",
+      "description": "/blog/post/5/ kabi yo'l beriladi. Avval / ni, keyin har bir bo'sh bo'lmagan segmentgacha to'plangan yo'lni / bilan tugatib alohida qatorlarda chiqaring.",
+      "solution": "a=input().split('/')\np='/'\nprint(p)\nfor x in a:\n if x:\n  p+=x+'/'\n  print(p)",
+      "tests": [
+        {
+          "input": "/blog/post/5/\n",
+          "output": "/\n/blog/\n/blog/post/\n/blog/post/5/"
+        },
+        {
+          "input": "/\n",
+          "output": "/"
+        },
+        {
+          "input": "/a//b/\n",
+          "output": "/\n/a/\n/a/b/"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-22",
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "title": "API sahifalash",
+      "description": "Birinchi qator jami element n>=0, sahifa p>=1, hajm k>=1. Oxirgi sahifa kamida 1; p noto'g'ri bo'lsa 404. Aks holda avvalgi va keyingi sahifalar raqami (yo'q bo'lsa 0) chiqaring.",
+      "solution": "n,p,k=map(int,input().split())\nm=max(1,(n+k-1)//k)\nif p>m:print(404)\nelse:print(p-1 if p>1 else 0,p+1 if p<m else 0)",
+      "tests": [
+        {
+          "input": "25 2 10\n",
+          "output": "1 3"
+        },
+        {
+          "input": "0 1 10\n",
+          "output": "0 0"
+        },
+        {
+          "input": "5 2 10\n",
+          "output": "404"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-23",
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "title": "Majburiy maydonlar",
+      "description": "Birinchi qator majburiy kalitlar, ikkinchi qator kelgan kalitlar. Yetishmaganlarini majburiy tartibda bo'sh joy bilan chiqaring; hammasi bor bo'lsa 201.",
+      "solution": "a=input().split()\nb=input().split()\nr=[x for x in a if x not in b]\nprint(' '.join(r) if r else '201')",
+      "tests": [
+        {
+          "input": "nom narx\nnom\n",
+          "output": "narx"
+        },
+        {
+          "input": "a b\nb a\n",
+          "output": "201"
+        },
+        {
+          "input": "a b c\nb\n",
+          "output": "a c"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-24",
+      "sectionId": 13,
+      "topic": 129,
+      "sourceLesson": "13.8",
+      "title": "Mini REST",
+      "description": "Birinchi qator GET yoki DELETE yoki boshqa metod va ID, ikkinchi qator mavjud IDlar. GET uchun mavjud 200, yo'q 404; DELETE uchun mavjud 204, yo'q 404; boshqa metod 405.",
+      "solution": "m,x=input().split()\na=input().split()\nif m not in ['GET','DELETE']:print(405)\nelif x not in a:print(404)\nelse:print(200 if m=='GET' else 204)",
+      "tests": [
+        {
+          "input": "GET 2\n1 2\n",
+          "output": "200"
+        },
+        {
+          "input": "DELETE 2\n1 2\n",
+          "output": "204"
+        },
+        {
+          "input": "PATCH 2\n1\n",
+          "output": "405"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-25",
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "title": "DEBUG sozlamasi",
+      "description": "Soxta DJANGO_DEBUG qiymati beriladi. Bo'sh joy va harf registrini hisobga olmay 1,true,yes bo'lsa True, boshqa holatda False chiqaring.",
+      "solution": "print(input().strip().lower() in ['1','true','yes'])",
+      "tests": [
+        {
+          "input": "False\n",
+          "output": "False"
+        },
+        {
+          "input": " YES \n",
+          "output": "True"
+        },
+        {
+          "input": "1\n",
+          "output": "True"
+        }
+      ],
+      "points": 1000,
+      "difficulty": "Oson"
+    },
+    {
+      "id": "P13-26",
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "title": "ALLOWED_HOSTS modeli",
+      "description": "Birinchi qator oddiy domen (portsiz), ikkinchi qator ruxsat etilgan domenlar. Harf registri farqsiz; * hammasiga ruxsat, .domen domenning o'zi va subdomenlariga mos, boshqa holatda aniq moslik. True yoki False chiqaring.",
+      "solution": "h=input().lower()\na=input().lower().split()\nok=False\nfor x in a:\n if x=='*' or h==x or (x.startswith('.') and (h==x[1:] or h.endswith(x))):ok=True\nprint(ok)",
+      "tests": [
+        {
+          "input": "api.mirae.uz\n.mirae.uz\n",
+          "output": "True"
+        },
+        {
+          "input": "evil-mirae.uz\n.mirae.uz\n",
+          "output": "False"
+        },
+        {
+          "input": "mirae.uz\n.mirae.uz\n",
+          "output": "True"
+        }
+      ],
+      "points": 1250,
+      "difficulty": "O‘rta"
+    },
+    {
+      "id": "P13-27",
+      "sectionId": 13,
+      "topic": 130,
+      "sourceLesson": "13.9",
+      "title": "Gunicorn buyrug'i",
+      "description": "Loyiha nomi, CPU soni va port beriladi. Ishchilar sonini 2*CPU+1 deb olib, gunicorn LOYIHA.wsgi:application --workers N --bind 0.0.0.0:PORT formatidagi buyruq matnini chiqaring. Buyruqni ishga tushirmang.",
+      "solution": "s,c,p=input().split()\nprint('gunicorn '+s+'.wsgi:application --workers '+str(2*int(c)+1)+' --bind 0.0.0.0:'+p)",
+      "tests": [
+        {
+          "input": "mysite 2 8000\n",
+          "output": "gunicorn mysite.wsgi:application --workers 5 --bind 0.0.0.0:8000"
+        },
+        {
+          "input": "blog 1 9000\n",
+          "output": "gunicorn blog.wsgi:application --workers 3 --bind 0.0.0.0:9000"
+        },
+        {
+          "input": "app 4 10000\n",
+          "output": "gunicorn app.wsgi:application --workers 9 --bind 0.0.0.0:10000"
+        }
+      ],
+      "points": 1500,
+      "difficulty": "O‘rta"
     }
   ],
   "schemaVersion": 3,
@@ -82986,6 +89115,23 @@
         119,
         120,
         121
+      ]
+    },
+    {
+      "id": 13,
+      "order": 12,
+      "title": "Django bilan veb-ilovalar",
+      "source": "Mirae Python Academy, 13.1–13.9 (uploaded curriculum)",
+      "topicIds": [
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
       ]
     }
   ]
