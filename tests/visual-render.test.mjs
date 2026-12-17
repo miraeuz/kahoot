@@ -27,3 +27,21 @@ test('password visibility control and empty contest search render',()=>{const {a
 test('submitted server answer wins over stale local option selection',()=>{const {app}=harness();setScreen(app,'player','question',{question:{...q,kind:'tf',options:['Rost','Yolg‘on']}});app.state.snap.me={...me,answer:{value:'Rost'}};app.state.answer='Yolg‘on';const options=[];walk(app.render(),x=>{if(x.tag==='button'&&x.props.className?.startsWith('option '))options.push(x)});assert.equal(options.length,2);assert.equal(options[0].props['aria-pressed'],true);assert.equal(options[1].props['aria-pressed'],false)});
 
 test('lobby renders separate accessible participant name and decorative initials',()=>{const {app}=harness();setScreen(app,'host','lobby');let participant;walk(app.render(),x=>{if(x.props.className==='personname')participant=x});assert.ok(participant);assert.equal(strings(participant),'Ali')});
+
+test('Universe join modal selects one of 51 avatars, remembers choice and closes',()=>{
+ const {app}=harness();const find=(n,pred)=>{let match;walk(n,x=>{if(!match&&pred(x))match=x});return match};const count=(n,pred)=>{let k=0;walk(n,x=>{if(pred(x))k++});return k};
+ let tree=app.render();assert.equal(find(tree,x=>x.props.role==='dialog'),undefined);
+ const join=find(tree,x=>x.tag==='button'&&strings(x)==='O‘yinga kirish');assert.ok(join);join.props.onClick();
+ tree=app.render();assert.ok(find(tree,x=>x.props.role==='dialog'));assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),35);
+ find(tree,x=>x.tag==='button'&&strings(x)==='Anime · 16').props.onClick();
+ tree=app.render();assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),16);
+ find(tree,x=>x.props['aria-label']==='Gojo').props.onClick();assert.equal(app.state.avatarId,'anime-01');assert.equal(find(app.render(),x=>x.props['aria-label']==='Gojo').props['aria-pressed'],true);
+ find(app.render(),x=>x.props['aria-label']==='Kirish oynasini yopish').props.onClick();assert.equal(app.state.entryOpen,false);
+ assert.equal(find(app.render(),x=>x.props.role==='dialog'),undefined);
+});
+test('Universe avatar appears in lobby and podium and old players retain initials',()=>{
+ const {app}=harness();setScreen(app,'player','lobby');assert.ok(classes(app.render()).includes('avatar-initials'));
+ const member={...ranking[0],avatar:'heroes-35'};app.state.snap.room.leaderboard=[member];app.state.snap.me={...me,avatar:'heroes-35'};
+ let sprite;walk(app.render(),x=>{if(x.props.className==='avatar-art')sprite=x});assert.ok(sprite);assert.equal(sprite.props.style.backgroundImage,'url(/avatars/heroes.webp)');
+ setScreen(app,'player','final',{leaderboard:[member]});assert.ok(classes(app.render()).includes('avatar-art'));
+});
