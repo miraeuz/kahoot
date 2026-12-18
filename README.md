@@ -22,7 +22,7 @@ Requirements: Node.js 22 and Python 3.10+ (`python3` on Linux/macOS, `python` on
 
 ## Curriculum
 
-The uploaded `Mirae-Python-Academy-Liquid-source (4)(1).zip`, `academy/src/data/course.json`, first available section is numbered **2**, titled **Python asoslari**, and contains exactly 16 topics (`2.1`–`2.16`). This is used as the requested first taught unit. The quiz covers every lesson; the coding exercises use beginner straight-line constructs from those lessons. Global/local scope is assessed in the quiz, not in the restricted coding interpreter. The bank contains 576 quiz questions and 20 problems with 58 test cases. Topic names and IDs are embedded in `bank.json`. `generate.py` rebuilds the question bank from the original source ZIP if desired: `python generate.py path/to/academy-source.zip`.
+Current release scope: **sections 2–13**, 12 sections, 130 topics, 4,224 quiz variants and 343 Python coding problems. Section 14 is intentionally excluded. The original Academy course starts at section 2. The bundled `bank.json` is the authoritative release bank; older generation scripts and historical release notes describe earlier subsets, not the complete current curriculum. Advanced topics are assessed with controlled exercises rather than an unrestricted Python runtime.
 
 ## Technical architecture and security
 
@@ -189,3 +189,7 @@ Cosmic lobby/countdown/podium, accessible quiz progress, collapsible ranking, cl
 Edge-connected matte removal on local bundled sprites, with cached canvas output and original sprite fallback. Dark-mode cosmic surfaces, larger foreground characters, full-height desktop registration with 10-column all-avatar grid, more compact Host Studio and functional avatar-management shortcuts. No synthetic data or game-rule changes.
 
 Reference artwork: the approved reference designs supply two decorative-only crops (hero character ensemble and dashboard mascot). The UI is still built from real components and all forms, cards and data remain live. Existing sprites are the fallback if artwork cannot load.
+
+## V4.2 RC2 — Final release audit candidate
+
+Reference corrections are merged. The prior verified UI artifact contains 73 screenshots, 103 passed browser checks, nine targeted accessibility scans without reported violations, 46 passed Node tests and 13 passed Python test scripts. RC2 adds malformed-request validation, generic unexpected-error responses, expired login-attempt cleanup and fail-closed handling of damaged state files. This is a release candidate pending its own full CI and deployment. Render free storage is ephemeral; back up reports externally and do not rely on custom uploads or history surviving redeploys. Public deployment requires a strong HOST_PASSWORD and NODE_ENV=production. The restricted Python judge is not a general-purpose sandbox. See RELEASE-AUDIT.md for evidence and remaining acceptance criteria.
