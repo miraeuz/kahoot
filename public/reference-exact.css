@@ -223,28 +223,55 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
 [data-theme="dark"] .reference-registration .avatar-choice:hover{box-shadow:inset 0 0 0 1px #a7a2ff,0 0 12px #936aff55}
 @media(min-width:75rem) and (min-height:42rem){.reference-registration .avatar-choice{padding:.08rem}.ref-avatar-preview-grid button{padding:.12rem}.studio-view .dashnavitem{min-height:2.65rem}.registration-open .reference-feature-bar{box-shadow:-2px 2px 18px #e66afb88,2px -2px 18px #69e1ff77,inset 0 0 24px #ae8cff44}}
 
-/* Feather the entire artwork perimeter, not only its upper edge. Keep the
-   illustration proportional and blend it into the shared cosmic scene. */
-.reference-ensemble-art[data-loaded=true],.registration-open .reference-ensemble-art[data-loaded=true]{object-fit:contain;object-position:center bottom;mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 24%,#000 92%,transparent);mask-composite:intersect;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 24%,#000 92%,transparent);-webkit-mask-composite:source-in}
-.reference-characters:has(.reference-ensemble-art[data-loaded=true]){overflow:visible}
-@media(min-width:75rem) and (min-height:42rem){.registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){height:46%;overflow:visible}.registration-open .reference-ensemble-art[data-loaded=true]{object-fit:contain}}
-
-/* Use the character scene as the continuous lower hero background, not a
-   rectangular foreground image. The upper region shares the same base color.
-   Keep the live Three.js wordmark and real controls above the artwork. */
-html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]){
- background-image:linear-gradient(180deg,#080e27 0%,#080e27ee 23%,#080e2700 65%),url('/artwork/landing-ensemble.webp');
- background-size:100% 100%,100% auto;
- background-position:center,center bottom;
- background-repeat:no-repeat;
- border:0;box-shadow:none;border-radius:0;
+/* One illustration from sky through foreground. The join view uses the entire left column. */
+html[data-theme] .welcome-view .reference-hero{
+ background:#080928 url('/artwork/landing-universe.webp') right 70% / auto 139% no-repeat;
+ isolation:isolate;overflow:hidden
 }
-html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]) .reference-ensemble-art{visibility:hidden}
-html[data-theme=dark] .welcome-view .reference-hero .reference-copy{position:relative;z-index:3}
+.welcome-view .reference-hero .reference-copy{position:relative;z-index:3}
+.welcome-view .reference-hero .reference-scene{background:none}
+.welcome-view .reference-hero .reference-characters{display:none}
+.welcome-view .reference-hero .reference-orbit-wrap{inset:0 2% 56% 2%}
+.welcome-view .reference-hero .reference-orbit-art[data-loaded=true]{mix-blend-mode:screen;mask-image:radial-gradient(ellipse 60% 59%,black 56%,transparent 96%)}
+.ref-welcome-banner::after{mask-image:linear-gradient(to right,transparent,#000 10%)}
+@media(min-width:50.01rem){
+ html[data-theme] .welcome-view:not(.registration-open) .reference-hero{
+ background-image:linear-gradient(90deg,#090b2b 0%,#090b2b 46.2%,#090b2bb0 50%,transparent 59%),url('/artwork/landing-universe.webp');
+ background-size:100% 100%,54% auto;background-position:center,right 68%}
+}
 @media(min-width:75rem) and (min-height:42rem){
- html[data-theme=dark] .registration-open .reference-hero:has(.reference-ensemble-art[data-loaded=true]){background-size:100% 100%,100% auto;background-position:center,center bottom}
- html[data-theme=dark] .registration-open .reference-landing{background:#080e27}
+ html[data-theme] .registration-open .reference-landing{background:#080928;padding:0 0 1rem;gap:0}
+ html[data-theme] .registration-open .reference-hero{background-size:100% 115%;background-position:center top}
+ .registration-open .reference-hero .reference-copy{padding:clamp(1rem,3vh,2rem) 0 0 2.1vw;width:51%;max-width:51%}
+ .registration-open .reference-hero .reference-copy h2{font-size:min(1.68vw,2.9vh);line-height:1.15}
+ .registration-open .reference-hero .reference-copy>p:not(.reference-kicker){max-width:100%;font-size:min(1vw,1.7vh)}
+ .registration-open .reference-hero .reference-orbit-wrap{inset:7% 0 43% 49%}
+ .registration-open .reference-feature-bar{margin:-1rem 1.1rem 1rem;position:relative;z-index:4;background:linear-gradient(120deg,#392864ed,#151c49f5)}
+ .reference-registration .avatar-grid{grid-auto-rows:max(3.4rem,calc((100% - .36rem)/4));gap:.12rem}
+ .reference-registration .avatar-grid .avatar-choice{width:100%;height:100%;min-height:0;aspect-ratio:auto;padding:0}
+ .reference-registration .avatar-choice .universe-avatar{width:auto;height:100%;max-width:100%;aspect-ratio:1}
 }
-@media(max-width:40rem){
- html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]){background-size:100% 100%,auto 48%;background-position:center,center bottom}
+@media(max-width:50rem){
+ html[data-theme] .welcome-view .reference-hero{background-size:100% auto;background-position:center bottom}
+ .welcome-view .reference-hero .reference-scene{min-height:91vw}
+ .welcome-view .reference-hero .reference-orbit-wrap{inset:0 6% 52%}
+}
+.reference-orbit-wrap:has([data-webgl=ready])::before,.reference-orbit-wrap:has([data-webgl=ready])::after{display:none}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-hero .reference-copy h2{font-size:1.48vw;max-width:100%}
+ .registration-open .reference-hero .reference-copy h1{font-size:min(4.2vw,7.3vh)}
+ .registration-open .reference-hero .reference-copy .reference-actions{margin-top:1.4vh}
+ .reference-registration .avatar-grid .avatar-choice .universe-avatar{width:100%;height:auto;max-height:100%;aspect-ratio:1}
+}
+@media(min-width:75rem) and (min-height:42rem) and (max-height:50rem){
+ .registration-open .reference-hero .reference-copy{padding-top:.5rem}
+ .registration-open .reference-hero .reference-copy h2{font-size:min(1.4vw,2.7vh)}
+ .registration-open .reference-hero .reference-copy>p:not(.reference-kicker){font-size:.8rem;line-height:1.25}
+ .registration-open .reference-hero .reference-actions button{min-height:2.6rem}
+}
+@media(min-width:75rem) and (min-height:42rem) and (max-height:52rem){
+ .reference-registration .registration-header{min-height:4rem;padding-block:.5rem}
+ .reference-registration .registration-steps{padding-block:.3rem;min-height:2.4rem}
+ .reference-registration .avatar-grid{grid-auto-rows:max(3.4rem,calc((100% - .24rem)/3))}
+ .reference-registration .avatar-picker .avatar-tabs button{min-height:2.65rem;padding-block:.15rem}
 }
