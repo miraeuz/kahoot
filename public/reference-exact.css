@@ -8,7 +8,7 @@ html[data-theme=dark] .welcome-view,html[data-theme=dark] .studio-view{
 .welcome-view>header{border-bottom-color:#8f79c944;background:linear-gradient(100deg,#131d42,#0d1634 55%,#102344)}
 .welcome-view .brand .logo{border-radius:50%;background:transparent;color:#e9eaff;box-shadow:0 0 1rem #57d9f15c;transform:rotate(-10deg)}
 .welcome-view .reference-nav a{font-weight:500;font-size:.94rem;color:#f2f3ff}
-.welcome-view .reference-nav a:first-child{color:white;background:linear-gradient(135deg,#5a358d,#3a326d);box-shadow:0 0 .8rem #ad6df155,inset 0 0 .6rem #a96afb55}
+.welcome-view .reference-nav a[aria-current]{color:white;background:linear-gradient(135deg,#5a358d,#3a326d);box-shadow:0 0 .8rem #ad6df155,inset 0 0 .6rem #a96afb55}
 .welcome-view .topnav .ghost,.welcome-view .topnav .secondary{border-radius:2rem}
 .reference-hero .reference-copy h1{font-weight:900;letter-spacing:-.065em}
 .reference-copy h2 span{color:#f6f5ff}
@@ -344,3 +344,21 @@ html[data-theme] .welcome-view .reference-hero{
 .reference-registration.gallery-expanded .avatar-picker .avatar-grid .avatar-choice .universe-avatar{width:100%;height:100%;max-height:100%}
 .reference-registration.gallery-expanded .avatar-picker .avatar-picked,.reference-registration.gallery-expanded .avatar-picker .field{align-self:stretch;width:100%}
 @media(max-width:42rem){.reference-registration.gallery-expanded .avatar-picker .avatar-grid{grid-auto-rows:clamp(5rem,27vw,7rem)}}
+
+/* Give small screens the same destinations as desktop. */
+.welcome-view .nav-toggle{display:none}
+.welcome-view #landing-home{scroll-margin-top:5rem}
+.welcome-view .reference-nav a{transition:background-color .15s,color .15s}
+html[data-theme=light] .welcome-view .reference-nav a:not([aria-current]){color:var(--text)}
+@media(max-width:64rem){
+ .welcome-view>header{gap:.4rem}
+ .welcome-view .nav-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:none}
+ .welcome-view .reference-nav.is-open{display:grid;position:absolute;top:100%;inset-inline:.6rem;grid-template-columns:repeat(2,minmax(0,1fr));padding:.55rem;gap:.4rem;border:1px solid var(--line);background:var(--panel);box-shadow:0 .9rem 2rem #03082155;border-radius:1rem;max-height:70dvh;overflow:auto}
+ .welcome-view .reference-nav.is-open a{font-size:.95rem;text-align:center;padding:.9rem .25rem;border-radius:.65rem}
+ .welcome-view .reference-nav.is-open a:not([aria-current]){color:var(--text)}
+}
+@media(hover:hover){
+ .app button:not(:disabled):hover,.app a[href]:hover{outline:1px solid color-mix(in srgb,var(--accent) 65%,var(--text));outline-offset:1px}
+}
+.app :is(button,a[href],select,input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.app :is(button,a[href]){transition:none!important}}
