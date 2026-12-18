@@ -367,3 +367,19 @@ html[data-theme=light] .welcome-view .reference-nav a:not([aria-current]){color:
 .invitation-actions button{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:2.65rem;white-space:normal}
 .invitation-actions .field{max-width:16rem;text-align:left;font-size:.82rem}
 .invitation-actions input{width:100%;min-width:0}
+
+/* High-contrast classroom invitation, independent of the selected theme. */
+dialog.room-poster{margin:auto;border:1px solid #9485ed;padding:0;width:min(94vw,40rem);max-height:96dvh;overflow:auto;color:#fff;background:#101638;border-radius:1.35rem;box-shadow:0 1rem 5rem #0009}
+.room-poster::backdrop{background:#050920d9;backdrop-filter:blur(6px)}
+.room-poster-body{position:relative;padding:clamp(1rem,3vh,2rem);display:grid;justify-items:center;gap:clamp(.45rem,1.5vh,1rem);background:radial-gradient(ellipse at top,#393275,transparent 65%)}
+.room-poster-body h2{padding:0 2rem;font-size:clamp(1.1rem,3.6vh,2rem);line-height:1.2;margin:0}
+.room-poster-body p{color:#d8dcff;margin:0;font-size:clamp(.85rem,2vh,1.1rem)}
+.room-poster canvas{width:min(77vw,53dvh,31rem);height:auto;image-rendering:pixelated}
+.room-poster .poster-close{position:absolute;top:.7rem;right:.7rem;min-height:2.65rem;width:2.65rem;background:#111737;color:white;border:1px solid #a69ae5}
+.poster-pin,.poster-count{display:flex;gap:.75rem;align-items:center;justify-content:center}
+.poster-pin span{font-weight:650;letter-spacing:.15em;color:#c0b4ff}
+.poster-pin b{font-size:clamp(2rem,6vh,3.5rem);line-height:1;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+@media(max-height:30rem) and (min-width:35rem){
+ .room-poster-body{grid-template-columns:auto 1fr;align-items:center}
+ .room-poster canvas{grid-row:1/5;grid-column:1;width:min(40vw,72dvh)}
+}
