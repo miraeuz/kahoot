@@ -31,13 +31,22 @@ function stickerTile(a){if(stickerCache.has(a.id))return stickerCache.get(a.id);
  const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(im,(a.index%a.cols)*w,Math.floor(a.index/a.cols)*h,w,h,0,0,w,h);
  const pixels=ctx.getImageData(0,0,w,h),d=pixels.data,seen=new Uint8Array(w*h),queue=new Int32Array(w*h);let head=0,tail=0;
  const dark=a.group==='hijab';
- const matte=p=>{const j=p*4,r=d[j],g=d[j+1],b=d[j+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);return dark?hi<64&&hi-lo<35:lo>203&&hi-lo<50};
+ const matte=p=>{const j=p*4,r=d[j],g=d[j+1],b=d[j+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);return dark?hi<64&&hi-lo<35:lo>(a.group==='dc'?210:231)&&hi-lo<(a.group==='dc'?50:29)};
  const visit=p=>{if(!seen[p]&&matte(p)){seen[p]=1;queue[tail++]=p}};
  for(let x=0;x<w;x++){visit(x);visit((h-1)*w+x)}for(let y=0;y<h;y++){visit(y*w);visit(y*w+w-1)}
  while(head<tail){const p=queue[head++],x=p%w,y=Math.floor(p/w);d[p*4+3]=0;if(x>0)visit(p-1);if(x<w-1)visit(p+1);if(y>0)visit(p-w);if(y<h-1)visit(p+w)}
- // Preserve isolated bright details and the original sticker outline. Reject implausible extraction.
- if(tail<w*h*.025||tail>w*h*.85)return null;
- ctx.putImageData(pixels,0,0);return c
+ // Restore bright interior details bracketed by the remaining silhouette on both axes.
+ if(tail<w*h*.025||tail>w*h*.97)return null;
+ const rowMin=new Int32Array(h).fill(w),rowMax=new Int32Array(h).fill(-1),colMin=new Int32Array(w).fill(h),colMax=new Int32Array(w).fill(-1);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(!seen[y*w+x]){rowMin[y]=Math.min(rowMin[y],x);rowMax[y]=Math.max(rowMax[y],x);colMin[x]=Math.min(colMin[x],y);colMax[x]=Math.max(colMax[x],y)}
+ const keep=new Uint8Array(w*h);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(!seen[y*w+x]||(x>=rowMin[y]&&x<=rowMax[y]&&y>=colMin[x]&&y<=colMax[x]))keep[y*w+x]=1;
+ // One-pixel original-color rim preserves white sticker outlines. Trim unused matte around the art.
+ let left=w,top=h,right=-1,bottom=-1;
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){let yes=0;for(let dy=-1;dy<=1&&!yes;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if(xx>=0&&xx<w&&yy>=0&&yy<h&&keep[yy*w+xx]){yes=1;break}}d[(y*w+x)*4+3]=yes?255:0;if(yes){left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y)}}
+ if(right<left||bottom<top)return null;ctx.putImageData(pixels,0,0);
+ const out=document.createElement('canvas');out.width=out.height=112;const ow=right-left+1,oh=bottom-top+1,scale=104/Math.max(ow,oh),dw=ow*scale,dh=oh*scale;
+ out.getContext('2d').drawImage(c,left,top,ow,oh,(112-dw)/2,(112-dh)/2,dw,dh);return out
  });stickerCache.set(a.id,job);return job}
 class StickerCanvas extends React.Component{
  constructor(p){super(p);this.node=null;this.epoch=0}
