@@ -404,3 +404,37 @@ dialog.room-poster{margin:auto;border:1px solid #9485ed;padding:0;width:min(94vw
 .report-scroll th:first-child{text-align:left;padding-left:.5rem}
 .report-scroll thead th{position:sticky;top:0;background:var(--panel)}
 .report-scroll tbody tr:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+
+/* Host workspace, color presets and responsive content margins */
+html .app.studio-view .hostdash{width:100%;max-width:none;margin:0;padding:0}
+html .app.studio-view .dashcontent{padding:clamp(.55rem,1vw,1.15rem);grid-template-columns:minmax(0,1fr);align-content:start}
+html .app.studio-view .dashstack{width:100%;max-width:none;align-content:start;min-width:0}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.25rem,100%),1fr));gap:.65rem}
+.palette-grid .palette-choice{display:grid;justify-items:stretch;gap:.55rem;min-width:0;padding:.55rem;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:.9rem;font-size:.88rem}
+.palette-grid .palette-choice[aria-pressed=true]{box-shadow:0 0 0 2px var(--accent);border-color:var(--panel)}
+.palette-sample{display:flex;gap:.35rem;padding:.65rem;border-radius:.6rem;box-shadow:inset 0 0 0 1px #8991ac45}
+.palette-sample i{height:1.5rem;flex:2;border-radius:.45rem}
+.palette-sample i+i{flex:1}
+html[data-palette=white]{--bg:#f6f8fc;--surface:#f2f6fc;--line:#d8e2f1;--accent:#2053be;--accent2:#2165c5;--tint:#008577}
+html[data-palette=mint]{--bg:#eaf7f3;--surface:#e3f5ef;--line:#bdded4;--text:#14372f;--muted:#3f675e;--accent:#006852;--accent2:#00735d;--tint:#147188}
+html[data-palette=peach]{--bg:#fff5eb;--surface:#ffede3;--line:#efd2c6;--text:#421f2e;--muted:#795562;--accent:#a52b4b;--accent2:#af3051;--tint:#b44c19}
+html[data-palette=ocean] .app{--bg:#041925;--panel:#0b2939;--surface:#10394a;--line:#27546b;--text:#f0fbff;--muted:#afd4df;--accent:#5ce5e4;--accent2:#006e81;--tint:#3455ce;--code:#071e2a}
+html[data-palette=plum] .app{--bg:#1d1024;--panel:#302039;--surface:#41294d;--line:#67457a;--text:#fff6fc;--muted:#dec2e7;--accent:#ffabe0;--accent2:#aa3273;--tint:#7240bc;--code:#22122b}
+html[data-theme=light] .app{--panel:#fff;background:var(--bg);color:var(--text)}
+html[data-theme=light] .app .ambient-field{opacity:0}
+html[data-theme=light] .app .dashnav{background:#fff;border-right:1px solid var(--line)}
+html[data-theme=light] .app .panel{box-shadow:0 3px 12px #28376909}
+html[data-theme=light] .app .studio-universe-card{color:white}
+html[data-theme=light] .app .studio-universe-card small{color:#e2eafa}
+html[data-palette]:not([data-palette=dark]):not([data-palette=light]) .app{background:var(--bg)}
+html[data-palette]:not([data-palette=dark]):not([data-palette=light]) .app :is(.primary,.dashnavitem.active,.ref-period button.active){background:linear-gradient(110deg,var(--accent2),var(--tint));border-color:transparent;color:white;box-shadow:0 3px 10px color-mix(in srgb,var(--accent2) 15%,transparent)}
+html[data-palette]:is([data-palette=plum],[data-palette=ocean]) .app :is(.ref-dashboard-trio>.panel,.ref-avatar-manager,.dashnav){background:var(--panel);border-color:var(--line)}
+html[data-palette] .app .ref-metrics .ref-metric{background:linear-gradient(115deg,var(--panel) 25%,color-mix(in srgb,var(--metric-tone) 19%,var(--panel)));border-color:color-mix(in srgb,var(--metric-tone) 38%,var(--line));border-top:3px solid var(--metric-tone)}
+html[data-theme=light] .app .ref-metric .metrichead svg{color:color-mix(in srgb,var(--metric-tone) 63%,#102044)}
+html[data-theme=light] .app .ref-metric .metric-art{opacity:.55}
+html[data-palette] .ref-metrics .ref-metric:nth-child(1){--metric-tone:#9770f4}
+html[data-palette] .ref-metrics .ref-metric:nth-child(2){--metric-tone:#0fc4a6}
+html[data-palette] .ref-metrics .ref-metric:nth-child(3){--metric-tone:#f49a36}
+html[data-palette] .ref-metrics .ref-metric:nth-child(4){--metric-tone:#438afa}
+html[data-palette] .ref-metrics .ref-metric:nth-child(5){--metric-tone:#ee65a2}
+@media(max-width:40rem){.palette-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.palette-grid .palette-choice{font-size:.8rem}}
