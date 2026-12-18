@@ -32,7 +32,7 @@ test('Universe join modal selects one of 202 avatars, remembers choice and close
  const {app}=harness();const find=(n,pred)=>{let match;walk(n,x=>{if(!match&&pred(x))match=x});return match};const count=(n,pred)=>{let k=0;walk(n,x=>{if(pred(x))k++});return k};
  let tree=app.render();assert.equal(find(tree,x=>x.props.role==='dialog'),undefined);
  const join=find(tree,x=>x.tag==='button'&&strings(x)==='O‘yinga kirish');assert.ok(join);join.props.onClick();
- tree=app.render();assert.ok(find(tree,x=>x.props.role==='dialog'));assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),35);
+ tree=app.render();assert.ok(find(tree,x=>x.props.role==='dialog'));assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),60);
  find(tree,x=>x.tag==='button'&&strings(x)==='Anime · 16').props.onClick();
  tree=app.render();assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),16);
  find(tree,x=>x.props['aria-label']==='Gojo').props.onClick();assert.equal(app.state.avatarId,'anime-01');assert.equal(find(app.render(),x=>x.props['aria-label']==='Gojo').props['aria-pressed'],true);
