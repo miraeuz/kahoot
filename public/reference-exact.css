@@ -228,3 +228,23 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
 .reference-ensemble-art[data-loaded=true],.registration-open .reference-ensemble-art[data-loaded=true]{object-fit:contain;object-position:center bottom;mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 24%,#000 92%,transparent);mask-composite:intersect;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 24%,#000 92%,transparent);-webkit-mask-composite:source-in}
 .reference-characters:has(.reference-ensemble-art[data-loaded=true]){overflow:visible}
 @media(min-width:75rem) and (min-height:42rem){.registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){height:46%;overflow:visible}.registration-open .reference-ensemble-art[data-loaded=true]{object-fit:contain}}
+
+/* Use the character scene as the continuous lower hero background, not a
+   rectangular foreground image. The upper region shares the same base color.
+   Keep the live Three.js wordmark and real controls above the artwork. */
+html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]){
+ background-image:linear-gradient(180deg,#080e27 0%,#080e27ee 23%,#080e2700 65%),url('/artwork/landing-ensemble.webp');
+ background-size:100% 100%,100% auto;
+ background-position:center,center bottom;
+ background-repeat:no-repeat;
+ border:0;box-shadow:none;border-radius:0;
+}
+html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]) .reference-ensemble-art{visibility:hidden}
+html[data-theme=dark] .welcome-view .reference-hero .reference-copy{position:relative;z-index:3}
+@media(min-width:75rem) and (min-height:42rem){
+ html[data-theme=dark] .registration-open .reference-hero:has(.reference-ensemble-art[data-loaded=true]){background-size:100% 100%,100% auto;background-position:center,center bottom}
+ html[data-theme=dark] .registration-open .reference-landing{background:#080e27}
+}
+@media(max-width:40rem){
+ html[data-theme=dark] .welcome-view .reference-hero:has(.reference-ensemble-art[data-loaded=true]){background-size:100% 100%,auto 48%;background-position:center,center bottom}
+}
