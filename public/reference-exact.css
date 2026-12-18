@@ -383,3 +383,24 @@ dialog.room-poster{margin:auto;border:1px solid #9485ed;padding:0;width:min(94vw
  .room-poster-body{grid-template-columns:auto 1fr;align-items:center}
  .room-poster canvas{grid-row:1/5;grid-column:1;width:min(40vw,72dvh)}
 }
+
+/* Host workspace preferences and local daily reports */
+.studio-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.studio-options>.rulesstack{align-content:start;padding:1rem;background:color-mix(in srgb,var(--accent) 6%,var(--panel));border:1px solid var(--line);border-radius:1rem;min-width:0}
+.studio-prefs h2{display:flex;align-items:center;gap:.45rem}
+.studio-options .check{min-height:2.5rem;cursor:pointer}
+.studio-options .ref-period{margin-top:.7rem;gap:.5rem}
+.studio-options .ref-period button{flex:1;min-height:2.6rem;font-size:.95rem}
+.ref-studio-account strong{display:block;max-width:10rem;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.ref-banner-copy h1{overflow-wrap:anywhere}
+.studio-report{width:100%;min-width:0;border-top:1px solid var(--line);margin-top:.35rem}
+.studio-report summary{cursor:pointer;font-size:.88rem;font-weight:650;padding:.7rem .1rem}
+.studio-report summary:hover{color:var(--accent)}
+.studio-report summary:focus-visible,.report-scroll:focus-visible{outline:2px solid var(--accent)}
+.report-tools{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.35rem;margin-bottom:.5rem}
+.report-scroll{overflow:auto;max-height:13rem;border:1px solid var(--line);border-radius:.65rem}
+.report-scroll table{width:100%;min-width:0;border-spacing:0;font-size:.8rem;font-variant-numeric:tabular-nums}
+.report-scroll :is(td,th){padding:.5rem .25rem;text-align:right;border-bottom:1px solid var(--line)}
+.report-scroll th:first-child{text-align:left;padding-left:.5rem}
+.report-scroll thead th{position:sticky;top:0;background:var(--panel)}
+.report-scroll tbody tr:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}
