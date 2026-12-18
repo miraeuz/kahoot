@@ -186,3 +186,31 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
 }
 @media(max-width:75rem){.studio-utility-controls .online span{display:none}.studio-view .ref-studio-topbar{flex-wrap:wrap}.studio-view .studio-search-wrap{flex-basis:100%;max-width:none}.studio-view .ref-studio-account{margin-left:auto}}
 @media(max-width:40rem){.studio-utility-controls .iconbtn{width:2.05rem;min-height:2.05rem}.studio-view .ref-studio-account{display:none}.studio-view .dashnavhead .studio-brand-m{width:2.6rem;height:2.6rem;font-size:2.3rem}}
+
+/* A continuous decorative scene behind the live dashboard controls. */
+.ref-welcome-banner{isolation:isolate}
+.ref-welcome-banner::after{content:"";position:absolute;inset:0 0 0 39%;z-index:1;pointer-events:none;background:url('/artwork/dashboard-scene.webp') right center/cover no-repeat}
+.ref-welcome-banner .ref-banner-word,.ref-welcome-banner .ref-mascot-art,.ref-welcome-banner .ref-banner-character{display:none}
+.ref-welcome-banner .ref-banner-copy{position:relative;z-index:3;max-width:56%}
+.ref-welcome-banner .dashhero-actions{position:relative;z-index:4;flex-wrap:wrap}
+.reference-orbit-art[data-loaded=true]{mask-image:radial-gradient(ellipse 64% 65% at 52% 48%,#000 68%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 64% 65% at 52% 48%,#000 68%,transparent 100%)}
+.reference-ensemble-art[data-loaded=true]{mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 100%)}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-hero .reference-copy{width:57%;max-width:57%}
+ .registration-open .reference-hero .reference-copy h1{font-size:clamp(2.85rem,3.95vw,4.5rem);white-space:nowrap}
+ .registration-open .reference-copy h2{max-width:100%;font-size:clamp(1.3rem,1.8vw,2rem)}
+ .registration-open .reference-copy>p:not(.reference-kicker){max-width:89%;font-size:clamp(.78rem,.96vw,.97rem)}
+ .registration-open .reference-actions .portal-join{min-width:12rem}
+ .registration-open .reference-actions .portal-host{min-width:9.4rem}
+ .registration-open .reference-orbit-wrap{left:51%;right:-.2rem;top:9%;bottom:41%}
+ .registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){height:43%}
+ .registration-open .reference-ensemble-art[data-loaded=true]{height:100%;width:100%;object-fit:fill}
+ .ref-welcome-banner.universe-dashhero{min-height:9.75rem}
+ .reference-dashboard .ref-metric{min-height:5.85rem}
+ .ref-dashboard-trio>.panel{min-height:14.4rem}
+ .ref-activity-chart{height:7.9rem}
+ .ref-avatar-preview-grid button{gap:.1rem}
+ .ref-avatar-preview-grid small{font-size:.6rem}
+}
+@media(max-width:55rem){.ref-welcome-banner::after{left:52%;opacity:.6}.ref-welcome-banner .ref-banner-copy{max-width:100%}}
+@media(max-width:40rem){.ref-welcome-banner::after{display:none}}
