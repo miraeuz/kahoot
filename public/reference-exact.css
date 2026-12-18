@@ -146,3 +146,18 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
  .reference-registration .avatar-grid{align-content:start;overflow-y:auto}
  .reference-registration .avatar-picker .avatar-result-count{margin:0}
 }
+
+/* Original decorative wordmark crops from the two user-provided reference images.
+   The animated Three.js layer still runs whenever motion is enabled and the scene is active. */
+.reference-orbit-art,.ref-banner-orbit-art{display:none;pointer-events:none;user-select:none}
+.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2}
+.mirae-orbit:not([data-webgl=ready]):has(.reference-orbit-art[data-loaded=true]) .mirae-word-fallback{opacity:0}
+.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]):before,.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]):after,.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]) .reference-orbit-trail{display:none}
+.ref-banner-orbit-art[data-loaded=true]{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:2}
+.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true]){transform:none;overflow:hidden}
+.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true]):before,.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true])>span{visibility:hidden}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-orbit-wrap{left:47%;right:-.45rem;top:6%;bottom:40%}
+ .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-word{right:27%;width:34%;top:0;height:100%}
+ .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-copy{max-width:46%}
+}
