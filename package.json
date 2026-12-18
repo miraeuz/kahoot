@@ -1,6 +1,6 @@
 {
   "name": "mirae-arena",
-  "version": "4.2.0-rc.2",
+  "version": "4.2.1-rc.1",
   "private": true,
   "type": "module",
   "scripts": {

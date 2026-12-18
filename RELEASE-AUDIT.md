@@ -19,3 +19,6 @@ RC2 must pass full CI and production deployment before being called verified. No
 
 ### RC2 regression correction
 The first RC2 workflow (50198381597) caught invalid topic selection returning HTTP 500. Expected question-selection errors now explicitly carry status 400, preserving safe actionable validation messages while unexpected exceptions remain generic 500 responses. Added targeted regression coverage.
+
+## RC2 deployment and V4.2.1 follow-up
+RC2 passed workflow 50199063411 (49 Node tests and Chromium audit), merged as 85ff36c5fea0aa75054a2ecb07778d2ddcf59006, and Render reported live. The prior isolated 100-student API test does not establish production capacity. V4.2.1 adds an authenticated, token-free data archive export. Automatic restoration, durable hosting, physical Safari devices and independent security review remain separate limitations.
