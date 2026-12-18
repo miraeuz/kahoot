@@ -362,3 +362,8 @@ html[data-theme=light] .welcome-view .reference-nav a:not([aria-current]){color:
 }
 .app :is(button,a[href],select,input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.app :is(button,a[href]){transition:none!important}}
+
+.universe-lobby .pinpanel .invitation-actions{display:grid;gap:.45rem;width:100%;min-width:0}
+.invitation-actions button{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:2.65rem;white-space:normal}
+.invitation-actions .field{max-width:16rem;text-align:left;font-size:.82rem}
+.invitation-actions input{width:100%;min-width:0}
