@@ -161,3 +161,28 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
  .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-word{right:27%;width:34%;top:0;height:100%}
  .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-copy{max-width:46%}
 }
+
+/* Host Studio starts at the top edge like the approved dashboard; retain every header action. */
+.studio-view .ref-studio-topbar{min-height:3rem;gap:.6rem}
+.studio-utility-controls{display:flex;align-items:center;gap:.3rem;flex:none}
+.studio-utility-controls .iconbtn{border-radius:50%;width:2.25rem;min-height:2.25rem;padding:.4rem;background:var(--surface)}
+.studio-utility-controls .online{font-size:.72rem;white-space:nowrap}
+.studio-view .dashnavhead .studio-brand-m{font-style:italic;font-size:2.7rem;font-weight:950;line-height:1;width:3.1rem;height:3.1rem;background:transparent;color:#e1d9ff;text-shadow:0 .06em #8670de,0 0 .3em #af86ff,0 0 .6em #60cfff;box-shadow:none;transform:rotate(-7deg)}
+.studio-brand-text{min-width:0}.studio-brand-text strong{font-size:1.25rem;white-space:nowrap}.studio-brand-text small{font-size:.72rem;letter-spacing:0;white-space:nowrap}
+.studio-view .dashnavitem .navlabel{font-size:.91rem;font-weight:550}
+@media(min-width:75rem) and (min-height:42rem){
+ .studio-view .dashnav{top:0;min-height:100dvh;padding-top:.8rem}
+ .studio-view .dashnavhead{padding:.4rem .15rem .8rem;gap:.3rem}
+ .studio-view .dashnavhead .navcollapse{width:1.65rem;min-height:1.65rem;flex:none;padding:.2rem}
+ .studio-view .dashnavhead .navcollapse svg{width:.9rem}
+ .studio-view .dashnavhead .studio-brand-m{width:2.6rem;height:2.8rem;font-size:2.5rem}
+ .studio-view .dashnavhead .studio-brand-text strong{font-size:1.18rem}
+ .studio-view .dashcontent{padding:.5rem 1rem 1rem}
+ .studio-view .ref-studio-topbar{min-height:3.1rem}
+ .studio-view .ref-studio-topbar .studio-search-wrap{max-width:45rem}
+ .ref-dashboard-trio>.panel{min-height:15.4rem}
+ .ref-activity-chart{height:8.6rem}
+ .ref-avatar-preview-grid button{padding:.25rem .12rem}
+}
+@media(max-width:75rem){.studio-utility-controls .online span{display:none}.studio-view .ref-studio-topbar{flex-wrap:wrap}.studio-view .studio-search-wrap{flex-basis:100%;max-width:none}.studio-view .ref-studio-account{margin-left:auto}}
+@media(max-width:40rem){.studio-utility-controls .iconbtn{width:2.05rem;min-height:2.05rem}.studio-view .ref-studio-account{display:none}.studio-view .dashnavhead .studio-brand-m{width:2.6rem;height:2.6rem;font-size:2.3rem}}
