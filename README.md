@@ -187,3 +187,5 @@ Cosmic lobby/countdown/podium, accessible quiz progress, collapsible ranking, cl
 
 ## Reference fidelity pass (before final audit)
 Edge-connected matte removal on local bundled sprites, with cached canvas output and original sprite fallback. Dark-mode cosmic surfaces, larger foreground characters, full-height desktop registration with 10-column all-avatar grid, more compact Host Studio and functional avatar-management shortcuts. No synthetic data or game-rule changes.
+
+Reference artwork: the approved reference designs supply two decorative-only crops (hero character ensemble and dashboard mascot). The UI is still built from real components and all forms, cards and data remain live. Existing sprites are the fallback if artwork cannot load.

@@ -89,3 +89,16 @@ html[data-theme=dark] .studio-view .dashnav{background:linear-gradient(180deg,#0
 }
 @media(max-width:74.99rem){.studio-universe-card{display:none}.reference-character.universe-avatar{width:clamp(3.5rem,12vw,8rem);margin-inline:-.3rem}.reference-character.character-2{transform:translateY(-1rem)}.reference-character.character-0,.reference-character.character-4{width:clamp(4rem,14vw,9rem)}}
 @media(max-width:50rem){.reference-character.universe-avatar{width:clamp(3.4rem,15vw,6.5rem)}.reference-character.character-0,.reference-character.character-4{width:clamp(3.7rem,17vw,7rem)}.reference-feature-bar{border-color:#aaa0e9}.reference-registration .avatar-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.ref-manager-controls{width:100%}.ref-manager-controls input{max-width:none;flex-basis:100%}}
+
+/* Decorative artwork cropped from the approved reference images; no interface pixels included. */
+.reference-ensemble-art,.ref-mascot-art{display:none;pointer-events:none;user-select:none}
+.reference-ensemble-art[data-loaded=true]{display:block;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:bottom;position:relative}
+.reference-characters:has(.reference-ensemble-art[data-loaded=true]){left:0;right:0;bottom:0;gap:0;overflow:hidden}
+.reference-characters:has(.reference-ensemble-art[data-loaded=true])>.universe-avatar{display:none!important}
+.ref-mascot-art[data-loaded=true]{display:block;position:absolute;right:0;top:0;bottom:0;width:32%;height:100%;object-fit:cover;object-position:left center;z-index:1}
+.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-character{display:none!important}
+.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-word{right:29%;width:28%;z-index:2}
+.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-copy{max-width:55%}
+@media(min-width:75rem) and (min-height:42rem){.registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){bottom:0;left:0;right:0}.registration-open .reference-ensemble-art[data-loaded=true]{max-height:none}}
+@media(max-width:55rem){.ref-mascot-art[data-loaded=true]{width:25%;opacity:.82}.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-word{right:23%;width:25%;opacity:.85}.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-copy{max-width:65%}}
+@media(max-width:40rem){.ref-mascot-art[data-loaded=true]{display:none}.ref-welcome-banner:has(.ref-mascot-art[data-loaded=true]) .ref-banner-copy{max-width:100%}}
