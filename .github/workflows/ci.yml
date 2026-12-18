@@ -79,9 +79,41 @@ jobs:
         working-directory: ${{ steps.source.outputs.dir }}
         run: |
           mkdir -p "$RUNNER_TEMP/arena-release"
-          cp -r public scripts server.mjs team-arena.mjs question-selection.mjs judge.py bank.json package.json README.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
+          cp -r public scripts server.mjs team-arena.mjs question-selection.mjs judge.py bank.json package.json README.md RELEASE-AUDIT.md Dockerfile START-WINDOWS.bat "$RUNNER_TEMP/arena-release/"
       - uses: actions/upload-artifact@v4
         with:
           name: mirae-arena-server
           path: ${{ runner.temp }}/arena-release
           if-no-files-found: error
+
+  compatibility:
+    name: Compatibility (${{ matrix.browser }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser engine
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.0
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Compatibility smoke test
+        env:
+          ARENA_BROWSER: ${{ matrix.browser }}
+          ARENA_AUDIT_DIR: ${{ runner.temp }}/arena-compatibility
+        run: node tests/browser-compatibility.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mirae-compatibility-${{ matrix.browser }}
+          path: ${{ runner.temp }}/arena-compatibility
+          if-no-files-found: warn

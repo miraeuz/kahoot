@@ -193,3 +193,8 @@ Reference artwork: the approved reference designs supply two decorative-only cro
 ## V4.2 RC2 — Final release audit candidate
 
 Reference corrections are merged. The prior verified UI artifact contains 73 screenshots, 103 passed browser checks, nine targeted accessibility scans without reported violations, 46 passed Node tests and 13 passed Python test scripts. RC2 adds malformed-request validation, generic unexpected-error responses, expired login-attempt cleanup and fail-closed handling of damaged state files. This is a release candidate pending its own full CI and deployment. Render free storage is ephemeral; back up reports externally and do not rely on custom uploads or history surviving redeploys. Public deployment requires a strong HOST_PASSWORD and NODE_ENV=production. The restricted Python judge is not a general-purpose sandbox. See RELEASE-AUDIT.md for evidence and remaining acceptance criteria.
+
+## V4.2.1 reliability candidate
+The History page adds a host-only downloadable JSON archive of up to 30 completed quiz/contest summaries and custom avatar collections and PNG data. The archive excludes credentials, session tokens, room PINs and active game state. Store it securely because summaries may contain student names. This is an export, not automatic restore or durable hosting. Team-game history is not included. No hosting plan change.
+
+Firefox and WebKit Linux smoke tests supplement the existing Chromium audit. They cover responsive landing and registration, host authentication, team game, student reconnect, quiz answer, theme switch and archive download. WebKit is not certification on physical Safari/iOS devices.
