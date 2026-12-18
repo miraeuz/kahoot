@@ -132,3 +132,17 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
 }
 @media(max-width:74.99rem){.ref-metric .metric-art{width:2.6rem;height:2.5rem}.ref-metric strong,.ref-metric>small{max-width:calc(100% - 2.7rem)}.ref-collection-list button svg{width:1rem;height:1rem}}
 @media(max-width:40rem){.reference-registration .avatar-choice{aspect-ratio:1}.reference-registration .avatar-tabs button{min-height:3rem;min-width:4rem}.reference-registration .avatar-tab-count{display:none}.ref-metric .metric-art{width:2.2rem;height:2.1rem;right:.4rem;bottom:.4rem}.ref-metric .metric-art svg{width:1.25rem;height:1.25rem}.ref-metric strong,.ref-metric>small{max-width:100%}.ref-metric .metrichead{font-size:.76rem}}
+
+/* One compact tool row leaves the gallery the same visual priority as the reference. */
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-copy h2{font-size:clamp(1.35rem,1.85vw,2.15rem);max-width:96%}
+ .reference-registration .avatar-picker{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto auto auto auto minmax(6rem,1fr) auto auto;gap:.28rem .5rem}
+ .reference-registration .avatar-picker>*{grid-column:1/-1;min-width:0}
+ .reference-registration .avatar-picker .avatar-picked{grid-column:1;grid-row:2;align-self:center;gap:.22rem}
+ .reference-registration .avatar-picker .field{grid-column:2;grid-row:2;align-self:center;min-width:0}
+ .reference-registration .avatar-picker .field>span{display:none}
+ .reference-registration .avatar-picker .avatar-picked strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .reference-registration .avatar-picker .avatar-picked button{white-space:nowrap;font-size:.65rem}
+ .reference-registration .avatar-grid{align-content:start;overflow-y:auto}
+ .reference-registration .avatar-picker .avatar-result-count{margin:0}
+}
