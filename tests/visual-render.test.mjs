@@ -1,8 +1,8 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import vm from 'node:vm';import fs from 'node:fs';
 const source=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
-function harness(){
+function harness(hash=''){
  const store=new Map();class Component{constructor(){}setState(p){this.state={...this.state,...(typeof p==='function'?p(this.state):p)}}}
- const ctx={React:{Component,createElement:(tag,props,...children)=>({tag,props:props||{},children})},ReactDOM:{render:()=>{}},document:{getElementById:()=>({})},location:{hash:''},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)},console};
+ const ctx={React:{Component,createElement:(tag,props,...children)=>({tag,props:props||{},children})},ReactDOM:{render:()=>{}},document:{getElementById:()=>({})},location:{hash},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)},console};
  vm.createContext(ctx);vm.runInContext(source+'\n globalThis.testApp=App; globalThis.testPreview=pythonPreview;',ctx);
  return {app:new ctx.testApp(),preview:ctx.testPreview};
 }
@@ -103,4 +103,16 @@ test('mobile navigation exposes six real destinations and all icons have paths',
  assert.equal(new Set(links).size,6);
  for(const target of links)assert.ok(ids.has(target),target);
  assert.equal(app.state.navOpen,true);
+});
+
+test('only exact six-digit room links prefill registration without joining',()=>{
+ const {app}=harness('#join=012345');
+ assert.equal(app.state.pin,'012345');
+ assert.equal(app.state.entryOpen,true);
+ assert.equal(app.state.screen,'join');
+ assert.ok(!app.state.token);
+ for(const hash of ['#join=12345','#join=1234567','#join=12abcd','#join=123456&host=true']){
+  const {app}=harness(hash);
+  assert.equal(app.state.pin,'');assert.equal(app.state.entryOpen,false);
+ }
 });
