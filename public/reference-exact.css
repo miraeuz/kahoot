@@ -214,3 +214,11 @@ html[data-theme=light] .reference-registration{background:var(--panel)!important
 }
 @media(max-width:55rem){.ref-welcome-banner::after{left:52%;opacity:.6}.ref-welcome-banner .ref-banner-copy{max-width:100%}}
 @media(max-width:40rem){.ref-welcome-banner::after{display:none}}
+
+/* Final reference surface polish: dark theme only, preserve responsive controls. */
+[data-theme="dark"] .reference-dashboard .ref-metric{background:radial-gradient(ellipse at 85% 100%,#7454db55,transparent 58%),linear-gradient(145deg,#20254e,#101932 75%);border-color:#7768b766;box-shadow:inset 0 -2px 12px #8e75ff26,0 4px 16px #05091b55}
+[data-theme="dark"] .ref-dashboard-trio>.panel,[data-theme="dark"] .ref-avatar-manager{background:linear-gradient(145deg,#192348,#101832);border-color:#8270cb55;box-shadow:inset 0 1px 0 #b9b0ff18}
+[data-theme="dark"] .studio-view .dashnavitem:hover,[data-theme="dark"] .studio-view .dashnavitem[aria-current="page"]{background:linear-gradient(105deg,#6745bd,#344e9d);box-shadow:inset 0 0 12px #a799ff40}
+[data-theme="dark"] .reference-registration .avatar-choice{background:radial-gradient(ellipse at center,#353e7033,transparent 75%)}
+[data-theme="dark"] .reference-registration .avatar-choice:hover{box-shadow:inset 0 0 0 1px #a7a2ff,0 0 12px #936aff55}
+@media(min-width:75rem) and (min-height:42rem){.reference-registration .avatar-choice{padding:.08rem}.ref-avatar-preview-grid button{padding:.12rem}.studio-view .dashnavitem{min-height:2.65rem}.registration-open .reference-feature-bar{box-shadow:-2px 2px 18px #e66afb88,2px -2px 18px #69e1ff77,inset 0 0 24px #ae8cff44}}
