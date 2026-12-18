@@ -181,3 +181,6 @@ Real metrics, saved history activity graph (30 stored rooms maximum), curriculum
 
 ## Phase 06 — Team Arena Universe
 Team identities use the existing public avatar catalog and are validated by the server; old rooms remain compatible. Projector fullscreen uses the browser API with an in-page viewport fallback. Updated scoring feedback, hidden tiles, power-up cards, progress and tied winner podium. Quiz/classic rules and answer reveal boundaries are unchanged.
+
+## Phase 07 — Quiz & Coding Universe
+Cosmic lobby/countdown/podium, accessible quiz progress, collapsible ranking, clearer answer cards, responsive coding workspace, reversible editor expansion, confirmed draft clear, and explicit score breakdown. Existing game engine, timer, bonus distribution, judge and saved drafts are unchanged.
