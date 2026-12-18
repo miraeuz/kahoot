@@ -16,3 +16,6 @@ Commit 3365fd41751996f6942a0674da829937b2543025, workflow 50195476800, merged as
 
 ## Release gate
 RC2 must pass full CI and production deployment before being called verified. No independent penetration test, cross-browser Safari/Firefox test or 100-player load test has been performed. Targeted axe scans are not a full accessibility certification. Render free instances do not guarantee persistent disk; custom avatar/history backups and durable storage are outstanding. Use strong host password, production environment, HTTPS, and classroom-appropriate access controls. Do not treat the restricted AST interpreter as a general Python sandbox.
+
+### RC2 regression correction
+The first RC2 workflow (50198381597) caught invalid topic selection returning HTTP 500. Expected question-selection errors now explicitly carry status 400, preserving safe actionable validation messages while unexpected exceptions remain generic 500 responses. Added targeted regression coverage.
