@@ -1,0 +1,277 @@
+
+/* Reference geometry and light: the uploaded desktop compositions are the design spec.
+   All controls remain real DOM. Actual data, Uzbek interface and 6-digit PIN are retained. */
+html[data-theme=dark] .welcome-view,html[data-theme=dark] .studio-view{
+ --bg:#080e27;--panel:#111936;--surface:#1b2548;--line:#3c4a7a;--text:#f6f5ff;--muted:#c3cce8;--accent:#c2a7ff;
+ background:#080e27;
+}
+.welcome-view>header{border-bottom-color:#8f79c944;background:linear-gradient(100deg,#131d42,#0d1634 55%,#102344)}
+.welcome-view .brand .logo{border-radius:50%;background:transparent;color:#e9eaff;box-shadow:0 0 1rem #57d9f15c;transform:rotate(-10deg)}
+.welcome-view .reference-nav a{font-weight:500;font-size:.94rem;color:#f2f3ff}
+.welcome-view .reference-nav a:first-child{color:white;background:linear-gradient(135deg,#5a358d,#3a326d);box-shadow:0 0 .8rem #ad6df155,inset 0 0 .6rem #a96afb55}
+.welcome-view .topnav .ghost,.welcome-view .topnav .secondary{border-radius:2rem}
+.reference-hero .reference-copy h1{font-weight:900;letter-spacing:-.065em}
+.reference-copy h2 span{color:#f6f5ff}
+.reference-orbit-wrap:before{border-width:2px;border-color:#9fe5ff;transform:rotate(-24deg);box-shadow:0 0 .5rem #c5ecff,0 0 1.2rem #72caff,0 0 1.8rem #a65dfd}
+.reference-orbit-wrap:after{border-color:#fda8fa;transform:rotate(-17deg);box-shadow:0 0 .9rem #e472f7}
+.reference-orbit-wrap .mirae-word-fallback{font-weight:1000;line-height:.95;transform:rotate(-13deg);background:linear-gradient(155deg,#e9faff 5%,#73cffa 20%,#8d80fa 35%,#6851d8 43%,#e5b9ff 52%,#ca65f0 65%,#f8c4f4 73%,#68d8fc 90%);background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.7px #e3d6ff;filter:drop-shadow(0 .045em #8d75e5) drop-shadow(0 .085em #4f46a7) drop-shadow(0 .1em .14em #a57bff)}
+.reference-hero .reference-actions .portal-join,.registration-submit{border-radius:.9rem;box-shadow:0 0 .8rem #f281ffb0,inset 0 0 .75rem #ffe0ff9a!important}
+.reference-hero .reference-actions .portal-host,.registration-back{border-radius:.8rem}
+.reference-registration{background:linear-gradient(160deg,#111a3b,#17234b 48%,#101734)!important;color:#f7f6ff}
+html[data-theme=light] .reference-registration{background:var(--panel)!important;color:var(--text)}
+.reference-registration .registration-header{background-position:right 63%;background-size:cover}
+.registration-brand{position:relative;border:0;border-radius:50%;font-size:2.6rem;color:#f6f5ff;background:radial-gradient(ellipse,#29396d,#142040);box-shadow:0 0 .8rem #55cfff6b}
+.registration-brand:after{content:'';position:absolute;inset:22% -12%;border:2px solid #81e9ff;border-radius:50%;transform:rotate(-26deg);box-shadow:0 0 .7rem #a180ff}
+.registration-fields input{background:color-mix(in srgb,var(--surface) 92%,var(--panel));border-color:#6878a6}
+.registration-fields input:valid:not(:placeholder-shown){border-color:#6fcab0}
+.registration-heading h2{font-weight:800}.registration-steps li.current .registration-step-number{box-shadow:0 0 .65rem #b28aff,inset 0 0 .45rem #84d4ff}
+.reference-registration .avatar-picker-heading h3{display:flex;align-items:center;gap:.4rem}
+.reference-registration .avatar-picker-heading h3 svg{width:1.25rem;height:1.25rem}
+.reference-registration .avatar-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:.25rem .1rem .45rem;gap:.35rem}
+.reference-registration .avatar-tabs button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.18rem;min-width:4.4rem;max-width:7rem;flex:1 0 auto;min-height:3.55rem;border-radius:.65rem;font-weight:550;padding:.35rem .4rem;line-height:1.1}
+.reference-registration .avatar-tabs button svg{width:1.3rem;height:1.3rem;flex:none}
+.reference-registration .avatar-tab-label{font-size:.68rem;white-space:nowrap}.reference-registration .avatar-tab-count{font-size:.58rem;opacity:.8}
+.reference-registration .avatar-tabs button.avatar-tab-active{background:linear-gradient(145deg,#c14ed0,#7350d3);box-shadow:0 0 .65rem #e16cff88,inset 0 0 .65rem #f6b5ff80}
+.reference-registration .avatar-choice .sticker-canvas{filter:drop-shadow(0 1px 1px #03091d88) drop-shadow(0 0 1px #fff8)}
+.reference-registration .avatar-grid{scrollbar-color:#9e86e8 #141b38}
+.reference-registration .avatar-choice{aspect-ratio:.88;padding:0}
+.reference-registration .avatar-choice .universe-avatar{border-radius:0}
+.reference-registration .avatar-choice.selected-avatar{border-radius:.75rem;background:#ad82ef27}
+.reference-registration .registration-submit{border-radius:2rem}
+.reference-registration .registration-back{border-color:#80b6ed}
+.reference-dashboard{gap:.7rem}
+.studio-view .dashnavitem .navlabel{width:auto;flex:1;text-align:left;font-size:.96rem;line-height:1.25;font-weight:550;white-space:normal}
+.studio-view .dashnavitem svg{width:1.4rem;height:1.4rem;flex:none}
+.studio-view .dashnavitem.active{background:linear-gradient(112deg,#794ecb,#6256d1 65%,#458ec9);box-shadow:inset 0 0 .75rem #c5a5ff88,0 0 .7rem #996af355;border-color:#b0a6fa}
+.studio-view .dashnavhead{border-bottom:0}.studio-view .navbrandmark{background:linear-gradient(145deg,#b191ff,#576bc9);border-radius:.7rem;box-shadow:0 0 .8rem #a487ff55}
+.studio-view .studio-universe-card{min-height:10.8rem;padding:1rem;background:linear-gradient(145deg,#121c41aa,#3225764d),url('/artwork/mirae-galaxy.webp') 75% 70%/cover;box-shadow:0 0 1.2rem #8b77f477,inset 0 0 .9rem #ab91ff40}
+.studio-view .studio-search{border-radius:1rem;background:linear-gradient(110deg,var(--panel),var(--surface));box-shadow:inset 0 0 .6rem #9c7be51a}
+.ref-welcome-banner.universe-dashhero{background-position:center 47%;border-radius:.9rem;box-shadow:inset 0 0 1.6rem #7770e03b}
+.ref-banner-copy h1{font-weight:800;font-size:clamp(1.5rem,2.2vw,2.1rem)}
+.ref-welcome-banner .dashhero-actions button{border-radius:2rem;padding:.4rem .7rem;box-shadow:inset 0 0 .6rem #b48af526;font-weight:600}
+.ref-welcome-banner .ref-banner-word:before{transform:rotate(-20deg);box-shadow:0 0 .8rem #86e5ff,0 0 1.5rem #cf73ff}
+.ref-banner-word>span{transform:rotate(-4deg);-webkit-text-stroke:.5px #f2dfff;filter:drop-shadow(0 .06em #6050ba) drop-shadow(0 .1em .14em #b16aff)}
+.reference-dashboard .ref-metric{position:relative;isolation:isolate;overflow:hidden;padding:.7rem .85rem;background:radial-gradient(ellipse at 87% 115%,color-mix(in srgb,var(--metric-tone) 57%,transparent),transparent 60%),linear-gradient(140deg,var(--panel),var(--surface));border-color:color-mix(in srgb,var(--metric-tone) 44%,var(--line));box-shadow:inset 0 -.15rem .85rem color-mix(in srgb,var(--metric-tone) 20%,transparent)}
+.ref-metric .metrichead{display:flex;justify-content:flex-start;align-items:center;gap:.45rem;z-index:2;font-size:.87rem;font-weight:650}
+.ref-metric .metrichead>svg{width:1.35rem;height:1.35rem;color:var(--metric-tone)}
+.ref-metric .metric-art{position:absolute;right:.7rem;bottom:.65rem;width:3rem;height:2.8rem;transform:rotate(-7deg);border:1px solid color-mix(in srgb,var(--metric-tone) 65%,white);border-radius:.6rem;background:linear-gradient(145deg,color-mix(in srgb,var(--metric-tone) 72%,#222d5a),color-mix(in srgb,var(--metric-tone) 22%,#141f46));box-shadow:0 0 .8rem color-mix(in srgb,var(--metric-tone) 58%,transparent),inset 0 0 .7rem #ffffff20;color:#f5f6ff;z-index:0}
+.ref-metric .metric-art svg{width:1.6rem;height:1.6rem}.ref-metric strong,.ref-metric>small{position:relative;z-index:2;max-width:calc(100% - 3.2rem)}.ref-metric strong{font-size:clamp(1.45rem,2.15vw,2.05rem);letter-spacing:-.04em}
+.ref-dashboard-trio>.panel,.ref-avatar-manager{background:radial-gradient(ellipse at 100% 0%,#6555b413,transparent 60%),var(--panel);border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));box-shadow:inset 0 0 1rem #806de21a}
+.ref-dashboard-trio .sectionhead h2{display:flex;align-items:center;gap:.4rem;font-size:1.14rem}
+.ref-dashboard-trio .dashlive{border-left:1px solid var(--line)}.ref-dashboard-trio .dashlivebody{padding:.7rem;border:1px solid var(--line);border-radius:.65rem;background:color-mix(in srgb,var(--surface) 65%,var(--panel))}
+.ref-activity-stats>div:not(:last-child){border-right:1px solid var(--line)}
+.ref-activity-stats>div{padding:.15rem .3rem}.ref-activity-stats strong{font-size:1.35rem}
+.ref-activity-chart polyline{filter:drop-shadow(0 0 3px #8cd3ff88)}
+.ref-donut{box-shadow:0 0 .8rem #50d4ef33}
+.ref-curriculum>.wide{border-radius:.65rem;background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 14%,var(--panel)),color-mix(in srgb,var(--accent) 22%,var(--surface)))}
+.ref-avatar-workspace{align-items:start;gap:.7rem}
+.ref-gallery-main{display:grid;gap:.5rem;min-width:0}
+.ref-gallery-filters{display:flex;align-items:center;gap:.35rem;overflow:auto;scrollbar-width:thin;padding-bottom:.15rem}
+.ref-gallery-filters button{display:flex;align-items:center;gap:.3rem;border:1px solid var(--line);border-radius:2rem;padding:.35rem .6rem;white-space:nowrap;flex:none;background:var(--surface);color:var(--text);font-size:.76rem}
+.ref-gallery-filters button[aria-pressed=true]{background:linear-gradient(135deg,#b05ce2,#7059d9);color:white;box-shadow:0 0 .65rem #9466ee66}
+.ref-gallery-filters svg{width:1rem;height:1rem}
+.ref-collection-title{display:flex;align-items:center;justify-content:space-between;padding:.4rem .45rem;font-size:.83rem}
+.ref-collection-list button{justify-content:flex-start;gap:.5rem}.ref-collection-list button svg{width:1.15rem;height:1.15rem;flex:none;color:inherit}.ref-collection-list button span{flex:1}
+.ref-collection-list button small{border-radius:1rem;background:color-mix(in srgb,var(--accent) 18%,var(--panel));padding:.14rem .4rem}
+.ref-avatar-preview-grid button{border-color:color-mix(in srgb,var(--accent) 13%,var(--line));border-radius:.8rem;background:linear-gradient(150deg,var(--surface),color-mix(in srgb,var(--surface) 72%,var(--panel)))}
+.ref-avatar-preview-grid button small{font-size:.68rem}.ref-avatar-preview-grid .universe-avatar{width:100%;max-width:7rem;height:auto;aspect-ratio:1}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .registration-overlay{top:4rem;padding:1.1rem 1rem 1.15rem;align-items:stretch}
+ .registration-open .reference-landing{top:4rem;padding:.8rem 1.05rem 1.25rem;gap:.65rem}
+ .registration-open .reference-hero{border:0;border-radius:0;box-shadow:none;background-image:linear-gradient(180deg,#10163312,#0d153622 50%,#10163300 70%),url('/artwork/mirae-galaxy.webp');background-size:auto 125%;background-position:35% 14%;overflow:visible}
+ .registration-open .reference-copy{padding:clamp(1.25rem,3.2vh,2rem) .6rem 0 1.1rem;width:65%}
+ .registration-open .reference-hero .reference-copy h1{font-size:clamp(3rem,4.45vw,5rem);margin:.2rem 0 .8rem}
+ .registration-open .reference-copy h2{font-size:clamp(1.35rem,2.15vw,2.4rem);line-height:1.12;max-width:95%;margin:0 0 .7rem}
+ .registration-open .reference-copy>p:not(.reference-kicker){font-size:clamp(.8rem,1vw,1.02rem);max-width:88%;line-height:1.45}
+ .registration-open .reference-kicker{font-size:.72rem!important;letter-spacing:.28em;margin-bottom:.9rem}
+ .registration-open .reference-actions .portal-join,.registration-open .reference-actions .portal-host{min-height:3.25rem;font-size:.92rem;padding:.6rem .85rem}
+ .registration-open .reference-orbit-wrap{left:48%;right:0;top:9%;bottom:40%}
+ .registration-open .reference-orbit-wrap .mirae-word-fallback{font-size:clamp(4.8rem,7.3vw,8rem)}
+ .registration-open .reference-orbit-wrap .reference-orbit-trail{font-size:.8rem;letter-spacing:.17em}
+ .registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){left:-1.05rem;right:-1.05rem;bottom:-.5rem;overflow:hidden}
+ .registration-open .reference-feature-bar{flex:none;height:clamp(7.5rem,15vh,10rem);padding:.75rem .35rem;border-radius:1.35rem;align-items:center;box-shadow:-.2rem .1rem 1.1rem #e66afb77,.18rem -.1rem 1.1rem #69e1ff66,inset 0 0 1.6rem #ae8cff44}
+ .registration-open .reference-feature h3{font-size:.92rem}.registration-open .reference-feature p{font-size:.77rem}.registration-open .reference-feature svg{width:2rem;height:2rem}
+ .registration-open .reference-tagline{font-size:.77rem;min-height:1.65rem}
+ .registration-open .reference-registration{border-radius:1.45rem;box-shadow:-.17rem -.1rem 1rem #c974ff9c,.18rem .12rem 1rem #5bdeff88,0 1rem 3rem #0008,inset 0 0 1.2rem #9a71dd35}
+ .registration-header{min-height:6.1rem;padding:1rem 1.3rem}.registration-heading h2{font-size:clamp(1.65rem,2.1vw,2.25rem)}.registration-heading p{font-size:1rem}
+ .registration-steps{min-height:3.55rem;padding:.6rem 1.25rem}.registration-steps li{font-size:.8rem}
+ .registration-form{padding:.65rem 1rem .65rem;gap:.3rem}
+ .registration-fields{gap:1rem}.registration-fields .field>span{font-size:.85rem}.registration-fields input{min-height:2.65rem}
+ .registration-note{font-size:.68rem}
+ .reference-registration .avatar-picker{display:flex;flex:1;min-height:0;gap:.3rem}
+ .reference-registration .avatar-picker-heading{min-height:2.2rem;padding:.25rem 0}.reference-registration .avatar-picker-heading h3{font-size:1.08rem}
+ .reference-registration .avatar-picker-heading p{display:none}
+ .reference-registration .avatar-picker-heading .avatar-preview{width:2.2rem;height:2.2rem}
+ .reference-registration .avatar-picker .avatar-picked{display:flex;gap:.35rem;min-height:1.85rem;align-items:center;align-self:stretch}
+ .reference-registration .avatar-picker .avatar-picked strong{flex:1;font-size:.75rem}
+ .reference-registration .avatar-picker .field{display:flex;flex-direction:row;align-items:center;gap:.55rem;align-self:stretch}
+ .reference-registration .avatar-picker .field>span{font-size:.72rem;white-space:nowrap}
+ .reference-registration .avatar-picker input[type=search]{min-height:1.9rem;padding:.28rem .55rem;font-size:.78rem}
+ .reference-registration .avatar-picker .avatar-tabs{flex:none;padding-top:.15rem;padding-bottom:.3rem}
+ .reference-registration .avatar-grid{flex:1;min-height:7rem;max-height:none;grid-template-columns:repeat(10,minmax(0,1fr));gap:.12rem;padding:.18rem}
+ .reference-registration .avatar-result-count,.reference-registration .avatar-picker>small{font-size:.62rem}
+ .reference-registration .avatar-picker>button{min-height:1.6rem;padding:.15rem;font-size:.68rem}
+ .registration-footer{min-height:3.5rem;padding-top:.35rem;grid-template-columns:minmax(6rem,.25fr) minmax(0,.75fr)}
+ .registration-footer button{min-height:3.25rem;font-size:1rem}.registration-switch button{min-height:1.35rem;padding:.12rem .5rem}
+ .studio-view .hostdash:not(.sidebar-compact){grid-template-columns:minmax(14rem,15.6vw) minmax(0,1fr)}
+ .studio-view .dashcontent{padding:.65rem 1rem 1rem;gap:.5rem}
+ .studio-view .dashnav{min-height:calc(100dvh - 3.7rem);padding:.85rem .75rem}
+ .studio-view .dashnavitem{min-height:2.8rem;padding:.55rem .6rem}
+ .reference-dashboard .ref-metrics{grid-template-columns:repeat(5,minmax(0,1fr));gap:.75rem}
+ .reference-dashboard .ref-metric{min-height:6.25rem}
+ .ref-welcome-banner.universe-dashhero{min-height:10.1rem}
+ .ref-dashboard-trio{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,1.12fr);gap:.75rem}
+ .ref-dashboard-trio>.panel{min-height:16rem;padding:.8rem}
+ .ref-activity-chart{height:9rem;width:100%}
+ .ref-avatar-manager{padding:.8rem;gap:.55rem}
+ .ref-avatar-workspace{grid-template-columns:minmax(11rem,16.8%) minmax(0,1fr);gap:.7rem}
+ .ref-avatar-preview-grid{grid-template-columns:repeat(10,minmax(0,1fr));gap:.45rem}
+ .ref-avatar-preview-grid button{padding:.35rem .15rem}
+ .ref-avatar-preview-grid .universe-avatar{width:100%;max-width:7rem}
+ .ref-collection-list button{min-height:1.8rem;padding:.25rem .4rem}
+}
+@media(max-width:74.99rem){.ref-metric .metric-art{width:2.6rem;height:2.5rem}.ref-metric strong,.ref-metric>small{max-width:calc(100% - 2.7rem)}.ref-collection-list button svg{width:1rem;height:1rem}}
+@media(max-width:40rem){.reference-registration .avatar-choice{aspect-ratio:1}.reference-registration .avatar-tabs button{min-height:3rem;min-width:4rem}.reference-registration .avatar-tab-count{display:none}.ref-metric .metric-art{width:2.2rem;height:2.1rem;right:.4rem;bottom:.4rem}.ref-metric .metric-art svg{width:1.25rem;height:1.25rem}.ref-metric strong,.ref-metric>small{max-width:100%}.ref-metric .metrichead{font-size:.76rem}}
+
+/* One compact tool row leaves the gallery the same visual priority as the reference. */
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-copy h2{font-size:clamp(1.35rem,1.85vw,2.15rem);max-width:96%}
+ .reference-registration .avatar-picker{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto auto auto auto minmax(6rem,1fr) auto auto;gap:.28rem .5rem}
+ .reference-registration .avatar-picker>*{grid-column:1/-1;min-width:0}
+ .reference-registration .avatar-picker .avatar-picked{grid-column:1;grid-row:2;align-self:center;gap:.22rem}
+ .reference-registration .avatar-picker .field{grid-column:2;grid-row:2;align-self:center;min-width:0}
+ .reference-registration .avatar-picker .field>span{display:none}
+ .reference-registration .avatar-picker .avatar-picked strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .reference-registration .avatar-picker .avatar-picked button{white-space:nowrap;font-size:.65rem}
+ .reference-registration .avatar-grid{align-content:start;overflow-y:auto}
+ .reference-registration .avatar-picker .avatar-result-count{margin:0}
+}
+
+/* Original decorative wordmark crops from the two user-provided reference images.
+   The animated Three.js layer still runs whenever motion is enabled and the scene is active. */
+.reference-orbit-art,.ref-banner-orbit-art{display:none;pointer-events:none;user-select:none}
+.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2}
+.mirae-orbit:not([data-webgl=ready]):has(.reference-orbit-art[data-loaded=true]) .mirae-word-fallback{opacity:0}
+.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]):before,.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]):after,.reference-orbit-wrap:has(.mirae-orbit:not([data-webgl=ready]) .reference-orbit-art[data-loaded=true]) .reference-orbit-trail{display:none}
+.ref-banner-orbit-art[data-loaded=true]{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:2}
+.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true]){transform:none;overflow:hidden}
+.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true]):before,.ref-banner-word:has(.ref-banner-orbit-art[data-loaded=true])>span{visibility:hidden}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-orbit-wrap{left:47%;right:-.45rem;top:6%;bottom:40%}
+ .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-word{right:27%;width:34%;top:0;height:100%}
+ .ref-welcome-banner:has(.ref-banner-orbit-art[data-loaded=true]) .ref-banner-copy{max-width:46%}
+}
+
+/* Host Studio starts at the top edge like the approved dashboard; retain every header action. */
+.studio-view .ref-studio-topbar{min-height:3rem;gap:.6rem}
+.studio-utility-controls{display:flex;align-items:center;gap:.3rem;flex:none}
+.studio-utility-controls .iconbtn{border-radius:50%;width:2.25rem;min-height:2.25rem;padding:.4rem;background:var(--surface)}
+.studio-utility-controls .online{font-size:.72rem;white-space:nowrap}
+.studio-view .dashnavhead .studio-brand-m{font-style:italic;font-size:2.7rem;font-weight:950;line-height:1;width:3.1rem;height:3.1rem;background:transparent;color:#e1d9ff;text-shadow:0 .06em #8670de,0 0 .3em #af86ff,0 0 .6em #60cfff;box-shadow:none;transform:rotate(-7deg)}
+.studio-brand-text{min-width:0}.studio-brand-text strong{font-size:1.25rem;white-space:nowrap}.studio-brand-text small{font-size:.72rem;letter-spacing:0;white-space:nowrap}
+.studio-view .dashnavitem .navlabel{font-size:.91rem;font-weight:550}
+@media(min-width:75rem) and (min-height:42rem){
+ .studio-view .dashnav{top:0;min-height:100dvh;padding-top:.8rem}
+ .studio-view .dashnavhead{padding:.4rem .15rem .8rem;gap:.3rem}
+ .studio-view .dashnavhead .navcollapse{width:1.65rem;min-height:1.65rem;flex:none;padding:.2rem}
+ .studio-view .dashnavhead .navcollapse svg{width:.9rem}
+ .studio-view .dashnavhead .studio-brand-m{width:2.6rem;height:2.8rem;font-size:2.5rem}
+ .studio-view .dashnavhead .studio-brand-text strong{font-size:1.18rem}
+ .studio-view .dashcontent{padding:.5rem 1rem 1rem}
+ .studio-view .ref-studio-topbar{min-height:3.1rem}
+ .studio-view .ref-studio-topbar .studio-search-wrap{max-width:45rem}
+ .ref-dashboard-trio>.panel{min-height:15.4rem}
+ .ref-activity-chart{height:8.6rem}
+ .ref-avatar-preview-grid button{padding:.25rem .12rem}
+}
+@media(max-width:75rem){.studio-utility-controls .online span{display:none}.studio-view .ref-studio-topbar{flex-wrap:wrap}.studio-view .studio-search-wrap{flex-basis:100%;max-width:none}.studio-view .ref-studio-account{margin-left:auto}}
+@media(max-width:40rem){.studio-utility-controls .iconbtn{width:2.05rem;min-height:2.05rem}.studio-view .ref-studio-account{display:none}.studio-view .dashnavhead .studio-brand-m{width:2.6rem;height:2.6rem;font-size:2.3rem}}
+
+/* A continuous decorative scene behind the live dashboard controls. */
+.ref-welcome-banner{isolation:isolate}
+.ref-welcome-banner::after{content:"";position:absolute;inset:0 0 0 39%;z-index:1;pointer-events:none;background:url('/artwork/dashboard-scene.webp') right center/cover no-repeat}
+.ref-welcome-banner .ref-banner-word,.ref-welcome-banner .ref-mascot-art,.ref-welcome-banner .ref-banner-character{display:none}
+.ref-welcome-banner .ref-banner-copy{position:relative;z-index:3;max-width:56%}
+.ref-welcome-banner .dashhero-actions{position:relative;z-index:4;flex-wrap:wrap}
+.reference-orbit-art[data-loaded=true]{mask-image:radial-gradient(ellipse 64% 65% at 52% 48%,#000 68%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 64% 65% at 52% 48%,#000 68%,transparent 100%)}
+.reference-ensemble-art[data-loaded=true]{mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 8%,#000 100%)}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-hero .reference-copy{width:57%;max-width:57%}
+ .registration-open .reference-hero .reference-copy h1{font-size:clamp(2.85rem,3.95vw,4.5rem);white-space:nowrap}
+ .registration-open .reference-copy h2{max-width:100%;font-size:clamp(1.3rem,1.8vw,2rem)}
+ .registration-open .reference-copy>p:not(.reference-kicker){max-width:89%;font-size:clamp(.78rem,.96vw,.97rem)}
+ .registration-open .reference-actions .portal-join{min-width:12rem}
+ .registration-open .reference-actions .portal-host{min-width:9.4rem}
+ .registration-open .reference-orbit-wrap{left:51%;right:-.2rem;top:9%;bottom:41%}
+ .registration-open .reference-characters:has(.reference-ensemble-art[data-loaded=true]){height:43%}
+ .registration-open .reference-ensemble-art[data-loaded=true]{height:100%;width:100%;object-fit:fill}
+ .ref-welcome-banner.universe-dashhero{min-height:9.75rem}
+ .reference-dashboard .ref-metric{min-height:5.85rem}
+ .ref-dashboard-trio>.panel{min-height:14.4rem}
+ .ref-activity-chart{height:7.9rem}
+ .ref-avatar-preview-grid button{gap:.1rem}
+ .ref-avatar-preview-grid small{font-size:.6rem}
+}
+@media(max-width:55rem){.ref-welcome-banner::after{left:52%;opacity:.6}.ref-welcome-banner .ref-banner-copy{max-width:100%}}
+@media(max-width:40rem){.ref-welcome-banner::after{display:none}}
+
+/* Final reference surface polish: dark theme only, preserve responsive controls. */
+[data-theme="dark"] .reference-dashboard .ref-metric{background:radial-gradient(ellipse at 85% 100%,#7454db55,transparent 58%),linear-gradient(145deg,#20254e,#101932 75%);border-color:#7768b766;box-shadow:inset 0 -2px 12px #8e75ff26,0 4px 16px #05091b55}
+[data-theme="dark"] .ref-dashboard-trio>.panel,[data-theme="dark"] .ref-avatar-manager{background:linear-gradient(145deg,#192348,#101832);border-color:#8270cb55;box-shadow:inset 0 1px 0 #b9b0ff18}
+[data-theme="dark"] .studio-view .dashnavitem:hover,[data-theme="dark"] .studio-view .dashnavitem[aria-current="page"]{background:linear-gradient(105deg,#6745bd,#344e9d);box-shadow:inset 0 0 12px #a799ff40}
+[data-theme="dark"] .reference-registration .avatar-choice{background:radial-gradient(ellipse at center,#353e7033,transparent 75%)}
+[data-theme="dark"] .reference-registration .avatar-choice:hover{box-shadow:inset 0 0 0 1px #a7a2ff,0 0 12px #936aff55}
+@media(min-width:75rem) and (min-height:42rem){.reference-registration .avatar-choice{padding:.08rem}.ref-avatar-preview-grid button{padding:.12rem}.studio-view .dashnavitem{min-height:2.65rem}.registration-open .reference-feature-bar{box-shadow:-2px 2px 18px #e66afb88,2px -2px 18px #69e1ff77,inset 0 0 24px #ae8cff44}}
+
+/* One illustration from sky through foreground. The join view uses the entire left column. */
+html[data-theme] .welcome-view .reference-hero{
+ background:#080928 url('/artwork/landing-universe.webp') right 70% / auto 139% no-repeat;
+ isolation:isolate;overflow:hidden
+}
+.welcome-view .reference-hero .reference-copy{position:relative;z-index:3}
+.welcome-view .reference-hero .reference-scene{background:none}
+.welcome-view .reference-hero .reference-characters{display:none}
+.welcome-view .reference-hero .reference-orbit-wrap{inset:0 2% 56% 2%}
+.welcome-view .reference-hero .reference-orbit-art[data-loaded=true]{mix-blend-mode:screen;mask-image:radial-gradient(ellipse 60% 59%,black 56%,transparent 96%)}
+.ref-welcome-banner::after{mask-image:linear-gradient(to right,transparent,#000 10%)}
+@media(min-width:50.01rem){
+ html[data-theme] .welcome-view:not(.registration-open) .reference-hero{
+ background-image:linear-gradient(90deg,#090b2b 0%,#090b2b 46.2%,#090b2bb0 50%,transparent 59%),url('/artwork/landing-universe.webp');
+ background-size:100% 100%,54% auto;background-position:center,right 68%}
+}
+@media(min-width:75rem) and (min-height:42rem){
+ html[data-theme] .registration-open .reference-landing{background:#080928;padding:0 0 1rem;gap:0}
+ html[data-theme] .registration-open .reference-hero{background-size:100% 115%;background-position:center top}
+ .registration-open .reference-hero .reference-copy{padding:clamp(1rem,3vh,2rem) 0 0 2.1vw;width:51%;max-width:51%}
+ .registration-open .reference-hero .reference-copy h2{font-size:min(1.68vw,2.9vh);line-height:1.15}
+ .registration-open .reference-hero .reference-copy>p:not(.reference-kicker){max-width:100%;font-size:min(1vw,1.7vh)}
+ .registration-open .reference-hero .reference-orbit-wrap{inset:7% 0 43% 49%}
+ .registration-open .reference-feature-bar{margin:-1rem 1.1rem 1rem;position:relative;z-index:4;background:linear-gradient(120deg,#392864ed,#151c49f5)}
+ .reference-registration .avatar-grid{grid-auto-rows:max(3.4rem,calc((100% - .36rem)/4));gap:.12rem}
+ .reference-registration .avatar-grid .avatar-choice{width:100%;height:100%;min-height:0;aspect-ratio:auto;padding:0}
+ .reference-registration .avatar-choice .universe-avatar{width:auto;height:100%;max-width:100%;aspect-ratio:1}
+}
+@media(max-width:50rem){
+ html[data-theme] .welcome-view .reference-hero{background-size:100% auto;background-position:center bottom}
+ .welcome-view .reference-hero .reference-scene{min-height:91vw}
+ .welcome-view .reference-hero .reference-orbit-wrap{inset:0 6% 52%}
+}
+.reference-orbit-wrap:has([data-webgl=ready])::before,.reference-orbit-wrap:has([data-webgl=ready])::after{display:none}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-open .reference-hero .reference-copy h2{font-size:1.48vw;max-width:100%}
+ .registration-open .reference-hero .reference-copy h1{font-size:min(4.2vw,7.3vh)}
+ .registration-open .reference-hero .reference-copy .reference-actions{margin-top:1.4vh}
+ .reference-registration .avatar-grid .avatar-choice .universe-avatar{width:100%;height:auto;max-height:100%;aspect-ratio:1}
+}
+@media(min-width:75rem) and (min-height:42rem) and (max-height:50rem){
+ .registration-open .reference-hero .reference-copy{padding-top:.5rem}
+ .registration-open .reference-hero .reference-copy h2{font-size:min(1.4vw,2.7vh)}
+ .registration-open .reference-hero .reference-copy>p:not(.reference-kicker){font-size:.8rem;line-height:1.25}
+ .registration-open .reference-hero .reference-actions button{min-height:2.6rem}
+}
+@media(min-width:75rem) and (min-height:42rem) and (max-height:52rem){
+ .reference-registration .registration-header{min-height:4rem;padding-block:.5rem}
+ .reference-registration .registration-steps{padding-block:.3rem;min-height:2.4rem}
+ .reference-registration .avatar-grid{grid-auto-rows:max(3.4rem,calc((100% - .24rem)/3))}
+ .reference-registration .avatar-picker .avatar-tabs button{min-height:2.65rem;padding-block:.15rem}
+}

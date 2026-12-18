@@ -33,7 +33,7 @@ test('Universe join modal selects one of 202 avatars, remembers choice and close
  let tree=app.render();assert.equal(find(tree,x=>x.props.role==='dialog'),undefined);
  const join=find(tree,x=>x.tag==='button'&&strings(x)==='O‘yinga kirish');assert.ok(join);join.props.onClick();
  tree=app.render();assert.ok(find(tree,x=>x.props.role==='dialog'));assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),60);
- find(tree,x=>x.tag==='button'&&strings(x)==='Anime · 16').props.onClick();
+ find(tree,x=>x.tag==='button'&&x.props['aria-label']==='Anime · 16').props.onClick();
  tree=app.render();assert.equal(count(tree,x=>x.tag==='button'&&x.props.className?.startsWith('avatar-choice')),16);
  find(tree,x=>x.props['aria-label']==='Gojo').props.onClick();assert.equal(app.state.avatarId,'anime-01');assert.equal(find(app.render(),x=>x.props['aria-label']==='Gojo').props['aria-pressed'],true);
  find(app.render(),x=>x.props['aria-label']==='Kirish oynasini yopish').props.onClick();assert.equal(app.state.entryOpen,false);
@@ -49,8 +49,8 @@ test('Universe avatar appears in lobby and podium and old players retain initial
 test('expanded avatar tabs, search, pagination and optional avatars',()=>{
  const {app}=harness();const find=(n,pred)=>{let match;walk(n,x=>{if(!match&&pred(x))match=x});return match};const count=n=>{let k=0;walk(n,x=>{if(x.tag==='button'&&x.props.className?.startsWith('avatar-choice'))k++});return k};
  find(app.render(),x=>x.tag==='button'&&strings(x)==='O‘yinga kirish').props.onClick();
- for(const [label,n] of [['Naruto · 35',35],['DC · 35',35],['Black Clover · 9',9],['My Hero Academia · 20',20],['Jujutsu Kaisen · 16',16],['Kawaii · 16',16],['Hijab · 8',8],['Muslim boys · 12',12]]){find(app.render(),x=>x.tag==='button'&&strings(x)===label).props.onClick();assert.equal(count(app.render()),n,label)}
- find(app.render(),x=>x.tag==='button'&&strings(x)==='Barchasi · 202').props.onClick();assert.equal(count(app.render()),60);find(app.render(),x=>x.tag==='button'&&strings(x)==='Yana 60 ta ko‘rsatish').props.onClick();assert.equal(count(app.render()),120);
+ for(const [label,n] of [['Naruto · 35',35],['DC · 35',35],['Black Clover · 9',9],['My Hero Academia · 20',20],['Jujutsu Kaisen · 16',16],['Kawaii · 16',16],['Hijab · 8',8],['Muslim boys · 12',12]]){find(app.render(),x=>x.tag==='button'&&x.props['aria-label']===label).props.onClick();assert.equal(count(app.render()),n,label)}
+ find(app.render(),x=>x.tag==='button'&&x.props['aria-label']==='Barchasi · 202').props.onClick();assert.equal(count(app.render()),60);find(app.render(),x=>x.tag==='button'&&strings(x)==='Yana 60 ta ko‘rsatish').props.onClick();assert.equal(count(app.render()),120);
  find(app.render(),x=>x.tag==='input'&&x.props.type==='search').props.onChange({target:{value:'Noutbuk'}});assert.equal(count(app.render()),1);find(app.render(),x=>x.props['aria-label']==='Noutbuk').props.onClick();assert.equal(app.state.avatarId,'hijab-08');
  find(app.render(),x=>x.tag==='button'&&strings(x)==='Tanlamaslik').props.onClick();assert.equal(app.state.avatarId,'');
 });
