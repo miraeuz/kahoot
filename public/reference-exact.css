@@ -304,3 +304,43 @@ html[data-theme] .welcome-view .reference-hero{
  .reference-registration .registration-header p{display:none}
  .reference-registration .avatar-picker-heading h3{font-size:.94rem}
 }
+
+/* Expanded portrait browser shares the registration filters and selection. */
+.gallery-tools{display:flex;align-items:center;gap:.45rem;flex:none}
+.reference-registration .gallery-open{display:flex;align-items:center;gap:.35rem;padding:.35rem .55rem;min-height:2.2rem;font-size:.75rem;border-radius:.65rem}
+.gallery-open svg{height:1.05rem;width:1.05rem}
+.universe-dialog.reference-registration.gallery-expanded{
+ padding:clamp(.65rem,1.4vw,1.25rem);height:calc(100dvh - 2rem);max-height:58rem;
+ display:flex;flex-direction:column;gap:.7rem;overflow:auto
+}
+.reference-registration.gallery-expanded .avatar-picker{display:flex;flex-direction:column;gap:.5rem;min-height:16rem;flex:1}
+.gallery-expanded .avatar-picker .avatar-picker-heading{border:none;padding:0}
+.gallery-expanded .avatar-picker .avatar-picker-heading p,.gallery-expanded .avatar-picker>small{display:none}
+.gallery-expanded .avatar-picker .avatar-preview{height:3rem;width:3rem}
+.gallery-expanded .avatar-picker .avatar-picked{display:flex;align-items:center;gap:.45rem}
+.gallery-expanded .avatar-picker .avatar-picked strong{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gallery-expanded .avatar-picker .field>span{display:none}
+.gallery-expanded .avatar-picker .field input{width:100%;min-height:2.55rem;font-size:1rem}
+.gallery-expanded .avatar-picker .avatar-grid{
+ flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(5.6rem,1fr));grid-auto-rows:auto;
+ min-height:6rem;max-height:none;overflow:auto;align-content:start;gap:.4rem;padding:.4rem;overscroll-behavior:contain
+}
+.gallery-expanded .avatar-picker .avatar-grid .avatar-choice{width:100%;height:auto;aspect-ratio:1;padding:.16rem;border-radius:.85rem;border:1px solid var(--line)}
+.gallery-expanded .avatar-picker .avatar-grid .selected-avatar{border:2px solid #bf8fff;background:#9b62ff38;box-shadow:inset 0 0 1rem #b15aff55}
+.gallery-expanded .avatar-picker .avatar-grid .universe-avatar{height:100%;width:100%}
+.gallery-expanded .gallery-done{flex:none;width:100%;min-height:2.9rem;border-radius:.9rem}
+@media(min-width:75rem) and (min-height:42rem){
+ .registration-overlay .reference-registration.gallery-expanded{height:calc(100dvh - 6rem)}
+}
+@media(max-width:42rem){
+ .reference-registration .gallery-open{font-size:0;gap:0;width:2.55rem;min-height:2.55rem;justify-content:center}
+ .reference-registration .avatar-picker-heading h3{font-size:.96rem}
+ .gallery-expanded .avatar-picker .avatar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gallery-expanded .avatar-picker .avatar-picked button{min-height:2.2rem}
+ .gallery-expanded .avatar-picker{gap:.35rem}
+}
+.reference-registration.gallery-expanded .avatar-picker .avatar-grid{grid-auto-rows:6.5rem;justify-items:center}
+.reference-registration.gallery-expanded .avatar-picker .avatar-grid .avatar-choice{height:100%;width:auto;max-width:100%;min-width:0}
+.reference-registration.gallery-expanded .avatar-picker .avatar-grid .avatar-choice .universe-avatar{width:100%;height:100%;max-height:100%}
+.reference-registration.gallery-expanded .avatar-picker .avatar-picked,.reference-registration.gallery-expanded .avatar-picker .field{align-self:stretch;width:100%}
+@media(max-width:42rem){.reference-registration.gallery-expanded .avatar-picker .avatar-grid{grid-auto-rows:clamp(5rem,27vw,7rem)}}

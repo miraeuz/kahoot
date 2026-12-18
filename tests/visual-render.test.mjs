@@ -71,3 +71,20 @@ test('random avatar respects the active collection and search, including no resu
  assert.equal(button('Tasodifiy').props.disabled,true);
  assert.equal(app.state.avatarId,'anime-04');
 });
+
+test('expanded picker exposes every avatar and returns to the filled join form',()=>{
+ const {app}=harness();
+ const get=pred=>{let found;walk(app.render(),x=>{if(!found&&pred(x))found=x});return found};
+ const choices=()=>{const rows=[];walk(app.render(),x=>{if(x.props.className?.startsWith('avatar-choice'))rows.push(x)});return rows};
+ get(x=>x.tag==='button'&&strings(x)==='O‘yinga kirish').props.onClick();
+ app.setState({name:'Ali',pin:'123456'});
+ assert.equal(choices().length,60);
+ get(x=>x.props.className?.includes('gallery-open')).props.onClick();
+ assert.equal(choices().length,202);
+ choices().at(-1).props.onClick();
+ get(x=>x.props.className?.includes('gallery-done')).props.onClick();
+ assert.equal(app.state.galleryOpen,false);
+ assert.equal(app.state.name,'Ali');
+ assert.equal(app.state.pin,'123456');
+ assert.equal(choices().at(-1).props['aria-pressed'],true);
+});
