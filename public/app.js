@@ -26,6 +26,84 @@ function syncAvatarLibrary(data){avatars.splice(0,avatars.length,...builtInAvata
 
 
 /* Extract edge-connected matte only. Original sprites remain the fallback and source of truth. */
+// Individual clip boundaries in source sheet pixels, row-major. The original
+// image supplies every interior pixel, including white hair and pale outfits.
+const portraitContours={
+ anime:[
+ 'M31 38L37 32 32 24 41 24 42 15 48 18 54 10 57 15 70 8 71 13 85 12 81 22 87 24 84 34 87 43 85 54Q91 67 75 70L73 84 75 104 62 106 57 101 53 106 43 106 44 96 40 91 46 77 47 71Q35 68 36 57Z',
+ 'M27 32L32 28 27 18 38 21 34 14 44 17 47 12 54 18 60 12 65 20 70 17 75 25 80 32 75 40Q84 63 71 70L77 81 72 89 72 104 57 106 53 100 47 106 38 106 41 88 39 78 43 70Q27 69 27 52Z',
+ 'M27 33L37 32 29 20 43 23 41 10 52 18 57 9 62 21 71 14 68 24 81 21 76 29 85 34 79 39 84 47 75 49Q82 65 67 69L70 83 69 105 57 107 52 99 47 107 39 107 39 82 28 80 27 67 34 64 32 53 26 49 31 42Z',
+ 'M27 68Q22 25 48 24Q70 22 73 56L81 65 78 74 71 70 66 77 69 83 62 89 63 106 54 107 49 98 44 107 35 106 38 88 27 84 27 76 33 71Z',
+ 'M27 47L35 49Q34 16 55 11Q79 0 92 23L90 42 81 42 76 54 68 59 79 75 91 80 90 87 77 83 75 99 63 99 60 91 56 99 46 99 48 81 44 70 39 61 33 60 34 79 27 80Z',
+ 'M29 39Q30 6 60 6Q89 6 90 40L85 53 77 57 82 73 73 87 74 98 63 99 58 90 54 98 43 98 45 85 37 76 37 62 43 55 35 49Z',
+ 'M30 28Q30 4 47 13Q56 9 66 13Q85 4 84 29Q92 43 78 55Q85 70 76 77L73 98 61 99 54 94 45 99 32 96 32 84 23 74 22 54 30 48Z',
+ 'M22 33Q23 3 54 6L73 13 79 23 75 38 69 51 63 56 68 69 64 76 65 97 52 99 48 92 43 100 34 98 34 77 30 72 35 58 26 48Z',
+ 'M27 30L35 23 30 16 39 16 34 6 46 7 49 3 60 6 68 2 74 6 85 4 84 12 91 15 87 23 92 29 85 36Q91 51 76 57L83 68 79 75 76 98 65 100 61 93 56 100 46 98 44 78 40 66 45 57 34 46 31 36Z',
+ 'M29 23Q31 1 51 4L76 4 87 10 83 18 90 27 84 36 89 47 81 54 84 62 79 71 79 94 64 99 43 98 33 92 30 72 32 58 25 53 31 44Z',
+ 'M23 41Q27 1 49 4Q76 0 78 39L75 67 68 76 66 99 55 100 51 92 46 99 36 98 36 77 24 71Z',
+ 'M22 5L52 4 66 9 77 20 72 27 78 32 68 39Q68 51 56 55L69 67 66 78 61 79 67 98 52 100 45 94 37 100 27 98 24 80 22 73 25 57 22 45Z',
+ 'M23 47Q25 2 58 4Q91 2 96 48L90 56 96 66 89 71 86 82 77 88 80 98 63 100 58 94 50 101 35 98 39 89 30 82 27 70 21 66 17 56Z',
+ 'M25 48Q23 24 31 17Q38 0 64 4Q87 6 90 39L86 49 92 57 84 61 86 77 78 81 85 91 74 99 40 99 28 92 33 79 26 73 30 60Z',
+ 'M18 35L23 23 30 20 30 10 45 3 64 7 72 16 73 37 69 51 72 78 69 91 64 91 65 101 51 101 45 94 38 101 24 100 25 82 18 78 18 57 24 53Z',
+ 'M17 11L27 6 36 4 46 8 55 4 62 9 72 9 71 18 79 22 73 29 79 34 70 41 72 47 64 54 75 66 71 78 64 75 65 99 50 101 45 93 38 100 26 99 26 81 18 76 17 61 22 54 17 41Z'
+ ],
+ cute:[
+ 'M4 48Q3 25 19 20Q28 3 52 4Q72 2 80 18Q96 34 86 55Q97 72 85 78Q86 96 66 92Q47 97 12 91Q-2 81 4 48Z',
+ 'M7 54Q1 34 10 20L13 6 34 10 54 3 65 24 77 40 83 62 93 68 87 88 38 93 8 86 0 72Z',
+ 'M3 49L8 31Q0 2 19 3L37 14 51 14Q79 -13 83 26Q99 48 83 63Q105 98 70 94L23 95Q0 93 4 73L11 61Z',
+ 'M3 48Q3 22 24 18Q36 2 52 3Q85 3 87 31L93 51 83 62Q96 85 74 86L23 87Q-2 90 3 48Z',
+ 'M4 39Q3 7 33 6Q57 -1 73 27L83 54 88 73Q87 91 37 88L9 83 3 68 11 54Z',
+ 'M5 37L16 20 9 12 37 13 54 7 70 23 80 43 91 60Q96 93 70 90L24 89Q-3 89 1 62L10 50Z',
+ 'M9 6L29 9 54 6 65 14 90 5 83 26 81 49 94 64 83 82 61 88 17 87 5 76 12 60 4 48 14 39Z',
+ 'M9 45Q10 24 28 17L43 6 66 10 81 6 80 24 88 48 84 62Q91 90 67 87L22 88Q-3 87 1 56Z',
+ 'M4 10L23 17 42 15 60 8 68 27 71 54 86 61 93 76 83 87 50 90 14 86 1 75 6 55Z',
+ 'M6 44Q8 6 41 10Q74 6 73 38L81 58 73 82 59 88 20 86 8 73Z',
+ 'M2 45Q10 10 38 9Q61 7 79 32L91 52 83 74 66 83 21 82 3 72Z',
+ 'M7 47Q2 11 39 9Q63 0 81 27L82 43 93 60 81 78 57 85 22 84 3 73Z',
+ 'M8 22Q31 -6 57 4L74 19 88 48 81 61 90 75 76 90 20 91 7 78 2 49Z',
+ 'M8 39Q12 9 36 12Q69 -5 76 36L85 60 77 83 55 91 21 88 6 74Z',
+ 'M10 2L30 11 54 9 73 1 76 25 83 45 72 56 80 80 66 90 21 91 6 80 10 58 8 40Z',
+ 'M5 36L21 19 19 8 39 3 59 1 79 12 88 35 82 54 92 70 80 90 34 92 8 85 3 70 13 57Z'
+ ],
+ hijab:[null,'M14 33Q17 4 43 2Q69 0 72 35L69 50 75 61 70 75 71 95 22 95 21 76 12 58Z']
+};
+function outlinedPortrait(source,contour,group){
+ const coords=contour.match(/-?\d+/g).map(Number);
+ const xs=coords.filter((_,i)=>i%2===0),ys=coords.filter((_,i)=>i%2);
+ const left=Math.min(...xs),top=Math.min(...ys);
+ const width=Math.max(...xs)-left,height=Math.max(...ys)-top;
+ const scale=100/Math.max(width,height);
+ const out=document.createElement('canvas');out.width=out.height=112;
+ const g=out.getContext('2d'),path=group==="cute"?roundStickerCorners(contour):new Path2D(contour);
+ g.translate(56,56);g.scale(scale,scale);g.translate(-left-width/2,-top-height/2);
+ g.lineJoin='round';g.lineWidth=6/scale;g.strokeStyle='#fff';g.stroke(path);
+ g.clip(path);g.drawImage(source,0,0);
+ return out;
+}
+function roundStickerCorners(contour){
+ // Round polygon corners while keeping quadratic curves and sharp hair tips intact.
+ const parts=contour.match(/[MLQ][^MLQZ]+/g);
+ const points=parts.flatMap(segment=>{
+  const values=segment.match(/-?\d+/g).map(Number);
+  const result=[];
+  for(let i=0;i<values.length;i+=segment[0]==='Q'?4:2)result.push(values.slice(i,i+(segment[0]==='Q'?4:2)));
+  return result;
+ });
+ const path=new Path2D();
+ const prev=points.at(-1).slice(-2);
+ path.moveTo((prev[0]+points[0][0])/2,(prev[1]+points[0][1])/2);
+ points.forEach((point,i)=>{
+  const next=points[(i+1)%points.length];
+  if(point.length===4)path.quadraticCurveTo(...point);
+  else if(next.length===4)path.lineTo(...point);
+  else{
+   const before=points[(i+points.length-1)%points.length].slice(-2);
+   const distance=p=>Math.hypot(p[0]-point[0],p[1]-point[1]);
+   path.arcTo(...point,...next,Math.min(7,distance(before)/4,distance(next)/4));
+  }
+ });
+ path.closePath();return path;
+}
 const stickerSheets=new Map(),stickerCache=new Map();
 function stickerSheet(group){if(!stickerSheets.has(group)){stickerSheets.set(group,new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=reject;im.src='/avatars/'+group+'.webp'}))}return stickerSheets.get(group)}
 function stickerTile(a){if(stickerCache.has(a.id))return stickerCache.get(a.id);const job=stickerSheet(a.group).then(im=>{
@@ -41,7 +119,8 @@ function stickerTile(a){if(stickerCache.has(a.id))return stickerCache.get(a.id);
   const g=out.getContext('2d');g.beginPath();g.roundRect(5,5,102,102,21);g.clip();
   g.drawImage(c,5,5,102,102);return out
  };
- if(['anime','cute'].includes(a.group))return portrait();
+ const contour=portraitContours[a.group]?.[a.index];
+ if(contour)return outlinedPortrait(c,contour,a.group);
  // Only treat near-neutral pixels connected to the edge as the paper.
  const pixels=ctx.getImageData(0,0,w,h),d=pixels.data;
  const seen=new Uint8Array(w*h),queue=new Int32Array(w*h);let head=0,tail=0;
