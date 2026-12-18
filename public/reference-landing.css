@@ -3,7 +3,7 @@
 .welcome-view header{gap:1rem;background:linear-gradient(100deg,color-mix(in srgb,var(--panel) 96%,#4b3d87),var(--panel))}
 .reference-nav{display:flex;align-items:center;justify-content:center;gap:clamp(.35rem,1vw,1.2rem);flex:1;min-width:0}
 .reference-nav a{font-size:.82rem;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap;padding:.45rem .6rem;border-radius:2rem}
-.reference-nav a:first-child{background:color-mix(in srgb,var(--accent) 15%,var(--panel));color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line))}
+.reference-nav a[aria-current]{background:color-mix(in srgb,var(--accent) 15%,var(--panel));color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line))}
 .reference-nav a:hover,.reference-nav a:focus-visible{color:var(--text);outline:2px solid var(--accent);outline-offset:2px}
 .reference-landing{max-width:100%;width:100%;padding:clamp(.75rem,2vw,2rem) clamp(1rem,3vw,3.25rem) 2rem;display:grid;gap:1.1rem;isolation:isolate}
 .reference-landing [id]{scroll-margin-top:5rem}.reference-hero{position:relative;overflow:hidden;min-height:clamp(26rem,37vw,39rem);display:grid;grid-template-columns:minmax(0,.97fr) minmax(0,1.03fr);align-items:stretch;gap:0;padding:0;border:1px solid color-mix(in srgb,var(--accent) 23%,var(--line));border-radius:1.1rem;background:radial-gradient(ellipse at 80% 70%,#4e46ad38,transparent 62%),radial-gradient(ellipse at 0% 0%,#6943c940,transparent 48%),#101531;color:#f4f5ff}

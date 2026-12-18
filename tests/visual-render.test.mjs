@@ -88,3 +88,19 @@ test('expanded picker exposes every avatar and returns to the filled join form',
  assert.equal(app.state.pin,'123456');
  assert.equal(choices().at(-1).props['aria-pressed'],true);
 });
+
+test('mobile navigation exposes six real destinations and all icons have paths',()=>{
+ const {app}=harness();let toggle;
+ walk(app.render(),n=>{if(n.props['aria-controls']==='site-links')toggle=n});
+ assert.equal(toggle.props['aria-expanded'],false);
+ toggle.props.onClick();
+ const ids=new Set(),links=[];
+ walk(app.render(),n=>{
+  if(n.props.id)ids.add(n.props.id);
+  if(n.tag==='a'&&n.props.href?.startsWith('#'))links.push(n.props.href.slice(1));
+  if(n.tag==='path')assert.ok(n.props.d?.length);
+ });
+ assert.equal(new Set(links).size,6);
+ for(const target of links)assert.ok(ids.has(target),target);
+ assert.equal(app.state.navOpen,true);
+});
