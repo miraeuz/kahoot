@@ -4,7 +4,42 @@ const button=(label,fn,cls='primary',disabled=false)=>$('button',{type:'button',
 // Original, dependency-free vector icons. Decorative icons never replace accessible labels.
 function invitationPin(hash){return /^#join=([0-9]{6})$/.exec(hash)?.[1]||''}
 function invitationURL(origin,pin){return origin+'/#join='+pin}
+function showInvitation(event,pin){
+ const dialog=event.currentTarget.nextElementSibling;
+ const canvas=dialog.querySelector('canvas');
+ try{
+  const rows=globalThis.roomQR(invitationURL(location.origin,pin));
+  const unit=16,margin=4;
+  canvas.width=canvas.height=(rows.length+margin*2)*unit;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle='#090e23';
+  rows.forEach((row,y)=>row.forEach((filled,x)=>{
+   if(filled)ctx.fillRect((x+margin)*unit,(y+margin)*unit,unit,unit)
+  }));
+  canvas.hidden=false;
+  dialog.querySelector('.qr-fallback').hidden=true;
+ }catch{
+  canvas.hidden=true;
+  dialog.querySelector('.qr-fallback').hidden=false;
+ }
+ dialog.showModal();
+}
+function roomPoster(pin,count){
+ return $('dialog',{className:'room-poster','aria-labelledby':'room-poster-title',onClick:e=>{
+  if(e.target===e.currentTarget)e.currentTarget.close()
+ }},$('div',{className:'room-poster-body'},
+  $('button',{type:'button',className:'iconbtn poster-close','aria-label':'QR kodni yopish',onClick:e=>e.currentTarget.closest('dialog').close()},ico('close')),
+  $('h2',{id:'room-poster-title'},'Arenaga qo‘shiling'),
+  $('p',null,'Telefon kamerasi bilan QR kodni skanerlang.'),
+  $('canvas',{role:'img','aria-label':'Xonaga kirish uchun QR kod'}),
+  $('p',{className:'qr-fallback',hidden:true},'QR kodni yaratib bo‘lmadi. PIN koddan foydalaning.'),
+  $('div',{className:'poster-pin'},$('span',null,'PIN'),$('b',null,pin)),
+  $('p',{className:'poster-count'},ico('users'),count+' / 100 ishtirokchi')
+ ))
+}
 const iconPaths={
+ qr:['M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z','M6.5 6.5h.1m10.9 0h.1M6.5 17.5h.1M14 14h3v3h4m-7 0v4h3m4 0h-.1M21 14h-.1'],
  link:['M10 13a5 5 0 0 0 7 .5l4-4a5 5 0 0 0-7-7l-2 2','M14 11a5 5 0 0 0-7-.5l-4 4a5 5 0 0 0 7 7l2-2'],
  menu:['M3 5h18M3 12h18M3 19h18'],
  sidebar:['M3 4h18v16H3zM9 4v16'],
@@ -243,6 +278,7 @@ class App extends React.Component {
   return $('div',{className:'invitation-actions'},
    button(iconText('copy','PIN nusxalash'),copyPin,'secondary compact'),
    button(iconText('link','Havolani nusxalash'),copyInvitation,'primary compact'),
+   typeof HTMLDialogElement!=='undefined'&&HTMLDialogElement.prototype.showModal?[button(iconText('qr','QR kodni ko‘rsatish'),e=>showInvitation(e,r.pin),'secondary compact show-room-qr'),roomPoster(r.pin,r.count)]:null,
    component.state.manualLink===invitationURL(location.origin,r.pin)?
     $('label',{className:'field'},$('span',null,'Havolani qo‘lda nusxalang'),
      $('input',{id:'room-invitation',readOnly:true,value:component.state.manualLink,onClick:e=>e.target.select()})):null)
