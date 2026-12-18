@@ -196,3 +196,5 @@ Reference corrections are merged. The prior verified UI artifact contains 73 scr
 
 ## V4.2.1 reliability candidate
 The History page adds a host-only downloadable JSON archive of up to 30 completed quiz/contest summaries and custom avatar collections and PNG data. The archive excludes credentials, session tokens, room PINs and active game state. Store it securely because summaries may contain student names. This is an export, not automatic restore or durable hosting. Team-game history is not included. No hosting plan change.
+
+Firefox and WebKit Linux smoke tests supplement the existing Chromium audit. They cover responsive landing and registration, host authentication, team game, student reconnect, quiz answer, theme switch and archive download. WebKit is not certification on physical Safari/iOS devices.

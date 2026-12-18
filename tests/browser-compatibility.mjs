@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';import os from 'node:os';import path from 'node:path';
+import {spawn} from 'node:child_process';import {setTimeout as delay} from 'node:timers/promises';import {randomInt} from 'node:crypto';import {firefox,webkit} from 'playwright';
+const engine=process.env.ARENA_BROWSER;
+assert.ok(['firefox','webkit'].includes(engine),'Choose ARENA_BROWSER=firefox or webkit');
+const out=path.resolve(process.env.ARENA_AUDIT_DIR||'compatibility-output');fs.mkdirSync(out,{recursive:true});
+const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'arena-compat-')),port=randomInt(24000,29000),url='http://127.0.0.1:'+port;
+const child=spawn(process.execPath,['server.mjs'],{cwd:new URL('..',import.meta.url),env:{...process.env,PORT:String(port),HOST:'127.0.0.1',STATE_FILE:path.join(tmp,'state.json'),HOST_PASSWORD:'12345678',NODE_ENV:'test'},stdio:'ignore'});
+let browser,host,student;const checks=[],errors=[];
+const check=n=>{checks.push(n);console.log('PASS '+n)};
+const click=(p,n)=>p.getByRole('button',{name:n,exact:true}).first().click();
+const wait=(p,s)=>p.locator(s).first().waitFor({state:'visible',timeout:20000});
+async function api(action,data={},token=''){const res=await fetch(url+'/api',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({action,...data})});const j=await res.json();assert.ok(res.ok,action+': '+(j.error||res.status));return j}
+async function inspect(p,n,widths=[390,1440]){for(const width of widths){await p.setViewportSize({width,height:900});await p.waitForTimeout(100);const m=await p.evaluate(()=>({w:document.documentElement.clientWidth,s:document.documentElement.scrollWidth}));assert.ok(m.s<=m.w+2,n+' overflow '+width+' '+JSON.stringify(m));await p.screenshot({path:path.join(out,n+'-'+width+'.png'),fullPage:true,animations:'disabled'});check(n+' '+width+'px')}await p.setViewportSize({width:1440,height:900})}
+try{
+ let ready=false;for(let i=0;i<100;i++){try{await api('state');ready=true;break}catch{await delay(100)}}assert.ok(ready,'server startup');
+ browser=await ({firefox,webkit})[engine].launch({headless:true});
+ const hc=await browser.newContext({viewport:{width:1440,height:900},reducedMotion:'reduce',acceptDownloads:true}),sc=await browser.newContext({viewport:{width:390,height:900},reducedMotion:'reduce'});
+ host=await hc.newPage();student=await sc.newPage();for(const p of [host,student])p.on('pageerror',e=>errors.push(e.message));
+ await student.goto(url);await wait(student,'.entry');await inspect(student,'landing');assert.equal(await student.locator('.mirae-word-fallback').innerText(),'mirae');check('reduced-motion wordmark fallback');
+ await click(student,'O‘yinga kirish');await wait(student,'[role=dialog]');await click(student,'Naruto · 35');assert.equal(await student.locator('.avatar-choice').count(),35);await student.locator('.avatar-choice').first().click();await inspect(student,'registration');check('avatar selection');
+ await host.goto(url+'/#host');await wait(host,'[role=dialog]');await host.getByLabel('Parol',{exact:true}).fill('12345678');await click(host,'Host sifatida kirish →');await wait(host,'.dashmetrics');await inspect(host,'dashboard');check('admin authentication');
+ const ht=await host.evaluate(()=>localStorage.getItem('arena-token'));assert.ok(ht);
+ await click(host,'Team Arena');await wait(host,'.team-setup');await host.getByLabel('Rejim',{exact:true}).selectOption('quiz');await host.getByLabel('Kataklar',{exact:true}).selectOption('8');await click(host,'Hammasini tanlash');await click(host,'Jamoaviy o‘yinni boshlash →');await wait(host,'.team-tiles');await inspect(host,'team-board');await host.getByRole('button',{name:'Katak 1',exact:true}).click();await wait(host,'.team-question');await click(host,'Javobni tekshirish');await wait(host,'.team-reveal');await click(host,'✓ To‘g‘ri');await wait(host,'.team-tiles');assert.equal(await host.locator('.team-tile.used').count(),1);await click(host,'O‘yinni yakunlash');await click(host,'Ha, yakunlash');await wait(host,'.team-result');check('Team Arena reveal, scoring and final');
+ const room=await api('create',{count:32,topicIds:[2]},ht);await student.getByLabel('Ism va familiya',{exact:true}).fill('Compatibility Student');await student.getByLabel('O‘yin PIN kodi',{exact:true}).fill(room.room.pin);await click(student,'Arenaga kirish →');await wait(student,'.pinpanel');await inspect(student,'lobby');const pt=await student.evaluate(()=>localStorage.getItem('arena-token'));assert.ok(pt);
+ await student.reload();await wait(student,'.pinpanel');assert.equal((await api('state',{},pt)).me.name,'Compatibility Student');check('student session reload');
+ await api('start',{},ht);await wait(student,'.question');await inspect(student,'quiz');const snap=await api('state',{},pt);const q=snap.room.question;const bank=JSON.parse(fs.readFileSync(new URL('../bank.json',import.meta.url)));const original=bank.questions.find(x=>x.id===q.id);assert.ok(original);
+ if(q.options.length){for(const answer of Array.isArray(original.answer)?original.answer:[original.answer])await student.locator('.option').nth(q.options.indexOf(answer)).click()}else await student.locator('.answerarea').fill(original.answer);
+ await click(student,'Javobni yuborish →');let answered=false;for(let i=0;i<80;i++){if((await api('state',{},pt)).me.answer){answered=true;break}await delay(100)}assert.ok(answered);check('quiz answer accepted');
+ await api('finish',{},ht);await wait(student,'.finalhero');await inspect(student,'final');
+ await student.getByRole('button',{name:'Rang rejimini almashtirish'}).click();await student.waitForFunction(()=>document.documentElement.dataset.theme==='light');await inspect(student,'light-final');check('theme switch');
+ await host.reload();await wait(host,'.dashmetrics');await click(host,'Natijalar tarixi');await wait(host,'.historypanel');const downloaded=host.waitForEvent('download');await click(host,'Arxivni yuklab olish ↓');const file=await downloaded;assert.match(file.suggestedFilename(),/^mirae-arena-archive-\d{4}-\d{2}-\d{2}\.json$/);const saved=path.join(tmp,'archive.json');await file.saveAs(saved);const archive=JSON.parse(fs.readFileSync(saved,'utf8'));assert.equal(archive.schema,'mirae-arena-archive-v1');assert.equal(archive.history[0].participants,1);assert.ok(!JSON.stringify(archive).includes(ht));assert.ok(!JSON.stringify(archive).includes(pt));check('host archive download');
+ assert.deepEqual(errors,[]);check('no uncaught browser exceptions');
+}catch(e){errors.push(e.stack||String(e));for(const [n,p] of [['host',host],['student',student]])if(p)try{await p.screenshot({path:path.join(out,'failure-'+n+'.png'),fullPage:true});fs.writeFileSync(path.join(out,'failure-'+n+'.txt'),await p.locator('body').innerText())}catch{}throw e}
+finally{fs.writeFileSync(path.join(out,'compatibility.json'),JSON.stringify({engine,checks,errors},null,2));if(browser)await browser.close();if(child.exitCode===null){const done=new Promise(r=>child.once('exit',r));child.kill();await done}fs.rmSync(tmp,{recursive:true,force:true})}
