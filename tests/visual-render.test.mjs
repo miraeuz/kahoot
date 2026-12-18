@@ -54,3 +54,20 @@ test('expanded avatar tabs, search, pagination and optional avatars',()=>{
  find(app.render(),x=>x.tag==='input'&&x.props.type==='search').props.onChange({target:{value:'Noutbuk'}});assert.equal(count(app.render()),1);find(app.render(),x=>x.props['aria-label']==='Noutbuk').props.onClick();assert.equal(app.state.avatarId,'hijab-08');
  find(app.render(),x=>x.tag==='button'&&strings(x)==='Tanlamaslik').props.onClick();assert.equal(app.state.avatarId,'');
 });
+
+test('random avatar respects the active collection and search, including no results',()=>{
+ const {app}=harness();
+ const get=pred=>{let found;walk(app.render(),x=>{if(!found&&pred(x))found=x});return found};
+ const button=label=>get(x=>x.tag==='button'&&strings(x)===label);
+ const search=value=>get(x=>x.tag==='input'&&x.props.type==='search').props.onChange({target:{value}});
+ button('O‘yinga kirish').props.onClick();
+ get(x=>x.props['aria-label']==='Anime · 16').props.onClick();
+ search('Nobara');
+ button('Tasodifiy').props.onClick();
+ assert.equal(app.state.avatarId,'anime-04');
+ assert.equal(app.state.avatarSearch,'Nobara');
+ assert.equal(app.state.avatarGroup,'anime');
+ search('no such portrait');
+ assert.equal(button('Tasodifiy').props.disabled,true);
+ assert.equal(app.state.avatarId,'anime-04');
+});

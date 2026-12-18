@@ -275,3 +275,32 @@ html[data-theme] .welcome-view .reference-hero{
  .reference-registration .avatar-grid{grid-auto-rows:max(3.4rem,calc((100% - .24rem)/3))}
  .reference-registration .avatar-picker .avatar-tabs button{min-height:2.65rem;padding-block:.15rem}
 }
+
+/* Keep every collection reachable with a mouse and on narrow touchscreens. */
+.reference-registration .collection-rail{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.25rem;align-items:center;min-width:0}
+.reference-registration .collection-rail .avatar-tabs{position:relative;min-width:0;scrollbar-width:none;overscroll-behavior-x:contain}
+.reference-registration .collection-rail .avatar-tabs::-webkit-scrollbar{display:none}
+.reference-registration .collection-scroll{display:grid;place-items:center;min-height:2.8rem;width:2rem;padding:0;border-radius:.65rem;background:color-mix(in srgb,var(--panel) 85%,var(--accent));border:1px solid var(--line);color:inherit;font-size:1.55rem;line-height:1}
+.reference-registration .collection-scroll:hover{border-color:var(--accent)}
+.reference-registration .avatar-grid{scroll-padding-block:.3rem}
+@media(max-width:50rem){
+ html[data-theme] .welcome-view .reference-hero{
+ background-image:linear-gradient(#080928,transparent 19%),url('/artwork/landing-universe.webp');
+ background-size:100% 94vw,100% 94vw;background-position:center bottom;background-repeat:no-repeat}
+ .reference-registration .registration-form{gap:.55rem}
+ .reference-registration .registration-footer{position:sticky;bottom:0;z-index:5;background:var(--panel);padding:.6rem 0;box-shadow:0 -.45rem .8rem var(--panel)}
+ .reference-registration .avatar-picked strong{min-width:0;overflow-wrap:anywhere}
+ .reference-registration .avatar-picker input[type=search]{font-size:16px}
+ .reference-registration .avatar-picker .field>span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .reference-registration .avatar-picker>small,.reference-registration .avatar-picker-heading p{display:none}
+ .reference-registration .avatar-picker .avatar-tabs button{min-height:3.25rem}
+ .reference-registration .avatar-grid{max-height:clamp(9rem,25dvh,16rem)}
+ .reference-registration{scroll-padding-bottom:5rem}
+}
+@media(max-width:23rem){
+ .reference-registration .registration-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+ .reference-registration .registration-fields input{padding-inline:.45rem;font-size:1rem}
+ .reference-registration .registration-steps{padding:.55rem .45rem}
+ .reference-registration .registration-header p{display:none}
+ .reference-registration .avatar-picker-heading h3{font-size:.94rem}
+}
